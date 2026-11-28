@@ -27,6 +27,8 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:14p
 dt{color:var(--muted)}
 dd{margin:0;overflow-wrap:anywhere}
 .abstract{background:var(--card);border-left:3px solid var(--accent);padding:12px 16px;margin:20px 0}
+.diff .passage{margin:12px 0}.diff .before,.diff .after{background:var(--card);padding:8px 12px;margin:4px 0}
+.diff .before{border-left:3px solid #b55}.diff .after{border-left:3px solid #5a5}
 .summary{font-size:15px;line-height:1.5;margin:8px 0 4px;max-width:46em}
 .summary-desc{margin-bottom:10px}
 .summary-dates{font-size:14px;color:var(--muted)}
