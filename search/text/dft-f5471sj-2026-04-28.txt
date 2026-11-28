@@ -1,0 +1,75 @@
+Note: The draft you are looking for begins on the next page.
+Caution: DRAFT—NOT FOR FILING
+This is an early release draft of an IRS tax form, instructions, or publication, which the IRS is providing for your information. Do not file draft forms. We incorporate all significant changes to forms posted with this coversheet. However, unexpected issues occasionally arise, or legislation is passed—in this case, we will post a new draft of the form to alert users that changes were made to the previously posted draft. Thus, there are never any changes to the last posted draft of a form and the final revision of the form. Forms and instructions are subject to OMB approval before they can be officially released, so we post drafts of them until they are approved. Drafts of instructions and pubs usually have some additional changes before their final release. Early release drafts are at IRS.gov/DraftForms and remain there after the final release is posted at IRS.gov/LatestForms. Also see IRS.gov/Forms.
+Most forms and publications have a page on IRS.gov: IRS.gov/Form1040 for Form 1040; IRS.gov/Pub501 for Pub. 501; IRS.gov/W4 for Form W-4; and IRS.gov/ScheduleA for Schedule A (Form 1040), for example, and similarly for other forms, pubs, and schedules for Form 1040. When typing in a link, type it into the address bar of your browser, not a Search box on IRS.gov.
+If you wish, you can submit comments to the IRS about draft or final forms, instructions, or pubs at IRS.gov/FormsComments. Include “NTF” followed by the form or pub number (for example, “NTF1040”, “NTFW4”, “NTF501” , etc.) in the body of the message to route your message properly. We cannot respond to all comments due to the high volume we receive and may not be able to consider many suggestions until the subsequent revision of the product, but we will review each “NTF” message. If you have comments on reducing paperwork and respondent (filer) burden, with respect to draft or final forms, please respond to the relevant information collection through the Federal Register process; for more info, click here.
+SCHEDULE J
+(Form 5471)
+(Rev. December 2026)
+Department of the Treasury
+Internal Revenue Service
+Accumulated Earnings & Profits (E&P) of Foreign Corporation Attach to Form 5471.
+Go to www.irs.gov/Form5471 for instructions and the latest information. OMB No. 1545-0123
+Name of person filing Form 5471 Identifying number Name of foreign corporation EIN (if any) Reference ID number (see instructions) a Separate category (enter code—see instructions) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . b If code 901j is entered on line a, enter the country code for the sanctioned country. See instructions . . . . . . . . . . . . . . .
+Part I Accumulated E&P of Foreign Corporation
+Check the box if person filing return does not have all U.S. owners’ information to complete an amount in column (e). See instructions. Important: Enter amounts in functional currency. (a) Post-2017 E&P not
+previously taxed
+(post-2017 section
+959(c)(3) balance)
+(b)
+Post-1986
+undistributed earnings
+(post-1986 and pre-2018
+section 959(c)(3) balance)
+(c)
+Pre-1987 E&P not
+previously taxed
+(pre-1987 section
+959(c)(3) balance)
+(d)
+Hovering deficit and deduction for suspended taxes
+(e) Previously taxed E&P (see instructions) (i) Reclassified section
+965(a) PTEP
+(ii) Reclassified section
+965(b) PTEP
+1a Balance at beginning of year (as reported on prior year Schedule J) . . . . . . . . . . . .
+1b Beginning balance adjustments (attach statement) 1c Adjusted beginning balance (combine lines 1a and 1b) 2a Reduction for taxes unsuspended under anti-splitter rules 2b Disallowed deduction for taxes suspended under anti-splitter rules . . . . . . . . . . . .
+3 Current year E&P (or deficit in E&P) (enter amount from applicable line 5c of Schedule H) . . . . .
+4 E&P attributable to distributions of previously taxed E&P from lower-tier foreign corporation . . . .
+5a E&P carried over in nonrecognition transaction . .
+5b Reclassify deficit in E&P as hovering deficit after nonrecognition transaction . . . . . . . .
+6 Other adjustments (attach statement) . . . . .
+7 Total current and accumulated E&P (combine lines 1c through 6) . . . . . . . . . . . . .
+8 Amounts reclassified to section 959(c)(2) E&P from section 959(c)(3) E&P . . . . . . . . . .
+9 Actual distributions . . . . . . . . . . .
+10 Amounts reclassified to section 959(c)(1) E&P from section 959(c)(2) E&P . . . . . . . . . .
+11 Amounts included as earnings invested in U.S. property and reclassified to section 959(c)(1) E&P (see instructions) 12 Other adjustments (attach statement) . . . . .
+13 Hovering deficit offset of undistributed posttransaction E&P (see instructions) . . . . . .
+14 Balance at beginning of next year (combine lines 7 through 13) For Paperwork Reduction Act Notice, see the Instructions for Form 5471. Cat. No. 21111K Schedule J (Form 5471) (Rev. 12-2026) Created 4/24/26 Part I Accumulated E&P of Foreign Corporation (continued) (e) Previously taxed E&P (see instructions) (iii) General section
+959(c)(1) PTEP
+(iv) Reclassified pre-6/29/25
+section 951A PTEP
+(v) Reclassified post-6/28/25
+section 951A PTEP
+(vi) Reclassified section 245A(d)
+PTEP (vii) Section 965(a) PTEP (viii) Section 965(b) PTEP 1a
+1b
+1c
+2a
+2b
+5a
+5b
+(e) Previously taxed E&P (see instructions) (f) Total section 964(a) E&P
+(combine columns (a), (b), (c), and (e)(i) through (e)(xii))
+(ix) Pre-6/29/25 section 951A PTEP (x) Post-6/28/25 section 951A PTEP (xi) Section 245A(d) PTEP (xii) Section 951(a)(1)(A) PTEP 1a
+1b
+1c
+2a
+2b
+5a
+5b
+Part II Nonpreviously Taxed E&P Subject to Recapture as Subpart F Income (section 952(c)(2)) Important: Enter amounts in functional currency.
+1 Balance at beginning of year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+2 Additions (amounts subject to future recapture) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+3 Subtractions (amounts recaptured in current year) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+4 Balance at end of year (combine lines 1 through 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4

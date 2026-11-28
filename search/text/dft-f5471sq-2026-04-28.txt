@@ -1,0 +1,199 @@
+Note: The draft you are looking for begins on the next page.
+Caution: DRAFT—NOT FOR FILING
+This is an early release draft of an IRS tax form, instructions, or publication, which the IRS is providing for your information. Do not file draft forms. We incorporate all significant changes to forms posted with this coversheet. However, unexpected issues occasionally arise, or legislation is passed—in this case, we will post a new draft of the form to alert users that changes were made to the previously posted draft. Thus, there are never any changes to the last posted draft of a form and the final revision of the form. Forms and instructions are subject to OMB approval before they can be officially released, so we post drafts of them until they are approved. Drafts of instructions and pubs usually have some additional changes before their final release. Early release drafts are at IRS.gov/DraftForms and remain there after the final release is posted at IRS.gov/LatestForms. Also see IRS.gov/Forms.
+Most forms and publications have a page on IRS.gov: IRS.gov/Form1040 for Form 1040; IRS.gov/Pub501 for Pub. 501; IRS.gov/W4 for Form W-4; and IRS.gov/ScheduleA for Schedule A (Form 1040), for example, and similarly for other forms, pubs, and schedules for Form 1040. When typing in a link, type it into the address bar of your browser, not a Search box on IRS.gov.
+If you wish, you can submit comments to the IRS about draft or final forms, instructions, or pubs at IRS.gov/FormsComments. Include “NTF” followed by the form or pub number (for example, “NTF1040”, “NTFW4”, “NTF501” , etc.) in the body of the message to route your message properly. We cannot respond to all comments due to the high volume we receive and may not be able to consider many suggestions until the subsequent revision of the product, but we will review each “NTF” message. If you have comments on reducing paperwork and respondent (filer) burden, with respect to draft or final forms, please respond to the relevant information collection through the Federal Register process; for more info, click here.
+SCHEDULE Q
+(Form 5471)
+(Rev. December 2026)
+CFC/FCFC Income by CFC/FCFC Income Groups Department of the Treasury
+Internal Revenue Service
+Attach to Form 5471.
+Go to www.irs.gov/Form5471 for instructions and the latest information. OMB No. 1545-0123
+Name of person filing Form 5471 Identifying number Name of foreign corporation EIN (if any) Reference ID number (see instructions) Complete a separate Schedule Q with respect to each applicable category of income (see instructions). A Enter separate category code with respect to which this Schedule Q is being completed (see instructions for codes) . . . . . . . . . . B If category code “PAS” is entered on line A, enter the applicable grouping code (see instructions) . . . . . . . . . . . . . . . . . C If code “901j” is entered on line A, enter the country code for the sanctioned country (see instructions) . . . . . . . . . . . . . . . Complete a separate Schedule Q for U.S. source income and foreign source income (see instructions for an exception). D Indicate whether this Schedule Q is being completed for: U.S. source income or Foreign source income Complete a separate Schedule Q for FOGEI or FORI income.
+E If this Schedule Q is being completed for FOGEI or FORI income, check this box . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Enter amounts in functional currency
+of the foreign corporation (unless
+otherwise noted).
+(i)
+Country
+code
+(ii)
+Gross income
+(iii)
+Definitely related
+expenses
+(iv)
+Related person
+interest expense
+(v)
+Other interest
+expense
+(vi)
+Research & experimental
+expenses
+(vii)
+Other expenses
+(attach statement)
+1 Subpart F income groups
+a Dividends, interest, rents, royalties, & annuities (total) . .
+(1) Unit name:
+(2) Unit name:
+b Net gain from certain property
+transactions (total) . . . . .
+(1) Unit name:
+(2) Unit name:
+c Net gain from commodities
+transactions (total) . . . . .
+(1) Unit name:
+(2) Unit name:
+d Net foreign currency gain (total)
+(1) Unit name:
+(2) Unit name:
+e Income equivalent to interest (total)
+(1) Unit name:
+(2) Unit name:
+f Other foreign personal holding
+company income (total) (attach
+statement—see instructions) .
+(1) Unit name:
+(2) Unit name:
+For Paperwork Reduction Act Notice, see instructions. Cat. No. 73414U Schedule Q (Form 5471) (Rev. 12-2026) Created 3/18/26 (viii)
+Current year tax on reattributed income from disregarded payments
+(ix)
+Current year tax on all other disregarded
+payments
+(x)
+Other current
+year taxes
+(xi)
+Net income
+(column (ii) less
+columns (iii) through (x))
+(xii)
+Foreign taxes for which credit allowed
+(U.S. dollars)
+(xiii)
+Average asset value
+(xiv)
+High
+tax
+election
+(xv)
+Loss allocation
+(xvi)
+Net income after
+loss allocation
+(column (xi) minus
+column (xv))
+a (1)
+(2)
+b
+(1)
+(2)
+(1)
+(2)
+d
+(1)
+(2)
+e
+(1)
+(2)
+f
+(1)
+(2)
+Enter amounts in functional currency
+of the foreign corporation (unless
+otherwise noted).
+(i)
+Country
+code
+(ii)
+Gross income
+(iii)
+Definitely related
+expenses
+(iv)
+Related person
+interest expense
+(v)
+Other interest
+expense
+(vi)
+Research & experimental
+expenses
+(vii)
+Other expenses
+(attach statement)
+1 Subpart F income groups
+g Foreign base company sales
+income (total) . . . . . .
+(1) Unit name:
+(2) Unit name:
+h Foreign base company services
+income (total) . . . . . .
+(1) Unit name:
+(2) Unit name:
+i Full inclusion foreign base
+company income (total) . . .
+(1) Unit name:
+(2) Unit name:
+j Insurance income (total) . . .
+(1) Unit name:
+(2) Unit name:
+k International boycott income .
+l Bribes, kickbacks, and other
+payments . . . . . . . .
+m Section 901(j) income . . . .
+2 Recaptured subpart F income .
+3 Tested income group (total) . .
+(1) Unit name:
+(2) Unit name:
+4 Residual income group (total) .
+(1) Unit name:
+(2) Unit name:
+5 Total . . . . . . . . .
+(viii)
+Current year tax on reattributed income from disregarded payments
+(ix)
+Current year tax on all other disregarded
+payments
+(x)
+Other current
+year taxes
+(xi)
+Net income
+(column (ii) less
+columns (iii) through (x))
+(xii)
+Foreign taxes for which credit allowed
+(U.S. dollars)
+(xiii)
+Average asset value
+(xiv)
+High
+tax
+election
+(xv)
+Loss allocation
+(xvi)
+Net income after
+loss allocation
+(column (xi) minus
+column (xv))
+g
+(1)
+(2)
+h
+(1)
+(2)
+(1)
+(2)
+j
+(1)
+(2)
+k
+m
+(1)
+(2)
+(1)
+(2)

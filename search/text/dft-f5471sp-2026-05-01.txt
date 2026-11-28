@@ -1,0 +1,104 @@
+Note: The draft you are looking for begins on the next page.
+Caution: DRAFT—NOT FOR FILING
+This is an early release draft of an IRS tax form, instructions, or publication, which the IRS is providing for your information. Do not file draft forms. We incorporate all significant changes to forms posted with this coversheet.
+However, unexpected issues occasionally arise, or legislation is passed—in this case, we will post a new draft of the form to alert users that changes were made to the previously posted draft. Thus, there are never any changes to the last posted draft of a form and the final revision of the form. Forms and instructions are subject to OMB approval before they can be officially released, so we post drafts of them until they are approved. Drafts of instructions and pubs usually have some additional changes before their final release. Early release drafts are at IRS.gov/DraftForms and remain there after the final release is posted at IRS.gov/LatestForms. Also see IRS.gov/Forms.
+Most forms and publications have a page on IRS.gov: IRS.gov/Form1040 for Form 1040; IRS.gov/Pub501 for Pub. 501; IRS.gov/W4 for Form W-4; and IRS.gov/ScheduleA for Schedule A (Form 1040), for example, and similarly for other forms, pubs, and schedules for Form 1040. When typing in a link, type it into the address bar of your browser, not a Search box on IRS.gov.
+If you wish, you can submit comments to the IRS about draft or final forms, instructions, or pubs at IRS.gov/FormsComments. Include “NTF” followed by the form or pub number (for example, “NTF1040”, “NTFW4”, “NTF501” , etc.) in the body of the message to route your message properly. We cannot respond to all comments due to the high volume we receive and may not be able to consider many suggestions until the subsequent revision of the product, but we will review each “NTF” message. If you have comments on reducing paperwork and respondent (filer) burden, with respect to draft or final forms, please respond to the relevant information collection through the Federal Register process; for more info, click here.
+SCHEDULE P
+(Form 5471)
+(Rev. December 2026)
+Department of the Treasury
+Internal Revenue Service
+Previously Taxed Earnings and Profits of the U.S. Person With Respect to the Foreign Corporation
+Attach to Form 5471.
+Go to www.irs.gov/Form5471 for instructions and the latest information.
+OMB No. 1545-0123
+Name of person filing Form 5471 Identifying number Name of U.S. person Identifying number
+Name of foreign corporation EIN (if any) Reference ID number (see instructions) a Separate category (enter code—see instructions) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . b If code 901j is entered on line a, enter the country code for the sanctioned country. See instructions . . . . . . . . . . . . . . . . Part I Previously Taxed E&P in Functional Currency (see instructions) (a)
+Reclassified section
+965(a) PTEP
+(b)
+Reclassified section
+965(b) PTEP
+(c)
+General section
+959(c)(1) PTEP
+1a Balance at beginning of year (see instructions) . . . . . . . . . . . . . . . . . . . . 1b Beginning balance adjustments (attach statement) . . . . . . . . . . . . . . . . . . 1c Adjusted beginning balance (combine lines 1a and 1b) . . . . . . . . . . . . . . . . 2 Reduction for taxes unsuspended under anti-splitter rules . . . . . . . . . . . . . . . 3 Previously taxed E&P attributable to distributions of previously taxed E&P from lower-tier foreign corporation 4 Previously taxed E&P carried over in nonrecognition transaction . . . . . . . . . . . . . 5 Other adjustments (attach statement) . . . . . . . . . . . . . . . . . . . . . . 6 Total previously taxed E&P (combine lines 1c through 5) . . . . . . . . . . . . . . . . 7 Amounts reclassified to section 959(c)(2) E&P from section 959(c)(3) E&P . . . . . . . . . . 8 Actual distributions of previously taxed E&P . . . . . . . . . . . . . . . . . . . . 9 Amounts reclassified to section 959(c)(1) E&P from section 959(c)(2) E&P . . . . . . . . . . 10 Amounts included as earnings invested in U.S. property and reclassified to section 959(c)(1) E&P (see instructions) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11 Other adjustments (attach statement) . . . . . . . . . . . . . . . . . . . . . . 12 Balance at beginning of next year (combine lines 6 through 11) . . . . . . . . . . . . . . For Paperwork Reduction Act Notice, see instructions. Cat. No. 49203F Schedule P (Form 5471) (Rev. 12-2026) Created 4/29/26 Part I Previously Taxed E&P in Functional Currency (see instructions) (continued) (d)
+Reclassified
+pre-6/29/25 section
+951A PTEP
+(e)
+Reclassified
+post-6/28/25 section
+951A PTEP
+(f)
+Reclassified section
+245A(d) PTEP
+(g)
+Section 965(a) PTEP
+(h)
+Section 965(b) PTEP
+(i)
+Pre-6/29/25 section
+951A PTEP
+(j)
+Post-6/28/25 section
+951A PTEP
+(k)
+Section 245A(d)
+PTEP
+(l)
+Section 951(a)(1)(A)
+PTEP
+(m)
+Total
+1a
+1b
+1c
+Part II Previously Taxed E&P in U.S. Dollars
+(a)
+Reclassified section
+965(a) PTEP
+(b)
+Reclassified section
+965(b) PTEP
+(c)
+General section
+959(c)(1) PTEP
+1a Balance at beginning of year (see instructions) . . . . . . . . . . . . . . . . . . . . 1b Beginning balance adjustments (attach statement) . . . . . . . . . . . . . . . . . . 1c Adjusted beginning balance (combine lines 1a and 1b) . . . . . . . . . . . . . . . . 2 Reduction for taxes unsuspended under anti-splitter rules . . . . . . . . . . . . . . . 3 Previously taxed E&P attributable to distributions of previously taxed E&P from lower-tier foreign corporation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4 Previously taxed E&P carried over in nonrecognition transaction . . . . . . . . . . . . . . 5 Other adjustments (attach statement) . . . . . . . . . . . . . . . . . . . . . . 6 Total previously taxed E&P (combine lines 1c through 5) . . . . . . . . . . . . . . . . 7 Amounts reclassified to section 959(c)(2) E&P from section 959(c)(3) E&P . . . . . . . . . . 8 Actual distributions of previously taxed E&P . . . . . . . . . . . . . . . . . . . . 9 Amounts reclassified to section 959(c)(1) E&P from section 959(c)(2) E&P . . . . . . . . . . 10 Amounts included as earnings invested in U.S. property and reclassified to section 959(c)(1) E&P (see instructions) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11 Other adjustments (attach statement) . . . . . . . . . . . . . . . . . . . . . . 12 Balance at beginning of next year (combine lines 6 through 11) . . . . . . . . . . . . . .
+Part II Previously Taxed E&P in U.S. Dollars (continued)
+(d)
+Reclassified
+pre-6/29/25 section
+951A PTEP
+(e)
+Reclassified
+post-6/28/25 section
+951A PTEP
+(f)
+Reclassified section
+245A(d) PTEP
+(g)
+Section 965(a) PTEP
+(h)
+Section 965(b) PTEP
+(i)
+Pre-6/29/25 section
+951A PTEP
+(j)
+Post-6/28/25 section
+951A PTEP
+(k)
+Section 245A(d)
+PTEP
+(l)
+Section 951(a)(1)(A)
+PTEP
+(m)
+Total
+1a
+1b
+1c

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="wrap">
+<header class="site"><a href="index.html"><h1>International Tax Firehose</h1></a>
+<p>IRS and Treasury guidance (Internal Revenue Bulletin, IRS early releases, written determinations, LB&amp;I Practice Units, the IRS newsroom, other IRS channels, IRS draft forms and instructions, Treasury documents in the Federal Register, FinCEN (FBAR), public laws that amend the Code, and opinions of the Tax Court, the district courts, the Court of Federal Claims, the courts of appeals, and the Supreme Court) that cites the international provisions of the Internal Revenue Code. From 2026-01-01.</p>
+<nav class="top"><a href="index.html">In scope</a><a href="all.html">All items</a><a href="sources/index.html">By source</a><a href="sections/index.html">By Code section</a><a href="effective.html">Effective this year</a><a href="maybe.html">Maybe</a><a href="streamlined.html">Streamlined</a><a href="decisions.html">Decisions</a><a href="about.html">About</a></nav>
+<form class="search" action="search.html" method="get" role="search"><input type="search" name="q" placeholder="Search the full text" aria-label="Search the full text"><button type="submit">Search</button></form></header>
+<h2>Search</h2>
+<form id="sform" action="search.html" method="get">
+<div class="sfilters">
+<input type="search" name="q" id="sq" aria-label="Search words" placeholder="Words, a Code section (6039F), or a &quot;quoted phrase&quot;" style="flex:1 1 100%;font-size:16px;padding:5px 8px">
+<span><label for="ssrc">Source</label> <select name="source" id="ssrc"><option value="">All sources</option></select></span>
+<span><label for="stag">Code section</label> <select name="tag" id="stag"><option value="">Any section</option></select></span>
+<span><label for="sfrom">From</label> <input type="date" name="from" id="sfrom"></span>
+<span><label for="sto">To</label> <input type="date" name="to" id="sto"></span>
+<span><label for="ssort">Order</label> <select name="sort" id="ssort"><option value="date">Newest first</option><option value="count">Most matches first</option></select></span>
+<button type="submit" class="sbtn">Search</button>
+</div></form>
+<p class="meta">Finds every item that contains all the words. Put a phrase in quotes to find those words next to each other. A Code section matches its regulations too (951A also finds &sect; 1.951A-1). Common words such as &ldquo;the&rdquo; and &ldquo;of&rdquo; are not searched. The search finds and shows; it does not rank items by importance.</p>
+<noscript><p>The search needs JavaScript. Every item is also listed on <a href="all.html">All items</a>.</p></noscript>
+<p id="sstatus" class="meta" aria-live="polite"></p>
+<div id="sres"></div>
+<p><button type="button" id="smore" class="sbtn" hidden>Show 20 more</button></p>
+<script>
+(function () {
+  "use strict";
+  var STOP = new Set(["a", "an", "and", "are", "as", "at", "be", "been", "but", "by", "can", "could", "did", "do", "does", "for", "from", "had", "has", "have", "he", "her", "his", "how", "i", "if", "in", "into", "is", "it", "its", "may", "me", "might", "must", "my", "no", "nor", "not", "of", "on", "or", "our", "she", "should", "so", "such", "than", "that", "the", "their", "them", "then", "there", "these", "they", "this", "those", "to", "too", "upon", "us", "was", "we", "were", "what", "when", "where", "which", "while", "who", "whom", "why", "will", "with", "would", "you", "your"]);
+  var TOKEN = /[a-z0-9]+(?:[.\-][a-z0-9]+)*/g;
+  var PAGE = 20;
+  function fold(s) {
+    return String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase()
+      .replace(/[‐-―−]/g, "-");
+  }
+  function terms(s) {
+    var out = [], m, w, forms, i, f;
+    var t = fold(s);
+    TOKEN.lastIndex = 0;
+    while ((m = TOKEN.exec(t)) !== null) {
+      w = m[0];
+      forms = [w];
+      if (w.indexOf(".") >= 0 || w.indexOf("-") >= 0) forms = forms.concat(w.split(/[.\-]/));
+      for (i = 0; i < forms.length; i++) {
+        f = forms[i];
+        if (f.length > 1 && !STOP.has(f)) out.push(f);
+      }
+    }
+    return out;
+  }
+  function queryTerms(s) {  // a query uses whole tokens only: "1.951A-1" means that regulation
+    return words(s, true).filter(function (w) { return w.length > 1 && !STOP.has(w); });
+  }
+  function words(s, keepHyphens) {  // every token, stopwords kept; "check-the-box" = "check the box"
+    var t = fold(s), out = [], m;
+    TOKEN.lastIndex = 0;
+    while ((m = TOKEN.exec(t)) !== null) {
+      if (keepHyphens || m[0].indexOf("-") < 0) out.push(m[0]);
+      else Array.prototype.push.apply(out, m[0].split("-"));
+    }
+    return out;
+  }
+  function parseQuery(q) {
+    var phrases = [], rest = String(q || "").replace(/"([^"]*)"|“([^”]*)”/g, function (_, a, b) {
+      var p = words(a || b || "");
+      if (p.length > 1) phrases.push(p.join(" "));
+      return " " + (a || b || "") + " ";
+    });
+    var seen = {}, list = [];
+    queryTerms(rest).forEach(function (t) { if (!seen[t]) { seen[t] = 1; list.push(t); } });
+    return { terms: list, phrases: phrases };
+  }
+  function chunkKey(term, n) {
+    var k = term.slice(0, n);
+    while (k.length < n) k += "_";
+    return k;
+  }
+  function fileFor(manifest, term) {
+    for (var n = Math.min(term.length + 1, 12); n >= 2; n--) {
+      var k = chunkKey(term, n);
+      if (manifest.chunks[k]) return manifest.chunks[k];
+    }
+    return null;
+  }
+  // Search core: no DOM, so the same code can be tested outside a browser.
+  function Engine(base, getJSON, getText) {
+    this.base = base; this.getJSON = getJSON; this.getText = getText;
+    this.chunks = {}; this.texts = {};
+  }
+  Engine.prototype.init = function () {
+    var self = this;
+    return Promise.all([this.getJSON(this.base + "manifest.json"), this.getJSON(this.base + "docs.json")])
+      .then(function (r) { self.manifest = r[0]; self.meta = r[1]; self.docs = r[1].docs; return self; });
+  };
+  Engine.prototype.postings = function (term) {
+    var self = this, f = fileFor(this.manifest, term);
+    if (!f) return Promise.resolve(null);
+    if (!this.chunks[f]) this.chunks[f] = this.getJSON(this.base + f);
+    return this.chunks[f].then(function (c) { return c[term] || null; });
+  };
+  Engine.prototype.text = function (i) {
+    var d = this.docs[i];
+    if (!d.z) return Promise.resolve("");
+    if (!this.texts[d.id]) this.texts[d.id] = this.getText(this.base + "text/" + encodeURIComponent(d.id) + ".txt");
+    return this.texts[d.id];
+  };
+  Engine.prototype.filterOk = function (d, f) {
+    if (f.source && d.s !== f.source) return false;
+    if (f.tag && d.g.indexOf(f.tag) < 0) return false;
+    if (f.from && d.d < f.from) return false;
+    if (f.to && d.d > f.to) return false;
+    return true;
+  };
+  // Returns {hits: [{i, count}], terms, phrases, missing, checked}
+  Engine.prototype.search = function (q, f, progress) {
+    var self = this, pq = parseQuery(q);
+    f = f || {};
+    if (!pq.terms.length) {
+      var all = [];
+      if (f.source || f.tag || f.from || f.to)
+        self.docs.forEach(function (d, i) { if (self.filterOk(d, f)) all.push({ i: i, count: 0 }); });
+      return Promise.resolve({ hits: all, terms: [], phrases: pq.phrases, missing: [], browse: true,
+        onlyCommon: /[a-z0-9]/i.test(String(q || "")) });
+    }
+    return Promise.all(pq.terms.map(function (t) { return self.postings(t); })).then(function (lists) {
+      var missing = [], acc = null;
+      lists.forEach(function (p, k) {
+        if (!p) { missing.push(pq.terms[k]); acc = {}; return; }
+        var m = {};
+        for (var j = 0; j < p.length; j += 2) {
+          if (acc === null || acc[p[j]] !== undefined) m[p[j]] = (acc === null ? 0 : acc[p[j]]) + p[j + 1];
+        }
+        acc = m;
+      });
+      var hits = Object.keys(acc || {}).map(function (k) { return { i: +k, count: acc[k] }; })
+        .filter(function (h) { return self.filterOk(self.docs[h.i], f); });
+      hits.sort(function (a, b) { return a.i - b.i; });
+      if (!pq.phrases.length) return { hits: hits, terms: pq.terms, phrases: [], missing: missing };
+      // Quoted phrases: read the text of each candidate and keep those with every phrase in it.
+      var done = 0, keep = [], size = hits.reduce(function (a, h) { return a + self.docs[h.i].z; }, 0);
+      function check(h) {
+        return self.text(h.i).then(function (txt) {
+          var hay = " " + words(txt + " " + self.docs[h.i].t + " " + self.docs[h.i].n).join(" ") + " ";
+          var n = 0, ok = pq.phrases.every(function (p) {
+            var c = hay.split(" " + p + " ").length - 1;
+            n += c;
+            return c > 0;
+          });
+          if (ok) keep.push({ i: h.i, count: n });
+          done++;
+          if (progress) progress(done, hits.length, size);
+        });
+      }
+      var queue = hits.slice(), workers = [];
+      function worker() { var h = queue.shift(); return h ? check(h).then(worker) : Promise.resolve(); }
+      for (var w = 0; w < 6; w++) workers.push(worker());
+      return Promise.all(workers).then(function () {
+        keep.sort(function (a, b) { return a.i - b.i; });
+        return { hits: keep, terms: pq.terms, phrases: pq.phrases, missing: missing, checked: hits.length };
+      });
+    });
+  };
+  Engine.prototype.order = function (hits, sort) {
+    var h = hits.slice();
+    if (sort === "count") h.sort(function (a, b) { return b.count - a.count || a.i - b.i; });
+    return h;  // index order is newest first
+  };
+  // Sentences of the text that hold the search words (up to 3), as [[piece, isMatch], ...] lists.
+  var ABBR = /(?:\b(?:v|vs|Inc|Co|Corp|Ltd|No|Nos|Sec|Secs|Reg|Regs|Treas|Rev|Proc|Rul|Stat|Pub|Cir|Fed|Mr|Ms|Dr|Jr|Sr|St|Dept|Art|art|para|pp|p|al|cf|e\.g|i\.e|etc)\.|\b(?:[A-Z]\.){2,})$/;
+  function sentences(line) {
+    var parts = line.split(/([.!?]["”’)]?)\s+(?=[A-Z“"(§])/), out = [], cur = "";
+    for (var i = 0; i < parts.length; i += 2) {
+      cur += parts[i] + (parts[i + 1] || "");
+      if (i + 2 >= parts.length || !ABBR.test(cur)) { out.push(cur); cur = ""; } else cur += " ";
+    }
+    if (cur) out.push(cur);
+    return out;
+  }
+  function marks(s, want, phraseWords) {
+    var out = [], last = 0, m, re = /[A-Za-z0-9]+(?:[.\-‐-―][A-Za-z0-9]+)*/g;
+    while ((m = re.exec(s)) !== null) {
+      var w = fold(m[0]), hit = want[w] || phraseWords[w];
+      if (!hit && /[.\-]/.test(w)) hit = w.split(/[.\-]/).some(function (p) { return want[p]; });
+      if (hit) {
+        if (m.index > last) out.push([s.slice(last, m.index), false]);
+        out.push([m[0], true]);
+        last = m.index + m[0].length;
+      }
+    }
+    if (last < s.length) out.push([s.slice(last), false]);
+    return out;
+  }
+  Engine.prototype.snippet = function (i, q) {
+    var pq = parseQuery(q), want = {}, pw = {};
+    pq.terms.forEach(function (t) { want[t] = 1; });
+    pq.phrases.forEach(function (p) { p.split(" ").forEach(function (w) { pw[w] = 1; }); });
+    return this.text(i).then(function (txt) {
+      var best = [], lines = txt.split("\n"), full = 0, top = pq.terms.length + 10 * pq.phrases.length;
+      for (var l = 0; l < lines.length && full < 3; l++) {
+        if (!lines[l]) continue;
+        var ss = sentences(lines[l]);
+        for (var k = 0; k < ss.length; k++) {
+          var found = {}, n = 0;
+          terms(ss[k]).forEach(function (t) { if (want[t] && !found[t]) { found[t] = 1; n++; } });
+          if (pq.phrases.length) {
+            var hay = " " + words(ss[k]).join(" ") + " ";
+            var np = 0;
+            pq.phrases.forEach(function (p) { if (hay.indexOf(" " + p + " ") >= 0) { n += 10; np++; } });
+            if (!np) n = 0;  // with a phrase, show only sentences that have it
+          }
+          if (n) best.push({ n: n, pos: best.length, s: ss[k] });
+          if (n >= top) full++;
+        }
+      }
+      best.sort(function (a, b) { return b.n - a.n || a.pos - b.pos; });
+      return best.slice(0, 3).sort(function (a, b) { return a.pos - b.pos; }).map(function (b) {
+        var s = b.s.length > 420 ? b.s.slice(0, 420) + "…" : b.s;
+        return marks(s, want, pw);
+      });
+    });
+  };
+  if (typeof module !== "undefined" && module.exports) {  // tests (node)
+    module.exports = { Engine: Engine, terms: terms, queryTerms: queryTerms, parseQuery: parseQuery, words: words };
+    return;
+  }
+  // --- Page ---
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); }
+  function tagLabel(t) { return t.indexOf("31 ") === 0 ? t : "§ " + t; }
+  function slug(t) { return t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
+  var P = new URLSearchParams(location.search);
+  var q = P.get("q") || "", f = { source: P.get("source") || "", tag: P.get("tag") || "", from: P.get("from") || "", to: P.get("to") || "" };
+  var sort = P.get("sort") === "count" ? "count" : "date";
+  var $ = function (id) { return document.getElementById(id); };
+  $("sq").value = q; $("sfrom").value = f.from; $("sto").value = f.to; $("ssort").value = sort;
+  var head = document.querySelector("header form.search input"); if (head) head.value = q;
+  var status = $("sstatus"), res = $("sres"), more = $("smore");
+  function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ": " + r.status); return r.json(); }); }
+  function getText(u) { return fetch(u).then(function (r) { return r.ok ? r.text() : ""; }); }
+  var eng = new Engine("search/", getJSON, getText);
+  eng.init().then(function () {
+    eng.meta.sources.forEach(function (s) { var o = new Option(s, s); $("ssrc").add(o); });
+    eng.meta.tags.forEach(function (t) { $("stag").add(new Option(tagLabel(t), t)); });
+    $("ssrc").value = f.source; $("stag").value = f.tag;
+    if (!q && !f.source && !f.tag && !f.from && !f.to) { status.textContent = eng.docs.length + " items can be searched."; return; }
+    status.textContent = "Searching…";
+    return eng.search(q, f, function (d, n, z) {
+      status.textContent = "Checking the phrase in " + d + " of " + n + " items (" + (z / 1048576).toFixed(1) + " MB of text)…";
+    })
+      .then(show);
+  }).catch(function (e) { status.textContent = "The search index could not be read (" + e.message + ")."; });
+  function show(r) {
+    var hits = eng.order(r.hits, sort), shown = 0;
+    if (r.onlyCommon && !hits.length) {
+      status.textContent = "The search has only common words (such as “the” or “of”), which are not searched. Add a word or a Code section.";
+      more.hidden = true;
+      return;
+    }
+    var bits = [hits.length + (hits.length === 1 ? " item" : " items")];
+    if (r.browse) bits.push("match the filters");
+    else bits.push("contain " + r.terms.map(function (t) { return "“" + t + "”"; }).join(" and ")
+      + (r.phrases.length ? ", with the phrase" + (r.phrases.length > 1 ? "s " : " ") + r.phrases.map(function (p) { return "“" + p + "”"; }).join(" and ") : ""));
+    if (r.missing && r.missing.length) bits.push("(no item has " + r.missing.map(function (t) { return "“" + t + "”"; }).join(", ") + ")");
+    if (!r.browse && (f.source || f.tag || f.from || f.to)) bits.push("with the filters");
+    status.textContent = bits.join(" ") + ". " + (sort === "count" ? "Most matches first." : "Newest first.");
+    function page() {
+      var part = hits.slice(shown, shown + PAGE);
+      part.forEach(function (h) {
+        var d = eng.docs[h.i], div = document.createElement("div");
+        div.className = "item";
+        div.innerHTML = '<h2><a href="items/' + encodeURIComponent(d.id) + '.html">' + esc(d.t) + '</a></h2>'
+          + '<div class="meta">' + esc(d.d) + ' · ' + esc(d.s) + (h.count ? ' · ' + h.count + (h.count === 1 ? ' match' : ' matches') : '') + '</div>'
+          + (d.g.length ? '<div class="tags">' + d.g.map(function (t) { return '<a class="tag" href="sections/' + slug(t) + '.html">' + esc(tagLabel(t)) + '</a>'; }).join("") + '</div>' : '')
+          + '<div class="snip"></div>';
+        res.appendChild(div);
+        if (q) eng.snippet(h.i, q).then(function (sn) {
+          var box = div.querySelector(".snip");
+          if (!sn.length) { box.innerHTML = '<span class="meta">The words are in the title, summary, or tags.</span>'; return; }
+          box.innerHTML = sn.map(function (pieces) {
+            return '<blockquote class="excerpt">' + pieces.map(function (p) { return p[1] ? "<mark>" + esc(p[0]) + "</mark>" : esc(p[0]); }).join("") + "</blockquote>";
+          }).join("");
+        });
+      });
+      shown += part.length;
+      more.hidden = shown >= hits.length;
+    }
+    more.onclick = page;
+    page();
+  }
+})();
+</script>
+<footer>Private draft. Generated from public sources. Each entry links to the official original.</footer>
+</div></body></html>

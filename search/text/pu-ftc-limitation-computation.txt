@@ -1,0 +1,132 @@
+LB&I Process Unit
+Unit Name FTC Limitation and Computation
+Primary UIL Code 9432.02 Calculation of Amount of Allowable FTC Library Level Title
+Knowledge Base International
+Shelf Individual Outbound
+Book Foreign Tax Credits Individual
+Chapter Calculation of Amount of Allowable FTC
+Document Control Number (DCN) INT-P-218
+Date of Last Update Revised: 02/19/25
+Note: This document is not an official pronouncement of law, and cannot be used, cited or relied upon as such. Further, this document may not contain a comprehensive discussion of all pertinent issues or law or the IRS's interpretation of current law. Table of Contents
+(View this PowerPoint in “Presentation View” to click on the links below) Process Overview
+Step 1 – Determine Worldwide Taxable Income
+Step 2 – Determine Foreign Source Taxable Income Step 3 – Determine U.S. Tax Liability Before Any Credits Step 4 – Compute FTC Limitation
+Example of the Process
+Other Considerations / Impact to Audit
+Index of Referenced Resources
+Training and Additional Resources
+Glossary of Terms and Acronyms
+Index of Related Practice Units
+Process Overview
+Note: This Practice Unit updates the 07/02/20 Practice Unit with the same title. The update provides some clarifying narrative as well as updating images of Form 1116 and references thereto. In addition, various items of reference were deemed obsolete and removed. United States (U.S.) citizens and resident aliens are subject to tax on worldwide taxable income (WWTI), which includes both U.S. source taxable income (USTI) and foreign source taxable income (FSTI). When a foreign jurisdiction also taxes FSTI, the U.S. provides a foreign tax credit (FTC) to relieve this double taxation. However, this credit is limited to the amount of U.S. income tax imposed on FSTI. This is called the FTC limitation. This Practice Unit explains in general terms the computation of an individual taxpayer’s FTC limitation.
+The purpose of the FTC limitation is to prevent foreign taxes from offsetting the U.S. tax on USTI. In other words, U.S. national tax policy is not to subsidize the levies of foreign countries but to provide relief where double taxation exists. The FTC should only reduce U.S. tax on FSTI.
+The FTC limitation is also designed to prevent the blending of high foreign tax rates in excess of the U.S. tax rate with low foreign tax rates to get to an overall foreign tax rate below the U.S. tax rate. To this end, a separate FTC limitation is determined with respect to various categories of income. A separate Form 1116, Foreign Tax Credit (Individual, Estate, or Trust), must be completed to determine the FTC amount allowed for each separate category.
+The amount of a taxpayer’s FTC is the lesser of the creditable foreign income taxes actually paid or accrued, or the FTC limitation. In other words, if the creditable foreign taxes paid or accrued by a taxpayer in a given tax year exceeds the taxpayer’s FTC limitation, the taxpayer cannot take a credit for the excess amount of foreign taxes (referred to as an excess credit position). However, the taxpayer may carry back and/or carry over the unused foreign taxes to another tax year in which the taxpayer’s FTC limitation exceeds the amount of creditable taxes paid or accrued (referred to as excess limitation position).
+Process Overview (cont’d)
+As described on the previous slide, the FTC limitation is equal to the U.S. income tax imposed on FSTI. This amount is determined by multiplying the taxpayer’s entire U.S. income tax liability (determined without regard to the credit) by a fraction, the numerator of which is FSTI and the denominator of which is WWTI.
+Note: FTC issues related to creditability, categorization, sourcing, alternative minimum tax FTC, carryback and/or carryover and residency are beyond the scope of this Practice Unit. The Index of Related Practice Units slide provides a listing that may address some of these issues.
+Step 1: Determine Worldwide Taxable Income
+Determine worldwide taxable income.
+Considerations Resources
+Step 1 is to determine the denominator, WWTI. The denominator, WWTI, is taxable income reported on 2024 Form 1040, line 15.
+If any other amount is received by the taxpayer which is, for any one of a number of reasons, excluded from the taxpayer’s U.S. taxable income, then that amount is not properly includable in WWTI. Ask direct questions to ensure the taxpayer is reporting all WWTI. Review the taxpayer’s records to ensure that includible amounts are accurate and complete.
+ IRC 61(a)
+ IRC 904(a)
+ Form 1040, U.S. Individual Income
+Tax Return
+ Form 1116, Foreign Tax Credit
+(Individual, Estate, or Trust)
+ Form 1116 Instructions
+ Form 2555, Foreign Earned Income
+ IRC 904(b)(1)
+Step 2: Determine Foreign Source Taxable Income
+Determine foreign source taxable income.
+Considerations Resources
+Step 2 is to determine the numerator, FSTI. FSTI plays a major part in the determination of how much FTC a taxpayer may be able to take in a particular year.
+The taxpayer is required to first identify the gross foreign source income (FSI) in accordance with sourcing rules under the Internal Revenue Code (IRC). Next the taxpayer identifies, allocates and apportions expenses and deductions to that gross FSI in accordance with specific rules under the IRC. Gross FSI less allocable expenses and deductions equals FSTI. FSTI is determined for each separate category of income on a separate Form 1116.
+It is recommended that a schedule be requested in which the taxpayer identifies the source of all items of gross income and the allocation and apportionment of all expenses and deductions to either gross FSI or gross U.S. source income.
+ IRC 904
+ IRC 861-865
+ Treas. Reg. 1.861-8, -8T
+ Form 1116, Foreign Tax Credit
+(Individual, Estate, or Trust)
+Step 3: Determine U.S. Income Tax Liability Before Any Credits Determine U.S. income tax liability before any credits.
+Considerations Resources
+Step 3 is to determine the individual’s U.S. income tax liability before FTCs.
+For tax year 2024, this can be found on Form 1040, line 16 and Sch 2 (Form 1040), line 1z. For purposes of determining the FTC limitation, this is also entered on Form 1116, line 20.
+CAUTION: The U.S. income tax liability before FTCs does not include AMT Tax. This number is multiplied by the ratio of FSTI (Step 2) to WWTI (Step 1).
+!
+ IRC 904(a)
+ Form 1040, U.S. Individual Income
+Tax Return
+ Form 1116, Foreign Tax Credit
+(Individual, Estate, or Trust)
+Step 4: Compute FTC Limitation
+Compute FTC limitation.
+Considerations Resources
+Step 4 is to compute the FTC limitation. The product of the equation (FSTI / WWTI) x U.S. income tax before credit equals the maximum amount of allowable FTC for the year, better known as the FTC limitation. This is reported on Form 1116, line 21. If the creditable foreign taxes available for credit reported on Form 1116, line 14, are less than the FTC limitation, the taxpayer’s FTC is limited to the creditable foreign taxes. The creditable foreign taxes are then reported on Form 1040 to reduce the U.S. income tax liability for the year.
+Foreign taxes in excess of the FTC limitation may be credited in the prior tax year to the extent there is excess FTC limitation in that year. Any excess foreign taxes not credited in the prior tax year may be carried forward and credited to the extent of excess FTC limitation in each of the subsequent ten years.
+The FTC limitation is calculated and applied separately for each of the seven separate categories of income which are discussed in detail in another related Practice Unit.  IRC 904
+ Form 1040, U.S. Individual Income
+Tax Return
+ Form 1116, Foreign Tax Credit
+(Individual, Estate, or Trust)
+Example of the Process
+Description
+Example:
+FSTI = $100,000 from country Y. USTI = $900,000. Therefore, WWTI = $1,000,000. The U.S. income tax before credit =$310,000. Assume country Y’s tax rate = 46%. Country Y only taxes Country Y source income. Foreign taxes paid = $46,000. Taxpayer is a cash basis taxpayer.
+The FTC limitation is calculated as follows:
+The allowed FTC is $31,000 which is the lesser of the U.S. income tax on the FSTI ($31,000) or the foreign tax paid ($46,000). In the above example, the taxpayer has paid $46,000 of creditable foreign taxes but the credit is limited to $31,000. The taxpayer may be able to carry back the $15,000 excess foreign taxes to the prior tax year and any amount in excess of the limitation in the carryback year may be carried forward for ten years.
+Other Considerations / Impact to Audit
+Considerations Resources
+ It is very important to check if the sourcing of the income has been done correctly. It is also important to check the assignment of income to a separate category.
+ Practice Unit, Sourcing of Income
+ Practice Unit, FTC Categorization of Income and Taxes
+ Certain adjustments to gross FSI for the passive category may apply if there are “Qualified Dividends” or “Capital Gains.” Refer to the Practice Unit on Qualified Dividends and Capital Gains Rate Differential Adjustment.
+ IRC 904(b)
+ Treas. Reg. 1.904(b)-1
+ Practice Unit, Qualified Dividends
+and Capital Gains Rate Differential
+Adjustment
+ Gross FSI for the general category does not include income excluded under the foreign  IRC 911(d)(6) earned income exclusion (FEIE) reported on Form 2555. Deductions and losses allocated  Treas. Reg. 1.911-6(a) and apportioned to reduce gross FSI do not include deductions and losses related to exempt or excluded income, such as foreign earned income excluded on Form 2555. Refer to the Practice Unit on Foreign Earned Income Exclusion Adjustment.
+ Treas. Reg. 1.861-8T(d)(2)(iii)(D)
+ Form 2555, Foreign Earned Income
+ Practice Unit, Foreign Earned
+Income Exclusion Adjustment
+ Foreign taxes paid or accrued with respect to the excluded income are disallowed. The disallowed foreign tax(es) equals total foreign income taxes imposed on the foreign earned income multiplied by the fraction of excluded foreign earned income (less allocable expenses) / total foreign earned income (less allocable expenses). In addition, an individual entitled to an FTC under a U.S. income tax treaty cannot claim the credit if the credit is with respect to income excluded under the FEIE.
+ Treas. Reg. 1.911-6(c)
+ Treas. Reg. 1.911-6(d), Example 6
+ Rev. Rul. 79-199
+Index of Referenced Resources
+Form 1040
+Form 1116
+Form 2555
+Form 1116 Instructions
+IRC 61(a)
+IRC 861 – 865
+IRC 904
+IRC 911(d)(6)
+Pub. 514, Foreign Tax Credit for Individuals
+Rev. Rul. 79-199
+Treas. Reg. 1.861-8, -8T
+Treas. Reg. 1.904(b)-1
+Treas. Reg. 1.911-6
+Training and Additional Resources
+Type of Resource Description(s)
+Databases / Research Tools  BNA Tax Management Int’l Portfolio 6060-1st Glossary of Terms and Acronyms
+Term/Acronym Definition
+FEIE Foreign Earned Income Exclusion
+FSI Foreign Source Income
+FSTI Foreign Source Taxable Income
+FTC Foreign Tax Credit
+Gross FSI Gross Foreign Source Income: Foreign source income before reduction for allocable expenses and deductions IRC Internal Revenue Code
+USTI U.S. Source Taxable Income
+WWTI Worldwide Taxable Income
+Index of Related Practice Units
+Associated UIL(s) Related Practice Unit
+9432 FTC General Principles
+9432 Sourcing of Fringe Benefits for FTC Limitation 9432 Sourcing of Salary and Compensation
+9432 Sourcing of Income
+9432 FTC Categorization of Income and Taxes
+9432 Qualified Dividends and Capital Gains Rate Differential Adjustment 9432 Foreign Earned Income Exclusion Adjustment
+9432 FTC Carryback and Carryover

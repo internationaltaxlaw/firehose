@@ -1,0 +1,96 @@
+Note: The draft you are looking for begins on the next page.
+Caution: DRAFT—NOT FOR FILING
+This is an early release draft of an IRS tax form, instructions, or publication, which the IRS is providing for your information. Do not file draft forms. We incorporate all significant changes to forms posted with this coversheet.
+However, unexpected issues occasionally arise, or legislation is passed—in this case, we will post a new draft of the form to alert users that changes were made to the previously posted draft. Thus, there are never any changes to the last posted draft of the form and the final revision of the form. Forms and instructions are subject to OMB approval before they can be officially released, so we post drafts of them until they are approved. Drafts of instructions and publications usually have some additional changes before their final release. Early release drafts are posted at IRS.gov/DraftForms and remain there after the final release is posted at IRS.gov/LatestForms. Also see IRS.gov/Forms.
+Most forms and publications have a page on IRS.gov: IRS.gov/Form1040 for Form 1040;
+IRS.gov/Pub501 for Pub. 501; IRS.gov/W4 for Form W-4; and IRS.gov/ScheduleA for Schedule A (Form 1040), for example, and similarly for other forms, publications, and schedules for Form 1040. When typing in a link, type it into the address bar of your browser, not a Search box on IRS.gov. If you wish, you can submit comments to the IRS about draft or final forms, instructions, or publications at IRS.gov/FormsComments. Include "NTF" followed by the form or publication number (for example, "NTF1040", "NTFW4", "NTF501", etc.) in the body of the message to route your message properly. We cannot respond to all comments due to the high volume we receive and may not be able to consider many suggestions until the subsequent revision of the product, but we will review each "NTF" message.
+If you have comments on reducing paperwork and respondent (filer) burden, with respect to draft or final forms, please respond to the relevant information collection through the Federal Register process; for more information, click here.
+Form 8858
+(Rev. December 2026)
+Department of the Treasury
+Internal Revenue Service
+Information Return of U.S. Persons With Respect to Foreign Disregarded Entities (FDEs) and Foreign Branches (FBs) Go to www.irs.gov/Form8858 for instructions and the latest information.
+Information furnished for the FDE’s or FB’s annual accounting period (see instructions) OMB No. 1545-1910
+Attachment
+Sequence No. 140
+beginning , 20 , and ending , 20
+Name of person filing this return Filer’s identifying number Number and street. If a P.O. box, see instructions. Room or suite no.
+City or town State or province Country ZIP or foreign postal code Filer’s tax year beginning , 20 , and ending , 20
+Important: Fill in all applicable lines and schedules. All information must be in English. All amounts must be stated in U.S. dollars unless otherwise indicated.
+Check here FDE of a U.S. person FDE of a controlled foreign corporation (CFC) FDE of a foreign controlled foreign corporation (FCFC) FDE of a controlled foreign partnership FB of a U.S. person FB of a CFC FB of an FCFC FB of a controlled foreign partnership
+Check here Initial Form 8858 Final Form 8858
+1a Name and address of FDE or FB 1b(1) U.S. identifying number, if any 1b(2) Reference ID number (see instructions)
+1c For FDE, country(ies) under whose laws organized and entity type under local tax law 1d Date(s) of organization 1e Effective date as FDE 1f If benefits under a U.S. tax treaty were claimed with respect to income of the FDE or FB, enter the treaty and article number.
+1g Country in which principal business activity is conducted 1h Principal business activity code number 1i Principal business activity 1j Functional currency 2 Provide the following information for the FDE’s or FB’s accounting period stated above.
+2a Name, address, and identifying number of branch office or agent (if any) in the United States
+2b Name and address (including corporate department, if applicable) of person(s) with custody of the books and records of the FDE or FB, and the location of such books and records, if different
+3 For the tax owner of the FDE or FB (if different from the filer), provide the following. See instructions. 3a Name and address 3b Annual accounting period covered by the return (see instructions) 3c(1) U.S. identifying number, if any
+3c(2) Reference ID number (see instructions)
+3d Country under whose laws organized 3e Functional currency 4 For the direct owner of the FDE or FB (if different from the tax owner), provide the following. See instructions. 4a Name and address 4b Country under whose laws organized 4c U.S. identifying number, if any 4d Functional currency 5 Attach an organizational chart that identifies the name, placement, percentage of ownership, tax classification, and country of organization of all entities in the chain of ownership between the tax owner and the FDE or FB, and the chain of ownership between the FDE or FB and each entity in which the FDE or FB has a 10%-or-more direct or indirect interest. See instructions.
+For Paperwork Reduction Act Notice, see the separate instructions. Cat. No. 21457L Form 8858 (Rev. 12-2026) Created 9/22/26 Schedule C Income Statement (see instructions)
+Important: Report all information in functional currency in accordance with U.S. GAAP. Also report each amount in U.S. dollars translated from functional currency (using GAAP translation rules or the average exchange rate determined under section 989(b)). If the functional currency is the U.S. dollar, complete only the “U.S. dollars” column. See instructions for special rules for FDEs or FBs that use U.S. dollar approximate separate transactions method of accounting (DASTM). If you are using the average exchange rate (determined under section 989(b)), check the following box . . . . . Functional currency U.S. dollars
+1 Gross receipts or sales (net of returns and allowances) . . . . . . . . . . 1 Note: See the instructions if there are multiple recipients of remittances from the FDE or FB.
+2 Cost of goods sold . . . . . . . . . . . . . . . . . . . . . . 2
+3 Gross profit (subtract line 2 from line 1) . . . . . . . . . . . . . . . 3
+4 Dividends . . . . . . . . . . . . . . . . . . . . . . . . . 4
+5 Interest . . . . . . . . . . . . . . . . . . . . . . . . . 5
+6 Gross rents, royalties, and license fees . . . . . . . . . . . . . . . 6
+7 Gross income from performance of services . . . . . . . . . . . . . 7
+8 Foreign currency gain (loss) . . . . . . . . . . . . . . . . . . . 8
+9 Other income . . . . . . . . . . . . . . . . . . . . . . . 9
+10 Total income (add lines 3 through 9) . . . . . . . . . . . . . . . . 10
+11 Total deductions (exclude income tax expense) . . . . . . . . . . . . 11
+12 Income tax expense . . . . . . . . . . . . . . . . . . . . . 12
+13 Other adjustments . . . . . . . . . . . . . . . . . . . . . . 13
+14 Net income (loss) per books . . . . . . . . . . . . . . . . . . . 14 Schedule C-1 Section 987 Gain or Loss Information
+(a)
+Amount stated in functional currency of FDE or FB
+(b)
+Amount stated in functional currency of recipient
+1 Remittances from the FDE or FB . . . . . . . . . . . . . . . . . 1 2 Section 987 gain (loss) recognized by recipient . . . . . . . . . . . . 2 3 Section 987 gain (loss) deferred under Regulations section 1.987-12 (attach statement) . . . . . . . . . . . . . . . . . . . . . . . . 3 Yes No
+4 Were all remittances from the FDE or FB treated as made to the direct owner? . . . . . . . . . . . . 5 Did the tax owner change its method of accounting for section 987 gain or loss with respect to remittances from the FDE or FB during the tax year? If “Yes,” attach a statement describing the method used prior to the change and new method of accounting . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Schedule F Balance Sheet
+Important: Report all amounts in U.S. dollars computed in functional currency and translated into U.S. dollars in accordance with U.S. GAAP. See instructions for an exception for FDEs or FBs that use DASTM. Assets
+(a)
+Beginning of annual
+accounting period
+(b)
+End of annual
+accounting period
+1 Cash and other current assets . . . . . . . . . . . . . . . . . . 1 2 Other assets . . . . . . . . . . . . . . . . . . . . . . . . 2 3 Total assets . . . . . . . . . . . . . . . . . . . . . . . . 3 Liabilities and Owner’s Equity
+4 Liabilities . . . . . . . . . . . . . . . . . . . . . . . . . 4 5 Owner’s equity . . . . . . . . . . . . . . . . . . . . . . . 5 6 Total liabilities and owner’s equity . . . . . . . . . . . . . . . . . 6 Schedule G Other Information (see instructions)
+Yes No
+1 During the tax year, did the FDE or FB own an interest in any trust? . . . . . . . . . . . . . . . 2 During the tax year, did the FDE or FB own at least a 10% interest, directly or indirectly, in any foreign partnership? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3 Answer only if the FDE made its election to be treated as disregarded from its owner during the tax year: Did the tax owner claim a loss with respect to stock or debt of the FDE as a result of the election? . . . . . . . . 4 During the tax year, did the FDE or FB pay or accrue any foreign tax that was disqualified for credit under section 901(m)? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5 During the tax year, did the FDE or FB pay or accrue foreign taxes to which section 909 applies, or treat foreign taxes that were previously suspended under section 909 as no longer suspended? . . . . . . . . . . Schedule G Other Information (see instructions) (continued) Yes No
+6a Is the FDE or FB a qualified business unit as defined in section 989(a)? . . . . . . . . . . . . . . 6b Is the FDE or FB a section 904(b)(6) branch? See instructions. If “Yes,” complete line 15 . . . . . . . . . Do not complete lines 7 and 8 if you are an individual who owns an FDE or FB directly or through tiers of FDEs and FBs.
+7 a During the tax year, did the FDE or FB receive, or accrue the receipt of, any amounts defined as a base erosion payment under section 59A(d) or have a base erosion tax benefit under section 59A(c)(2) from a foreign person, which is a related party of the taxpayer? See instructions. If “Yes,” complete lines 7b and 7c . . 7b Enter the total amount of the base erosion payments . . . . . . . . . . . 7b 7c Enter the total amount of the base erosion tax benefit . . . . . . . . . . . 7c 8 a During the tax year, did the FDE or FB pay, or accrue the payment of, any amounts defined as a base erosion payment under section 59A(d) or have a base erosion tax benefit under section 59A(c)(2) to a foreign person, which is a related party of the taxpayer? See instructions. If “Yes,” complete lines 8b and 8c . . . . . . . . . . 8b Enter the total amount of the base erosion payments . . . . . . . . . . . 8b 8c Enter the total amount of the base erosion tax benefit . . . . . . . . . . . 8c 9 Answer only if the tax owner of the FDE or FB is a CFC or FCFC: Were there any intracompany transactions between the FDE or FB and the CFC or FCFC or any other branch of the CFC or FCFC during the tax year, in which the FDE or FB acted as a manufacturing, selling, or purchasing branch? . . . . . . . . . . . . Answer the remaining questions in Schedule G only if the tax owner of the FB or the interest in the FDE is a U.S. corporation. Answer questions 10a through 11c if the tax owner of the FB or the interest in the FDE is treated as a U.S. corporation solely for purposes of these questions.
+10 a If the FB or the interest in the FDE is a separate unit under Regulations section 1.1503(d)-1(b)(4), and is not part of a combined separate unit under Regulations section 1.1503(d)-1(b)(4)(ii), does the separate unit have a dual consolidated loss as defined in Regulations section 1.1503(d)-1(b)(5)(ii)? . . . . . . . . . . . . . . 10b If “Yes,” enter the amount of the dual consolidated loss . . . . . . . . . . 10b ( ) 11 a If the FB or the interest in the FDE is a separate unit and part of a combined separate unit under Regulations section 1.1503(d)-1(b)(4)(ii), does the combined separate unit have a dual consolidated loss as defined in Regulations section 1.1503(d)-1(b)(5)(ii)? If “Yes,” complete lines 11b and 11c . . . . . . . . . . . . 11b Enter the amount of the dual consolidated loss for the combined separate unit . . . 11b ( ) 11 c Enter the net income (loss) attributed to the individual FB or the individual interest in the FDE as determined under Regulations section 1.1503(d)-5(c)(4)(ii)(A) . . . . . . 11c 12 a Was any portion of the dual consolidated loss on line 10b or 11b taken into account in computing U.S. taxable income for the year? If “Yes,” go to line 12b. If “No,” go to line 13 . . . . . . . . . . . . . 12 b Was this a permitted domestic use of the dual consolidated loss under Regulations section 1.1503(d)-6? If “Yes,” see the instructions and go to line 12c. If “No,” go to line 12d . . . . . . . . . . . . . . . . . 12 c If “Yes,” is the documentation that is required for the permitted domestic use under Regulations section 1.1503(d)-6 attached to the return? After answering this question, go to line 13a . . . . . . . . . . . . . . . . 12 d If this was not a permitted domestic use, was the dual consolidated loss used to compute consolidated taxable income as provided under Regulations section 1.1503(d)-4? If “Yes,” go to line 12e . . . . . . . . 12 e Enter the separate unit’s contribution to the cumulative consolidated taxable income (“cumulative register”) as of the beginning of the tax year . . . . . . . . . . 12e 13 a During the tax year, did any triggering event(s) occur under Regulations section 1.1503(d)-6(e) requiring recapture of any dual consolidated loss(es) attributable to the FB or interest in the FDE, individually or as part of a combined separate unit, in any prior tax years? . . . . . . . . . . . . . . . . . . . . . . . . . .
+13b If “Yes,” enter the total amount of recapture . . . . . . . . . . . . . . 13b 14a During the tax year, did the FDE or FB pay or accrue any Top-up Tax? See instructions . . . . . . . . . 14b If “Yes,” enter the amount of each type of tax paid or accrued.
+(1) Income Inclusion Rule (IIR) (or similar taxes) . . . . . . . . . . . . . 14b(1) (2) Qualified Domestic Minimum Top-up Tax (QDMTT) (or similar taxes) . . . . . 14b(2) (3) UTPR (or similar taxes) . . . . . . . . . . . . . . . . . . . . 14b(3) 15 a During the tax year, did the FDE or FB receive, or accrue the receipt of, or pay, or accrue the payment of, an amount in connection with a section 904(b)(6) sale? See instructions. If “Yes,” complete lines 15b and 15c . . . 15 b Enter the total amount of section 904(b)(6) sales income derived by the tax owner of the FDE or FB . . . . . . . . . . . . . . . . . . . . . . . . . 15b 15c Enter the total amount of section 904(b)(6) sales income attributable to the FDE or FB . 15c Schedule H Current Earnings and Profits or Taxable Income (see instructions) Important: Enter the amounts on lines 1 through 6 in functional currency.
+1 Current-year net income (loss) per foreign books of account . . . . . . . . . . . . . . 1 2 Total net additions . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 3 Total net subtractions . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 4 Current earnings and profits (or taxable income—see instructions) (line 1 plus line 2 minus line 3) . . 4 5 DASTM gain (loss) (if applicable) . . . . . . . . . . . . . . . . . . . . . . . 5 6 Combine lines 4 and 5 . . . . . . . . . . . . . . . . . . . . . . . . . . 6 7 Current earnings and profits (or taxable income) in U.S. dollars (line 6 translated at the average exchange rate determined under section 989(b) and the related regulations (see instructions)) . . . 7 8 Enter exchange rate used for line 7 . . . . . . . . . . . . . 8 Schedule I Transferred Loss Amount
+Important: See instructions for who has to complete this section.
+Yes No
+1 Were any assets of an FB (including an FB that is an FDE) transferred to a foreign corporation? If “No,” stop here. If “Yes,” go to line 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2 Was the transferor a domestic corporation that transferred substantially all of the assets of an FB (including an FB that is an FDE) to a specified 10%-owned foreign corporation? If “No,” stop here. If “Yes,” go to line 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3 Immediately after the transfer, was the domestic corporation a U.S. shareholder with respect to the transferee foreign corporation? If “No,” stop here. If “Yes,” go to line 4 . . . . . . . . . . . . . . 4 Enter the transferred loss amount included in gross income as required under section 91.
+See instructions . . . . . . . . . . . . . . . . . . . . . . . . . 4 Schedule J Income Taxes Paid or Accrued (see instructions) Foreign income taxes Foreign tax credit separate categories (a)
+Country or territory
+(b)
+Foreign tax year
+(YYYY-MM-DD)
+(c)
+Foreign currency
+(d)
+Conversion rate
+(e)
+U.S. dollars
+(f)
+Foreign branch
+(g)
+Passive
+(h)
+General
+(i)
+Other
+Totals

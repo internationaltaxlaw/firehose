@@ -1,0 +1,754 @@
+21.8.5 Miscellaneous Foreign Investment in Real Property Tax Act (FIRPTA) Related Issues
+21.8.5.1 Program Scope and Objectives
+21.8.5.1.1 Background
+21.8.5.1.2 Authority
+21.8.5.1.3 Roles and Responsibilities
+21.8.5.1.4 Program Management and Review
+21.8.5.1.5 Program Controls
+21.8.5.1.6 Terms and Acronyms
+21.8.5.1.7 Related Resources
+21.8.5.2 Taxpayer Advocate Service (TAS)
+21.8.5.3 General Disclosure Guidelines
+21.8.5.4 Form 8288-B, Withholding Certificate: Background
+21.8.5.4.1 Submitting the Request for a Withholding Certificate
+21.8.5.4.2 Initial Review Form 8288-B or Formal Letter Application
+21.8.5.4.3 Categories for Withholding Certificate
+21.8.5.4.4 Clerical Function
+21.8.5.4.5 Processing the Withholding Certificate Application
+21.8.5.4.6 Transactions Affecting the FIRPTA Tax Calculation
+21.8.5.4.6.1 Section 1031 Like-Kind Exchanges
+21.8.5.4.6.1.1 Requests for Withholding Certificates for Section 1031 Transactions
+21.8.5.4.6.2 Distributions from Real Estate Investment Trusts (REITS)
+21.8.5.4.6.2.1 Calculating the Gain on a REIT Distribution
+21.8.5.4.6.2.2 Reporting and Paying Over Withheld Amounts
+21.8.5.4.6.3 Estates and Stepped-up Basis
+21.8.5.4.7 The Application and the Database
+21.8.5.4.8 Follow-up on Rejected and Reduced Withholding Amount Forms 8288-B
+21.8.5.4.9 Updating the database
+21.8.5.4.10 Referrals to SBSE International Examination
+21.8.5.4.11 Request for an Early FIRPTA Refund
+21.8.5.4.11.1 Processing a BMF Early FIRPTA Refund
+21.8.5.4.11.2 Working the "Prior Early Refund" Transcripts
+21.8.5.5 IRC 897(i) Elections
+21.8.5.5.1 FIRPTA Coordinator Responsibilities
+21.8.5.5.2 897(i) Election with No Payment
+21.8.5.5.3 897(i) Election with Payment
+21.8.5.5.4 Direct Receipt Instructions
+21.8.5.5.5 Reviewing for Completeness
+21.8.5.5.6 The 897(i) Elections Package
+21.8.5.6 Notices Transferor (Seller) is Not Subject to FIRPTA Withholding
+21.8.5.6.1 Exceptions to FIRPTA Withholding
+21.8.5.6.1.1 Required Transferor (Seller) Actions
+21.8.5.7 Requests for Relief from Late Filing Late Notices of Nonrecognition
+21.8.5.7.1 Form of Request
+21.8.5.7.1.1 Processing Request for Relief
+21.8.5.7.1.2 Reasonable Cause Established
+21.8.5.7.1.3 Reasonable Cause Not Established
+Exhibit 21.8.5-1 8288-B Withholding Certificate / Letter Menu
+Exhibit 21.8.5-2 Glossary
+Part 21. Customer Account Services
+Chapter 8. International
+Section 5. Miscellaneous Foreign Investment in Real Property Tax Act (FIRPTA) Related Issues
+21.8.5 Miscellaneous Foreign Investment in Real Property Tax Act (FIRPTA) Related Issues
+Manual Transmittal
+September 22, 2026
+Purpose
+(1) This transmits revised IRM 21.8.5, International, Miscellaneous Foreign Investment in Real Property Tax Act (FIRPTA) Related Issues.
+Material Changes
+(1) This IRM was revised to reflect the following changes:
+IRM subsection | Description
+IRM 21.8.5.2 | IPU 26U0308 issued 03-11-2026. Updated the Taxpayer Advocate Service (TAS) information to the source of the TAS guidance.
+IRM 21.8.5.4 | Added a Note, deleted the information on Form 8288-C because this is for Section 1446(f) not Section 1445, and clarified Form 8288-B per LB&I.
+IRM 21.8.5.4.1 | Clarified information for submitting the request for a withholding certificate.
+IRM 21.8.5.4.2 | Clarified information for initial review of Form 8288-B or formal letter application.
+IRM 21.8.5.4.4 | Clarified clerical function information.
+IRM 21.8.5.4.5 | Clarified information for processing the withholding certificate application.
+IRM 21.8.5.4.6.1 | Clarified Section 1031 Like-Kind Exchanges information.
+IRM 21.8.5.4.6.2 | Clarified distributions from REITS information.
+IRM 21.8.5.4.6.2.1 | Clarified calculating the gain on a REIT information.
+IRM 21.8.5.4.6.2.2 | Clarified information on reporting and paying over withheld amounts.
+IRM 21.8.5.4.7 | Clarified information on the application and the database.
+IRM 21.8.5.4.11 | Clarified information on requesting an early FIRPTA refund.
+IRM 21.8.5.4.11(6) b) | IPU 26U0308 issued 03-11-2026. Clarified when AM must contact Insolvency per Insolvency.
+IRM 21.8.5.4.11.1 | Clarified information for processing a BMF early FIRPTA refund.
+IRM 21.8.5.4.11.2 | Clarified information for working the Prior Early Refund transcripts.
+IRM 21.8.5.6 | Changed percentage to 37%.
+(2) This IRM was revised to reflect various editorial and grammatical changes. This includes changes to the organizational title Wage and Investment to Taxpayer Services where applicable.
+Effect on Other Documents
+IRM 21.8.5 dated August 22, 2025 (effective October 1, 2025), is superseded. Interim Guidance Number (IPU) 26U0308 issued 03-11-2026 is incorporated into this IRM.
+Audience
+Taxpayer Services, Accounts Management employees at the Ogden Campus who process Forms 8288-B, Application for Withholding Certificate for Disposition by Foreign Persons of U.S. Real Property Interests.
+Effective Date
+(10-01-2026)
+LuCinda J. Comegys
+Director, Accounts Management
+Taxpayer Services
+21.8.5.1 (10-01-2017)
+Program Scope and Objectives
+Purpose: This IRM is intended for Customer Account Service issues involving Form 8288-B, Application for Withholding Certificate for Disposition by Foreign Persons of U.S. Real Property Interests, and other miscellaneous issues involving the Foreign Investment in Real Property Tax Act (FIRPTA).
+Audience: The primary users of this IRM are Taxpayer Services employees.
+Policy Owner: Director Accounts Management.
+Program Owner: Accounts Management, Process and Program Management, Business Management.
+Primary Stakeholders: Taxpayer Services (TS), Large Business and International (LB&I).
+Program Goals: Program goals for this type of work are included in the Accounts Management Program Letter as well as IRM 1.4.16, Accounts Management Guide for Managers.
+21.8.5.1.1 (10-01-2017)
+Background
+Employees in the Accounts Management (AM) organization respond to telephone calls and taxpayer correspondence, process claims, certain applications and other internal adjustment requests.
+This IRM provides guidance to Accounts Management employees assigned to work Form 8288-B, Application for Withholding Certificate for Disposition by Foreign Persons of U.S. Real Property Interests, along with other miscellaneous FIRPTA issues.
+21.8.5.1.2 (10-01-2023)
+Authority
+Information about authorities delegated to Accounts Management can be found in IRM 1.2.61.2, Current TS Division Delegations of Authority.
+21.8.5.1.3 (10-01-2017)
+Roles and Responsibilities
+IRM 1.1.13.7.3, Accounts Management (AM) provides information about roles and responsibilities in AM.
+IRM 21.1.1, Accounts Management and Compliance Services Overview provides responsibility guidance to AM employees.
+21.8.5.1.4 (10-01-2017)
+Program Management and Review
+IRM 1.4.16, Accounts Management Guide for Managers provides guidance for program management and review of programs assigned to AM.
+21.8.5.1.5 (10-01-2017)
+Program Controls
+The current year Accounts Management Program Letter, Measures and Operating Guidelines.
+IRM 21.10.1, Embedded Quality (EQ) Program for Accounts Management, Campus Compliance, Field Assistance, Tax Exempt/Government Entities, Return Integrity and Compliance Services (RICS), and Electronic Products and Services Support.
+21.8.5.1.6 (10-01-2024)
+Terms and Acronyms
+You can review acronyms used in Exhibit 21.8.5-2.
+21.8.5.1.7 (10-01-2022)
+Related Resources
+Use the following list of publications and Internal Revenue Codes (IRC) as related resources
+Pub 515, Withholding of Tax on Nonresident Aliens and Foreign Entities is used as a related resource
+Pub 523, Selling Your Home
+Pub 527, Residential Rental Property (Including Rental of Vacation Homes)
+Pub 535, Business Expenses
+Pub 544, Sales and Other Dispositions of Assets
+Pub 550, Investment Income and Expenses
+Pub 551, Basis of Assets
+IRC 897, Disposition of investments in United States real property
+Pub 901, U.S. Tax Treaties
+IRC 1031, Exchanges of property held for productive use or investment
+IRC 1033, Involuntary Conversion
+IRC 1041, Transfers of property between spouses or incident to divorce
+IRC 1445, Withholding of tax on dispositions of United States real property interests
+IRC 1446, Withholding tax on foreign Partners' share of effectively connected income.
+21.8.5.2 (03-11-2026)
+Taxpayer Advocate Service (TAS)
+The Taxpayer Advocate Service (TAS) provides assistance to taxpayers who are experiencing economic harm, who are seeking help in resolving tax problems the IRS has not resolved through normal channels or believe that an IRS system or procedure is not working as it should. See IRM 21.1.3.18, Taxpayer Advocate Service (TAS) Guidelines, for handling requirements when a taxpayer is experiencing a hardship, an unusual delay in resolving their account issue, or specifically requests TAS assistance AND you cannot resolve the taxpayer’s issue within 24 hours (i.e., "same day").
+Caution:
+As of January 5, 2026, Accounts Management (AM) no longer prepares Form 911 or Form e-911 for taxpayers meeting TAS criteria or otherwise requesting TAS assistance.
+21.8.5.3 (04-25-2019)
+General Disclosure Guidelines
+IRC 6103 establishes the taxpayer's (TP's) right to confidentiality of returns and return information. You must be sure you provide correct information to the correct TP or authorized representative. Ensure the authenticity of the taxpayer and the third party by checking the Integrated Data Retrieval System (IDRS) Command Code (CC) CFINK for the Power of Attorney (POA).
+IRC 7213, IRC 7213A, and IRC 7431 provide criminal penalties and civil remedies to ensure that T/P's returns and return information remain confidential.
+For more information, refer to IRM 21.1.3.2, General Disclosure Guidelines and for full discussion, refer to IRM 11.3, Disclosure of Official Information.
+21.8.5.4 (10-01-2026)
+Form 8288-B, Withholding Certificate: Background
+The disposition/sale of a U.S. Real Property Interest (USRPI) by a foreign person is subject to income tax withholding.
+Generally, the tax on the total amount realized must be withheld and submitted to the IRS with:
+Form 8288, U.S. Withholding Tax Return for Disposition by Foreign Persons of U.S. Real Property Interests
+Form 8288-A, Statement of Withholding on Dispositions by Foreign Persons of U.S. Real Property Interests.
+Form 8288-C, Statement of Withholding Under Section 1446(f) (for Withholding on Dispositions by Foreign Persons of Partnerships Interests).
+Note:
+Only used in Section 1446(f), sale of partnership interest. Not FIRPTA.
+The amount realized is the sum of:
+The cash paid, or to be paid
+The fair market value of other property transferred, or to be transferred
+The outstanding amount of any liability assumed by the transferee or to which the U.S. real property interest is subject immediately before and after the transfer.
+In some cases the buyer will be aware of a liability from which the seller is released (that was secured by the property), that the buyer is not assuming. This could be an additional component of the Seller's amount realized.
+Effective for dispositions on or after February 16, 2016, Public Law (PL) 114-113, the Protecting Americans from Tax Hikes (PATH) Act, generally increases the withholding rate from 10 to 15 percent of the amount realized.
+Note:
+Reduced rate for certain sale of residence: The increased rate of withholding does not apply to the sale of a property for use by the buyer as a residence where the amount realized by the seller is $1 million or less. The withholding rate for dispositions meeting this condition remains at 10 percent. The withholding rate is zero when the amount realized is $300,000. or less.
+The amount required to be withheld for any disposition can be adjusted with an approved Withholding "Certificate, issued by the IRS."
+Form 8288-B, Application for Withholding Certificate for Disposition by Foreign Persons of U.S. Real Property Interests, is used to apply to the IRS for the reduction or elimination (by category of exemption or reduction) of withholding on a transfer made by a foreign seller.
+Note:
+A formal letter of application is acceptable in lieu of Form 8288-B for all categories of exemption or reduction requests.
+Form 8288-B, or formal letter, is generally submitted by either:
+The transferor (foreign seller)
+The transferee (buyer) of a USRPI
+Agent.
+The Internal Revenue Code treats an option to acquire a USRPI as a USRPI itself. Therefore, if a foreign person disposes of an option to acquire a USRPI, the transferee (buyer) of the option must deduct and withhold the correct percentage of the amount realized by the transferor (seller) upon the disposition. See paragraph four above for the correct percentages. The transferee (buyer) must remit the withholding tax to the IRS on Form 8288, U.S. Withholding Tax Return for Dispositions by Foreign Persons of U.S. Real Property Interest, and Form 8288-A, Statement of Withholding on Dispositions by Foreign Persons of U.S. Real Property Interests . Alternatively, the transferee (buyer) or transferor (seller) may request a withholding certificate on Form 8288-B, Application for Withholding Certificate for Dispositions by Foreign Persons of U.S. Real Property Interests, in instances where reduced withholding is correct . See Publication 515, Withholding of Tax on Nonresident Aliens and Foreign Entities for more details.
+Treasury Decision 9082 requires all foreign transferors (sellers) of USRPI's provide their Taxpayer Identifying Number (TIN) on withholding tax returns, applications for withholding certificates, and other notices or elections under IRC 897 and IRC 1445. TINs are required so the IRS can identify foreign taxpayers and more easily match applications, withholding tax returns, notices, and elections with the foreign transferor's (seller's) income tax returns.
+The IRS is also aware of transactions where a foreign corporation arranges a sale of its USRPI to a transferee (buyer) and quitclaims the USRPI to its foreign individual shareholder, so the individual (instead of the corporation) sells the USRPI to the transferee (buyer) at a reduced capital gain rate (a 20 percent maximum rate). If the foreign corporation had directly sold the USRPI itself, it could be subject to a capital gain rate as high as 21 percent (35 percent for transactions that close before January 1, 2018). The foreign corporation (and not the individual) is the taxable party in this transaction and must send Form 8288 and Form 8288–A, or Form 8288-C to the IRS with a withholding tax equal to 21 percent (35 percent for transactions that close before January 1, 2018) of the gain in the USRPI, unless it qualifies for reduced withholding and submits Form 8288-B to the IRS. See Publication 515 for more information. It is important that all U.S. realtors, tax practitioners, attorneys, and real estate and title companies be alerted to this tax avoidance scheme.
+Caution:
+Forward all quitclaim 8288-B applications with this tax avoidance scheme criteria to:
+Internal Revenue Service
+Attn: Classification M/S 4160
+1973 Rulon White Boulevard
+Ogden, UT 84404
+Purpose of Withholding Certificates: A withholding certificate, obtained prior to a transfer, notifies the transferee (buyer) and any other withholding agent that either no withholding is required or the tax can be withheld at a reduced rate.
+A withholding certificate obtained after the transfer of the property may authorize either an early refund, or a normal refund; or authorize the buyer (or his agent) to return some of the 15% withheld upon transfer before it has been deposited, or to release some or all of any escrowed withholding back to the seller.
+A withholding certificate authorizing a reduction to, or an exemption from, withholding may be issued when the general rate on the amount realized exceeds the transferor's (seller's) maximum tax liability; or withholding of a reduced amount does not jeopardize collection of the tax; or
+The transferor (seller) is exempt from U.S. tax on all gain realized on the transaction; or
+Notice of Non-Recognition the transferor (seller) notifies the transferee (buyer) in writing that the statutory rate of withholding is not required by the transferee (buyer) on the USRPI because the transferor (seller) is not recognizing any gain or loss with respect to the transfer. See paragraphs three and four above for the correct percentage of withholding. Buyer retains the notice from the seller in the event of an audit.
+An agreement with the IRS that provides security for the payment of the tax liability is executed by either the transferee (buyer) or the transferor (seller).
+A withholding certificate can be requested for an Installment Sale. See IRM 21.8.5.4.5 (7), Processing the Withholding Certificate Application.
+Agents (lawyers, real estate agents, etc.) of either the transferor (seller) or transferee (buyer) may sign the application for the exemption certificate under a power of attorney and must certify under penalty of perjury that all representations are true and correct to the best of that person's knowledge and belief. All agents should file for the buyer or seller using the buyer’s and sellers’s names, addresses and TINs where Transferor and Transferee are requested.
+Agents are not generally liable for the withholding tax.
+Note:
+Under Treasury Regulation 1.1445-4(e), an agent who does not notify a transferee (buyer) of a false certification or statement received from the transferor (seller) is held liable for the tax the recipient of the notice would have been required to withhold. However, the agent's liability is limited to the amount of compensation the agent receives from the transaction.
+21.8.5.4.1 (10-01-2026)
+Submitting the Request for a Withholding Certificate
+In order for a Withholding Agent to withhold at a reduced rate at the date of transfer, using a withholding certificate a request for a withholding certificate must:
+Be submitted to the IRS prior to the Date of Transfer (DOT) of the United States real property interest (USRPI), or
+Be mailed to the IRS (postmarked) no later than the day of the transfer, and
+Contain the complete name, address, and U.S. TIN number of both the transferor (seller) and the transferee (buyer) involved in the transaction, and the withholding certificate must be issued by the IRS and sent to the WA (by the IRS or the Transferor/Seller) before the transfer.
+Exception:
+Immediately forward the Form 8288-B, Application for Withholding Certificate for Dispositions by Foreign Persons of U.S. Real Property Interests, received with an original Form W-7, Application for IRS Individual Taxpayer Identification Number, or Form W-7 (SP), Application for IRS Individual Taxpayer Identification Number (Spanish Version) and supporting documentation to the Austin Submission Processing Campus (AUSPC) Individual Taxpayer Identification Number (ITIN) unit. The ITIN unit has 10 days to process the ITIN request. Upon completion of ITIN processing, the Form 8288-B (reflecting the assigned ITIN number) is transshipped to the Ogden Accounts Management Campus (OAMC) for processing and mailing a withholding certificate or rejection to the buyer. OAMC controls the case file and begins its processing.
+Note:
+If more than one person is listed as the transferor (seller), ensure an additional sheet is attached to Form 8288-B listing the name, address and TIN of any additional transferors (sellers). If not present, reject the Form 8288-B.
+If the request for a withholding certificate is submitted on or before the date of the transfer, and notice that a Form 8288-B has been filed has been provided to the buyer, then, if the withholding certificate from the IRS does not arrive before the 20th day after the sale/transfer the buyer can hold the regular withholding amount in escrow until 20 days after the IRS final determination date {usually up to 90 days but can be extended for 45 more days}. When the withholding certificate arrives, the buyer can deposit the approved amount of withholding with Forms 8288 and 8288-A and release any remaining escrow to the seller.
+If the request for a withholding certificate was NOT submitted on or prior to the date of transfer of the USRPI the withholding agent is required to withhold and remit the unreduced amount with the Form 8288 and Form 8288-A to the Ogden Submission Processing Center by the 20th day after the transfer date of the USRPI.
+Exception:
+Process a request for a withholding certificate submitted after the date of transfer when the request is complete and has all required accompanying documentation that shows no tax is due or owed based on the transaction. An application is considered incomplete if necessary documentation is not provided that shows no tax due, or a loss has occurred. The IRS processes late-filed requests for reduced withholding to ease taxpayer burden while assuring we collect the correct amount of tax.
+When the seller receives a withholding certificate which reduces or eliminates the required withholding amount, and a higher amount is already paid, the seller may submit a written request for early refund under IRC 1445, or attach the withholding certificate to the tax return to facilitate a regular refund.
+21.8.5.4.2 (10-01-2026)
+Initial Review Form 8288-B or Formal Letter Application
+The request for a withholding certificate can be submitted to the IRS in two formats:
+A Form 8288-B, Application for Withholding Certificate for Dispositions by Foreign Persons of U.S. Real Property Interests or
+A formal letter.
+All applicants must complete or have the following information before the withholding certificate can be issued.
+Transferor (seller) information - Contains the Taxpayer Identification Numbers (TIN), names and addresses of all transferors (sellers).
+Transferee (buyer) information - Contains the TIN, names and addresses of all transferees (buyers).
+Applicant designation - Identifies who filed the application.
+Withholding Agent - Contains the name and TIN of the withholding agent or other entity filing the application.
+Note:
+The withholding agent and transferee (buyer) are generally the same person.
+Withholding Certificate mailing address - Contains the complete address of where the withholding certificate is to be mailed.
+Description of transaction (type of interest) - Includes the date of transfer (DOT), contract price, type of interest transferred real property, associated personal property, and domestic U.S. real property holding corporation. Additionally, includes the use of property at time of sale (rental/commercial, personal, or other) and the adjusted basis. Support for amount realized (6b) and adjusted basis, (6e), is also required to accompany Form 8288-B per Form and instructions.
+Location and Description of Property Address - Contains the address of the property being sold.
+Three Preceding Tax Years - Checkboxes - Where tax return was filed and were income taxes paid and amount.
+Checkbox A - Exemption from U.S. tax or nonrecognition or Checkbox B - Maximum tax liability is less than tax required to be withheld, and Checkbox C- Installment sales rules.
+Unsatisfied withholding liability under Section 1445 - Checkbox.
+Application for withholding certificate under Section 1445(e) - Checkbox. If yes, Line 9a and 9b must be checked.
+An application/letter must have the "Penalty of Perjury" statement signed by one of the responsible parties listed below:
+Individual
+Responsible officer, if a corporation
+General partner, if a partnership
+Trustee, executor, or equivalent, if a trust of estate
+Agent authorized by a general or specific power of attorney.
+Incomplete Form 8288-B: If, after review of Form 8288-B, it is determined more information is required from the applicant, issue database Letter 3319 Withholding Certificate - Request FMI, for the information. Prepare a Form 10022, Case History/Telephone Sheet or other history sheet designated by local management and suspend case for 30 days (45 days if there is a foreign address).
+If... | Then...
+1) Response is received | Continue to process application (90- day processing window begins).
+2) No response is received by the end of 30 days | Reject the 8288-B application and document on the case history sheet "NO REPLY" , then:
+1. Issue database Letter 3313 Withholding Certificate - Para. A Rejected, to the transferor (seller), and
+2. Issue database Letter 3316 Withholding Certificate - Para. B Buyer Reject, to the transferee (buyer).
+21.8.5.4.3 (11-03-2023)
+Categories for Withholding Certificate
+Applicants for withholding certificates must include the category or the reason the request is being submitted.
+Category 1: Applications for withholding certificates based on a claim the transferor (seller) is entitled to nonrecognition treatment or is exempt from tax. Additional requirements included in this category follow:
+a brief description of the transfer
+a brief summary of the law and facts supporting the claim of nonrecognition or exemption
+evidence the transferor (seller) has no unsatisfied withholding liability
+the Fair Market Value (FMV) or other "good faith" estimate of the property. No supporting evidence concerning the value of the property is required in the application.
+Category 2: Applications for withholding certificates based solely on a calculation of the transferor's (seller's) maximum tax liability. The following additional requirements must be included. The applicant must include a calculation of the maximum tax (MTAX) that may be imposed on the disposition, including the following information.
+Note:
+Refer to the second box below for distribution(s) in excess of Earnings and Profit (E&P)
+Additional Requirements for MTAX Calculation
+1. The amount realized by the transferor (seller) with evidence confirming this amount (such as a copy of the signed contract).
+2. The adjusted basis of the property with evidence confirming the basis claimed.
+Example:
+Schedules of depreciation allowed for tax purposes during the period the property was held and/or settlement sheet when purchased.
+3. Amounts recaptured with respect to accelerated depreciation, investment tax credit, or other items subject to recapture.
+4. The maximum long-term capital gain tax rate for individuals is 20 percent. The corporate maximum capital gain tax rate is 21 percent. However, the transferor (seller) may also submit a draft copy (DO NOT PROCESS the DRAFT COPY) of their income tax return showing the ESTIMATED MAXIMUM TAX LIABILITY (EMTAXL). The estimated taxes may differ from the above- mentioned maximum tax rates. If so, allow the taxpayer's Maximum Tax Liability (MTAXL). See Treasury Regulation 1.1445-6(c).
+5. Tentative tax owed.
+6. Amount of any increase or decrease of tax to which the transferor (seller) is subject, including any reduction to which the transferor (seller) is entitled, under a provision of a U.S. income tax treaty, as well as evidence supporting the adjustment claimed.
+Sufficient information for distribution(s) in excess of Earnings and Profit (E&P)
+Amount of total distribution(s)
+U.S. E&P Available (amount treated as dividend, sec. 301(c)(1))
+Excess Distribution after E&P (total distributions minus US E&P available)
+Shareholder basis
+Return of Capital (lesser of line 3 of this box, excess distribution after E&P, or line 4 of this box, shareholder basis, see sec. 301(c)(2))
+Gain (If line 3 of this box, excess distribution after E&P, exceeds line 4 of this box, shareholder basis, see sec. 301(c)(3))
+Tax rate on Gain
+Tax liability (Gain times tax rate on gain)
+Adjustments, if any, to the tax liability
+Category 3: Applications for withholding certificates under the special installment sales rules. Generally, the transferee (buyer) is required to fully satisfy the withholding obligations based on the amount realized. However, when the applicant supplies the computation, as described under Category 2, the gain under the installment method can result in reduced withholding. Additional requirements included in this category follow:
+Additional Requirements for Installment Sales
+1. An agreement signed by the Transferee (Buyer) "under penalties of perjury" to withhold and pay the required tax.
+2. Withhold and pay the correct percent of tax or such lesser amount, as determined by IRS, of any down payment, including any liabilities of the transferor (seller) assumed by the transferee (buyer).
+3. Withhold the correct percent or such lessor amount of each subsequent payment.
+4. Notify the IRS prior to the disposition or encumbrance of the subject property and pay over, using Form 8288, U.S. Withholding Tax Return for Disposition by Foreign Persons of U.S. Real Property Interests, and Form 8288-A, Statement of Withholding on Dispositions b Foreign Persons of U.S. Real Property Interests to the IRS the remaining amounts withheld.
+Note:
+See IRM 21.8.5.4, Form 8288-B, Withholding Certificate: Background, for the correct percent of tax.
+CATEGORIES 4, 5 OR 6 are not identified on Form 8288-B, Application for Withholding Certificate for Dispositions by Foreign Persons of U.S. Real Property Interests. Publication 515, Withholding of Tax on Nonresident Aliens and Foreign Entities, instructs the taxpayer to include a statement containing the information pertinent to the specific category for which they qualify.
+Category 4: Application for withholding based on an agreement for the payment of tax. Include the following information to establish the transferor's (seller's) maximum tax liability, or the amount otherwise required to be withheld, a signed copy of the agreement proposed by the applicant, and a copy of the security instrument proposed by the applicant.
+Category 5: Applications for blanket withholding certificates. A statement indicating a blanket withholding certificate is in effect which excuses withholding with respect to multiple disposition of property interest by the transferor (seller) during a period of no more than 12 months.
+Category 6: Applications for withholding certificates based on any other basis. Information stated above for Category 4 must be included, along with a description of the nonconforming security, and a memorandum of law and facts establishing the proposed security is valid and enforceable and adequately protects the government's interest.
+Note:
+If the criteria for Category 4, 5 or 6 are identified, forward the document to the Ogden Campus, using Form 3210, Document Transmittal to:
+Internal Revenue Service
+Attn: Classification M/S 4160
+1973 N. Rulon White Boulevard
+Ogden, UT 84404
+21.8.5.4.4 (10-01-2026)
+Clerical Function
+The applications are mailed to:
+Director, OSPC
+Accounts Management Branch
+PO Box 409101
+Ogden, UT 84409
+The clerk must take the following actions:
+Extract the applications from the envelopes and staple the envelope to the back of the application.
+Stamp the received date on the application.
+Note:
+If Form 8288-B, Withholding Certificate Application is accompanied with an original Form W-7 and Form W-7SP application with supporting documentation, transship the original Form W-7 and Form W-7SP and supporting documentation to AUSPC ITIN unit for processing. Retain the copies of the Form 8288-B and supporting information necessary to process the Form 8288-B. Take no further action until notified by the ITIN unit that an ITIN is issued.
+Determine if the forms are true processable applications or another type of inquiry.
+Review Form 8288-B and determine if the case is filed as Category 4, 5, or 6. If so, then transship the application (see paragraph 3 below for complete instructions).
+Control all Form 8288-B Certificates on the withholding certificate database to assign a control number and place them in a file folder.
+Reminder:
+If multiple transferors (sellers) or transferees (buyers) are listed on the Form 8288-B, then input all other TINs in the remarks section.
+If the case is forwarded to the Ogden Examination Branch, process as follows:
+Forward the case to the Examination Branch Attn: Classification M/S 4160, using Form 3210, Document Transmittal, noting the reason for the referral.
+Control, monitor and keep all copies of Forms 3210 submitted and acknowledged by the Examination Branch.
+If the application is Category 1, 2, or 3, then the case is worked in the Ogden Accounts Management (AM) Technical Team, Mail Stop 6731/6732. Begin assembling the Form 8288-B application case to include:
+Application
+Form 10022, Case History Sheet, (or other history sheet designated by local management).
+Copies of Form 8288-B and Form 8288-A. Form 8288-C is used for 1446(f) withholding, only.
+Control Number consists of the calendar year and a 5- digit sequential number (i.e., the first application received in 2024 will have a Foreign Investment Real Property Tax Act (FIRPTA) Control Number of "202400001" ).
+Enter the applicant's name, as it is stated on the application, on the left side of the case jacket.
+Document the FIRPTA Control Number on the application.
+Maintain the case file in numerical order within the unit.
+INTLWebApps Database - You must establish the case in the withholding certificate database using the following steps:
+Log in and select "FIRPTA" .
+Select Form 8288-B.
+Select search and enter the search criteria. Look for any duplicate cases. If a case is found, notate the file number, and provide the case to the assigned case worker. If no case is found continue creating a new case by following the remaining steps.
+Select Form 8288-B.
+Select "New" Form 8288-B.
+On the "W/A" tab enter the input date, date of transfer from line 6a, received date, withholding agent or fiduciary name and TIN from lines 4a to 4d. Click next.
+On the "Transferor" tab (seller), enter the transferor information including name, TIN from lines 4a to 4d, address, city, state, zip code, and the transferor’s country if available. This information is found on line 1 of Form 8288-B. Click next.
+On the "Transferee" tab (buyer), enter the transferee information from line 2 including name, TIN address, city, state, zip code and transferee’s country if applicable. Click next.
+On the "W/H Certificate" tab, enter the Real Property transaction description including location or property description, contract price, amount withheld or to be withheld on the sale. Check the required boxes indicating if returns were filed or taxes were paid.
+Input the contact person’s IDRS number, name, telephone number and tour of duty (TOD). Click next.
+Note:
+The TOD must be input in a 4- digit military time code, ex. 0600 for 6:00 am or 1630 for 4:30 pm. If the time is not input in a 4- digit number, it will be printed out incorrectly on the letters.
+Click Save and enter the control number the system generates on the case file.
+If an application is received with a Form 8288 / Form 8288-A, and payment, take the following actions:
+Prepare Form 4287, Record of Discovered Remittances, for the payment and hand carry the return and payment to the Deposit activity function.
+Enter action taken into the withholding certificate database.
+21.8.5.4.5 (10-01-2026)
+Processing the Withholding Certificate Application
+Review the application for completeness. If the application is complete, take these additional steps to perfect the application before entering the information in the database and issuing the withholding certificate.
+Note:
+Correspond with the transferee (Buyer) for Form 8288/ Form 8288-A, when payment is received with Form 8288-B.
+Review all supporting documentation for the application to determine the category on which the application is based , using IRM 21.8.5.4.3.
+If | Then
+1) The application is for Category 1, 2 or 3, and the package is complete
+Use Form 10022 , or other history sheet designated by local management to enter the following:
+The transferor (seller) name control, TIN, Form Number, and Tax Period.
+IRS received date. Take particular care to enter the earliest IRS received date into the database. For further information see IRM 21.5.1.4.2.4, Received Date-Determination. For applications missing the postmarked envelope refer to IRM 3.11.6.4.5.1, Determining Timeliness
+Exception:
+If the postmark shows the application was mailed on or before the date of transfer and the IRS received date is after the date of transfer, use the postmark date as the received date.
+The TE must determine allowable deductions using the settlement sheet, statements containing major improvements, copies of canceled checks or receipts, etc.
+The sale price of the property minus adjusted basis (the original purchase plus documented capital improvements, minus the allowable deductions, including any depreciation allowable) .
+Note:
+The computation of gain may not be applicable if the transaction is governed by IRC 1031 (like-kind-exchanges), IRC 1033 (involuntary conversions), or former IRC 1034 (former rollover rule).
+Do not allow taxes and interest in the calculation of adjusted basis for determining gain on U.S. real property interest.
+The taxable gain computed above is then multiplied by 20 percent for net long term capital gains for individuals and 21 percent for partnerships, corporations, estates, and trusts, which gives you the minimum tax required. The capital gains tax rate for individuals selling after less than 1 year is 37%. See Treasury Regulation 1.1445-6(c) , which anticipates other possible adjustments.
+Either adding machine tape, or the calculation work sheet is needed to support the computation for the taxable capital gain and tax required. It is imperative the tape, or calculation work sheet is attached to the application. This is the only way to identify how the IRS determined the tax.
+After the database case file information is entered, the case is ready for closing.
+2) The application is category 4, 5, or 6 | Send the application to the Ogden Examination Function
+Use the following table if the application is incomplete
+If | Then
+The application is NOT COMPLETE
+Enter on the case history sheet - the transferor's (seller's) name control, TIN, Form 8288-B and tax.
+Determine if the issue can be resolved by phone. If a number is available, initiate a telephone contact.
+If the issue is not resolved by telephone or if no number is available, notate what information is missing on the history sheets.
+Send the 3319, RFMI letter, using the database. Refer to paragraph four of IRM 21.8.5.4.2, Initial Review Form 8288-B, or Formal Letter Application for suspense period.
+Net Operating Loss (NOL) Calculation: Special attention must be paid to cases where an NOL is claimed. For purposes of calculating the maximum tax imposed upon a disposition, only take NOLs into account if:
+The transferor (seller) claiming the NOL was engaged in a trade or business in the U.S. during the three preceding tax years and has timely filed an income tax return for each of those three years. For example, a NOL claimed in 2024 the three preceding tax years are 2020 through 2024. Copies of these income tax returns should be included in the application. However, if the applicant does not include tax returns with the application, you can process the application when the necessary information is verified using IDRS. The tax examiner MUST research IDRS to verify the required tax returns were filed. You must verify the NOL with either the return or IDRS to consider it. The IRC 172 , NOLs generated in tax years beginning after December 31, 2020, generally cannot be carried back to prior years. They can only be carried forward indefinitely, and their usage is capped at 80% of taxable income per year.
+Exception:
+If a business is less than three years old, the NOL can be taken into account, but the business must have timely filed an income tax return for those years it was in existence.
+The NOL is reflected on previously filed returns.
+Note:
+Do not consider an anticipated loss to current year operations.
+The claimed NOL is not currently the subject of an examination by or dispute with the IRS (AMDIS status greater than 08).
+The transferor (seller) agrees that, if the amount of gain claimed and offset by the NOL on the application EXCEEDS the amount of the gain actually recognized and offset by a NOL when the tax return is filed for the current year, interest is due and payable on the amount subject to withholding (the difference between the amount actually withheld and the total actually due).
+The claimed NOL was not previously used to reduce withholding upon other dispositions of USRPI's or to reduce the amount of any other obligation or liability under the U.S. Internal Revenue laws.
+The transferor (seller) states in the application: At least 80 percent of its gross income subject to U.S. taxation in the year of disposition is derived from USRPI's.
+Note:
+Process Passive Activity Losses in a similar manner as Net Operating Losses.
+Transferor's (seller's) unsatisfied withholding liability: Analyze the application to determine if there is an unsatisfied liability.
+The applicant must provide a calculation of the transferor's (seller's) unsatisfied withholding liability or evidence it does not exist. That liability is the amount of any tax the transferor (seller) was required to withhold, but did not withhold, under FIRPTA, on the subject USRPI or a prior interest.
+The transferor's (seller's) unsatisfied withholding liability is included in the calculation of maximum tax liability, so the prior withholding liability may be satisfied by the transferee's (buyer's) withholding upon the current transfer. Evidence may include one or more of the following:
+Examples of Evidence — See Rev. Proc. 2000-35
+The transferor (seller) acquired the subject or prior real property interest before January 1, 1985
+A copy of Form 8288 with proof of payment of the amount shown
+A copy of a withholding certificate for the subject or prior real property, and a copy of Form 8288 with proof of payment
+A copy of the non-foreign certificate furnished by the person from whom the subject or prior USRPI was acquired, executed at the time of acquisition
+Evidence the transferor (seller) purchased the subject or prior real property interest for $300,000 or less AND a statement signed by the transferor (seller) indicating they purchased the property for use as a residence
+Evidence the person, from whom the transferor (seller) acquired the subject or prior USRPI, FULLY paid any tax imposed
+A copy of notice of nonrecognition treatment provided to the transferor (seller) by the person from whom the transferor (seller) acquired the subject or prior USRPI, or
+A statement signed by the transferor (seller) under penalties of perjury, giving the facts and circumstances to support the transferor's (seller's) claim no withholding was required under FIRPTA with respect to the transferor's (seller's) acquisition of the subject or prior real property.
+Refer to the following chart about Form 8288-B line 8 processing:
+If ... | And ... | Then ...
+1) Line 8 is marked yes | The applicant does not provide the unsatisfied withholding liability calculation | Call or correspond with the applicant to request the calculation
+2) The applicant responds within the given time frame | The applicant provides the calculation | Continue processing the application
+3) The applicant cannot provide the calculation, or does not respond within the given time frame | | Reject the application as incomplete
+4) Line 8 is marked no | The applicant does not provide the required evidence of no withholding liability | Call or correspond with the applicant to request the evidence required under Section 1445
+5) The applicant responds within the given time frame | The applicant provides the required evidence | Continue processing the application
+6) The applicant cannot provide the required evidence, or does not respond within the given time frame | | Reject the application as incomplete.
+Installment sales: When the application identifies Installment Sales (CAT 3), take the following steps.
+Follow the instructions in (2) above.
+Ensure the installment Payment amount is in accordance with the installments approved on Form 8288-B or the application submitted.
+The 1997 Taxpayer Relief Act replaced Section 121 one- time exclusion and Section 1034 roll-over provision with amended Section 121, that generally allows a taxpayer (including Nonresident Aliens) to exclude up to $250,000 ($500,000 for certain joint returns) of gain on the sale of property if the property was owned and used as the taxpayer's principal residence for at least two of the last five years before the sale or exchange. The exclusion can be used on a continuing basis, but not more frequently than once every two years. This became effective on sales after May 6, 1997.
+Exception:
+The exclusion is not available to Expatriate Nonresident Alien Individuals subject to IRC 877(a)(1) because they gave up their U.S. residency for the principal purpose of tax avoidance.
+21.8.5.4.6 (11-13-2008)
+Transactions Affecting the FIRPTA Tax Calculation
+Many transactions affect the FIRPTA tax calculation in addition to NOLs. This subsection describes some of the transactions taken into account.
+21.8.5.4.6.1 (10-01-2026)
+Section 1031 Like-Kind Exchanges
+For like-kind exchanges started on or before December 31, 2017: Under IRC 1031 (like-kind exchanges), no gain or loss is recognized if property which is held for productive use in a trade or business or for investment is exchanged for property of like-kind held for use in a trade or business or for investment. The words like-kind reference the nature and character of the property and not to its grade or quality. Examples that qualify as like-kind include: A city duplex for farmland, improved land for unimproved land, city real estate for a farm or ranch, or investment property NOT INVOLVING REAL PROPERTY and investment property of like-kind . Listed below are some types of property that do not qualify for like-kind exchange:
+Stock in trade or other property held primarily for sale
+Stock, bonds or notes
+Other securities or evidence of indebtedness or interest
+Interest in a partnership
+Certificates of trust or beneficial interest
+Chooses in action (A right to property rather than actual possession).
+Note:
+For other qualifications see IRC 1031 and related regulations.
+For like-kind exchanges started on or after January 1, 2018: under IRC 1031, (like-kind exchanges), no gain or loss is recognized if real property which is held for productive use in a trade or business or for investment is exchanged for real property of like-kind used in a trade or business or for investment. The words "like-kind" reference the nature and character of the property and not to its grade or quality. (For example: A city duplex for farmland, improved land for unimproved land, city real estate for a farm or ranch, or investment real property and investment real property). Real property located in the United States is not of like-kind to real property located outside the United States. The following types of property do not qualify for like-kind exchange treatment:
+Property that is not real property
+Real property held primarily for sale
+Real property held for personal purposes such as a taxpayer’s residence.
+The disposition of U.S. real property interest by a foreign person, including a disposition that is part of a transaction that qualifies for section IRC 1031 non-recognition treatment, is subject to FIRPTA withholding. To qualify for relief under FIRPTA, a transferor (seller) must meet all the requirements of IRC 1031 and related regulations. The transferor (seller) must also file a Notice of Nonrecognition with the IRS and with the transferee (buyer), but no Notice is allowed (accepted) if the following exists:
+The transaction does not quality for nonrecognition in its entirety.
+If the transaction is a non-simultaneous like-kind exchange where the transferee (buyer) (a) can’t determine the exchange is completed and (b) can’t determine all the conditions for nonrecognition have been met at the time for paying the withholding tax and filing the Form 8288, U.S. Withholding Tax Return for Dispositions by Foreign Persons of U.S. Real Property Interests.
+Note:
+In this case, withholding is only excused if a withholding certificate is obtained. See Treasury Regulation 1.1445-2(d)(2)(ii), (iii) and (iv).
+21.8.5.4.6.1.1 (10-01-2016)
+Requests for Withholding Certificates for Section 1031 Transactions
+A taxpayer (transferor or transferee) may request a withholding certificate (in lieu of a notice described above, if applicable) with respect to a like-kind exchange under IRC 1031 as a transaction subject to a nonrecognition provision. See Treasury Regulation 1.1445-3(b)(6).
+An application for a withholding certificate submitted by a taxpayer is especially helpful in determining if the requirements of IRC 1031 are met because the applicant must include information substantiating the requirements. Also, if the application is properly submitted, the withholding on deferred like-kind exchanges is not required within 20 days of the date of transfer.
+21.8.5.4.6.2 (10-01-2026)
+Distributions from Real Estate Investment Trusts (REITS)
+REITS include business trusts or corporations with substantial passive real estate investments. REITS are classified as publicly traded or privately held, as well as domestically controlled or foreign controlled. A REIT normally qualifies as a U.S. Real Property Holding Corporation (USRPHC), which means any interest in that corporation qualifies as a U.S. Real Property Interest (USRPI). However, the PATH Act excludes certain REIT interests held by qualified shareholders from the definition of USRPI for dispositions and distributions by REITs on or after December 18, 2015. See IRC 897(k)(2) for more information. In addition, if a REIT is domestically controlled, an interest in that REIT is not a USRPI. Accordingly, gain on the sale of the stock in a domestically controlled REIT is generally not subject to tax under IRC 897(a). However, distributions from a domestically controlled REIT attributable to sales or exchanges of USRPIs are generally subject to tax under IRC 897(a) pursuant to IRC 897(h)(1).
+A domestically controlled REIT has less than 50 percent of the Fair Market Value (FMV) of its outstanding stock directly or indirectly held by foreign persons (i.e., non-resident aliens, foreign corporations, foreign estates and any other person that is not a U.S. person) during the five-year period ending on the applicable determination date (Sec. 897(h)(4)(B) and (D)).
+A foreign controlled REIT has 50 percent or more of the FMV of the outstanding stock owned by foreign persons. An interest in the foreign controlled REIT constitutes a USRPI. See IRC 897(h).
+To determine whether a REIT is domestically controlled, one must "look through" its "look through owners" . See Treas. Reg. 1.897-1(c)(3)((ii) - (v). A non-look through owner includes (among others) an individual, a domestic C corporation, a nontaxable holder, a foreign corporation (including a foreign government), a publicly traded partnership (domestic or foreign), a public RIC, an estate (domestic or foreign), an international organization, and a qualified foreign pension fund (including any part thereof). A look-through person is defined as any person other than a non-look-through person. Thus, for example, a look-through person includes a REIT that is not a public REIT, an S corporation, a partnership (domestic or foreign) that is not a publicly traded partnership, a RIC that is not a public RIC, and a trust (domestic or foreign).
+Generally, one does not look through domestic C corporations. Note that regulations finalized in 2024 (the 2024 regulations) required one to look through foreign controlled non publicly traded domestic C corporations. See Treas. Reg. 1.897-1(c)(3)(iii)(B). However, regulations were proposed in October 2025 (the October 2025 proposed regulation) to withdraw that part of the 2024 regulations. See REG-109742-25. The October 2025 proposed regulation, when finalized, would be applicable to transactions occurring on or after October 20, 2025, the date the October 2025 regulations were proposed, or at the taxpayer’s choice, on transactions occurring after April 25, 2024, i.e., when the 2024 regulations became applicable. In addition, the taxpayer may rely on the October 2025 proposed regulation for transactions occurring prior to the finalization of the proposed regulations. Therefore, in practice, one is not required to look through any domestic C corporation.
+A REIT can certify to its direct or indirect owners that it is domestically controlled. As revised, the final regulations confirm that the REIT may voluntarily provide a statement in response to a request from a transferor {selling shareholder} certifying that an interest in the REIT is not a USRPI because the REIT is domestically controlled.
+For the purpose of determining whether Qualified Investment Entities (QIEs), i.e., a REIT and certain RICs are domestically controlled, the PATH Act provides the following rules will apply beginning on December 18, 2015
+A person holding less than 5 percent of any class of stock of a QIE which is regularly traded on an established securities market in the United States at all times during the testing period is treated as a U.S. person unless the QIE has actual knowledge such person is not a U.S. person.
+Any stock in a QIE held by another QIE is treated as held by a foreign person if
+Any class of stock of such other QIE is regularly traded on an established securities market, or
+Such other QIE is a RIC that issues certain redeemable securities.
+Notwithstanding the above, the stock of the QIE is treated as held by a U.S. person if such other QIE is domestically controlled.
+Stock in a QIE held by any other QIE not described above is treated as held by a U.S. person in proportion to the stock ownership of such other QIE which is (or is treated as) held by a U.S. person.
+21.8.5.4.6.2.1 (10-01-2026)
+Calculating the Gain on a REIT Distribution
+If a REIT makes a distribution to foreign persons and the distribution is attributable to gain realized by the REIT from the sale or exchange of a USRPI, the foreign person is taxed on that gain under IRC 897(h)(1).
+The distribution is treated as an IRC 897 gain to the extent the distribution is attributable to gain realized by the REIT from the sale or exchange of a USRPI.
+The REIT is required to withhold at 21 percent on any distribution treated under IRC 897(h)(1) as a gain realized by a nonresident alien individual or foreign corporate shareholder from the sale or exchange of a USRPI. See IRC 1445(e)(6).
+The amount subject to withholding under IRC 1445 is the amount of the distribution determined with respect to each share, or certificate of beneficial interest, designated by the REIT as a capital gain dividend multiplied by the number of shares or certificates of beneficial interest owed by the foreign person. See Treasury Regulation 1.1445-8(c)(2)(ii)(A).
+21.8.5.4.6.2.2 (10-01-2026)
+Reporting and Paying Over Withheld Amounts
+The withholding agent responsible for withholding and reporting is the REIT or nominee on behalf of another domestic or foreign person. For purposes of IRC 1445, a nominee is a domestic person who holds an interest in a partnership, trust, or REIT (See Treasury Regulation 1.1445-8(d)). A REIT's nominee status is determined in accordance with Treasury Regulation 1.1445-8(b)(3).
+Withholding and reporting for REITS is not done on Form 8288 and Form 8288-A.
+Withholding and reporting is done on Form 1042 Annual Withholding Tax Return for U.S. Source Income of Foreign Persons and Form 1042-S Foreign Person’s U.S. Source Income Subject to Withholding. See Reg. 1.1445-8(g).
+≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ notify the withholding agent of the correct Form 1042 withholding and reporting procedures for future filings. The withholding agent should not amend its filings for the same transaction again using Form 1042 and Form 1042-S which might result in "double withholding" . See Reg. 1.1445-5(b)(1).
+21.8.5.4.6.3 (10-01-2011)
+Estates and Stepped-up Basis
+In general, the basis a taxpayer uses for property received from a decedent, by bequest or inheritance, is the fair market value of the property at the date of the decedent's death. This is known as the stepped-up basis.
+Example:
+A decedent owns a home originally purchased 20 years ago for $100,000. On the day the decedent dies, the fair market value of the home is $320,000 and the decedent bequeaths the home to the taxpayer. The taxpayer is generally allowed to use the stepped-up basis of $320,000 per IRC 1014(a) resulting in an increased basis to the home.
+A foreign person making a disposition of the property in the U.S. must verify the stepped-up basis.
+Verify the stepped-up basis following the same procedures used in verifying the basis for a Category 2 (Maximum Tax) application. See IRM 21.8.5.4.3, Categories for Withholding Certificate.
+Note:
+This rule does not apply for decedents who died in 2010 and whose executors make an election under IRC 1022. See paragraph 4 below for more information.
+The executors of the estates of decedents who died during 2010 may elect out of the estate tax system and may instead apply the provisions of IRC 1022. If this election is made, there is no stepped-up basis. The taxpayer acquiring property from the decedent receives a basis equal to the lesser of the adjusted basis of the property when in the hands of the decedent, or the fair market value of the property on the date of the decedent's death.
+21.8.5.4.7 (10-01-2026)
+The Application and the Database
+After the forms are reviewed for completeness enter the information into the database to update the record and generate the correct letters to the transferor (seller) and transferee (buyer). When entering a Form 8288-B into the database take particular care to enter the earliest IRS received date into the database. For further information see IRM 21.5.1.4.2.4, Received Date-Determination. For applications missing the postmarked envelope refer to IRM 3.11.6.5.5.1, Determining Timeliness
+Refer to your FIRPTA and Foreign Partnership Withholding Job Aid, Catalog Number 50568X, for instructions on the Withholding Certificate database.
+Take note once the Form 8288-B information is entered into the database and the record entry is saved; a control file number is automatically assigned by the computer. The control file number consists of the current year being processed and a five- digit number (i.e., yyyynnnn, 202400001 for the first file number entered).
+21.8.5.4.8 (03-03-2020)
+Follow-up on Rejected and Reduced Withholding Amount Forms 8288-B
+When a Form 8288-B, Application for Withholding Certificate for Dispositions by Foreign Persons of U.S. Real Property Interests is rejected, or issued for a reduced withholding amount, the transferee (buyer) is instructed to file Form 8288 within 20 days of the date of the rejection, but only if the transfer took place. Otherwise, the transferee (buyer) or transferor (seller) should inform the IRS the transfer did not take place. This will ensure the filing of required returns, and if not, then a follow up system is in place.
+Every Monday, the INTLWebApps Database matches the Form 8288-BDisposal Code 04 (Rejected) or 05 (Unprocessable-Late) cases against the 8288 Database when the 8288-B follow-up list is being generated.
+A Disposal Code 04 case enters the 8288-B Follow-up program 90 days after the initial contact rejection letter was issued. A Disposal Code 05 case enters the Form 8288-B Follow-up program 70 days after the initial contact unprocessable letter was issued.
+Every Monday (weekly basis), the Unit Manager, or Lead Tax Examiner, accesses the FIRPTA Database main menu screen. Once at the FIRPTA menu, select Menu Option "Form 8288 Audit" . Now select "Audit Search" .
+This will bring up the report menu window where you will enter the "Monday date" , in the "Follow Up Date field " . Select the Disposal Code(s) then select the "Search By Disposal Code" button. This updates the database status indicator to "S" for aged cases and generates the report.
+Reminder:
+This action initiates the database search between the 8288 files and the disposal code 04 and 05 8288-B files.
+Review the 8288-B report list and additional research performed against the 8288 Database before a second contact letter is issued.
+There are a number of statuses used in processing Form 8288-B follow-up cases. The statuses become effective only after the initial (70 days or 90 days) pending days have expired. The following table identifies the status code and their meaning:
+Status Code | Meaning
+1) S | "Selected" - The computer compiles data comparison between the 8288-B DC 04 and 05 cases against the 8288 Database.
+2) F | "Found" - The computer assigns this status to all cases for which a Form 8288 is located.
+3) W | "Wait" - After the second contact letter is printed, the computer waits 90 days for a response or action taken in the account before automatically changing the status to "R or N" .
+4) N | "No Response" - The applicant did not respond to second contact letter. This status is computer- generated 90 days after the computer has performed a second search of the 8288 Database, which is after the second contact letter has expired. However, if the amount realized is ≡ ≡ ≡ ≡ ≡ ≡ or greater, the computer will assign a "T" status, the application will appear on the weekly follow-up report for transshipping.
+5) R | "Responded Manually" - Input this status when a return is located by the tax examiner while working on the taxpayer's correspondence response received from the transferee (buyer).
+6) T | "Transship Manually" - This status automatically updates when all cases for which the 90- day pending time frame (W status) has expired and/or no response to the second contact letter was or wasn't received. Manually input "T" status for correspondence received before the 90 day expiration resulting in tax due and no payment is received.
+Reminder:
+The amount realized field must be ≡ ≡ ≡ ≡ ≡ ≡ ≡ or greater.
+Use the following table to update the status.
+Form 8288-B Status Update Table
+Select "Form 8288 Audit" from the FIRPTA menu, then select "Audit Search"
+Query the record by inputting the Follow Up Date, then choose "Selected" from the drop- down menu. Press "Search by Follow up Status" to run the report. The selected case information will appear on screen and show a status of "S" for "SELECTED"
+To change the status, select the case control number for editing. You must enter the correct status character found on the withholding certificate page as referenced in paragraph 7 above. Enter either "R" to indicate the transferee (buyer) has "responded" to the initial letter with an acceptable response, or "T" to indicate the transferee (buyer) has responded without payment and amount realized is ≡ ≡ ≡ ≡ ≡ ≡ ≡ or greater.
+Depress the SAVE button to save the status update change.
+In order to print the second contact Letter 3534, select "Print" from the Form 8288 Audit menu. Select "Generate Letter 3543" to print the letter.
+To check the status responses on all cases where a 3543 letter was sent select "Form 8288 Audit" from the FIRPTA menu and search by Follow-up Status. The status is a "W" .
+21.8.5.4.9 (10-01-2015)
+Updating the database
+A "W" status automatically generates when the second contact letter is printed from the INTLWebApps database. . This action alerts the computer to schedule a systemic follow-up 90 days from the date of the letter.
+If a Form 8288 return is filed within 90 days from the initial letter, the computer will not select that "rejected / non-processable" case for the follow-up program.
+If the follow-up program does not locate a Form 8288 filing within 90 days from the initial letter, it will select the "rejected / non-processable" case for the follow-up process.
+If the transferee (buyer) corresponds to inform the IRS the sale did not go through, take the following action:
+Select Menu Option "Form 8288 Audit" .
+Depress the "Select Audit Search" button.
+Enter the follow up dates in the applicable field(s) and depress the "Search by Follow-up status" button.
+To change the status, select the case control number for editing. Enter the correct status character found on the withholding certificate page as referenced in paragraph 7 of IRM 21.8.5.4.8, Follow-up on Rejected and Reduced Withholding Amount Forms 8288-B. Enter an R in the status field to indicate no further follow-up is required.
+In the remarks field, enter the reason for the status change and your employee profile number.
+Depress the SAVE button.
+Repeat the above steps to query another case.
+If the status does not change within 90 days from the date of the second contact letter, the computer will perform a secondary search of the 8288 database to locate a return. If an 8288 return is not located by the computer and the amount realized is ≡ ≡ ≡ ≡ ≡ ≡ ≡ or greater, the computer will assign a "T" status and case will appear on the weekly follow-up report for transshipping. Otherwise, the computer will assign an "N" status.
+The INTLWebApps system will select cases with a "W" status, as well as new disposal code 04 and 05 cases to match them against the 8288 database.
+If an 8288 is found, the status will update to "F or R" and no further action is required.
+If no data is found in the 8288 database the case will appear on the follow-up report.
+After a second contact letter (3543) is issued, suspend the case in the system for another 90 days. If after 90 days, no 8288 is found or the taxpayer does not respond, the status updates to a "T" indicating a potential transfer to Small Business Self Employed (SBSE) International Examination.
+21.8.5.4.10 (03-29-2013)
+Referrals to SBSE International Examination
+When a rejected (disposal code 04) or unprocessable (disposal code 05) 8288-B reaches a "T" status and the case cannot be resolved in the FIRPTA Unit, refer the case to SBSE International Examination. Refer only those cases where the amount realized on the sale of the USRPI is ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ or greater. If the amount realized is less than ≡ ≡ ≡ ≡ ≡ ≡ ≡, enter status code "R" .
+On a weekly basis, the designated employee selects "Option 4" from the 8288-B Follow-up on Rejected or Non-Processable Applications menu.
+A listing generates showing cases still open and in "T" status.
+Before transshipping the case to SBSE International Examination, verify the 8288 Batch work is current in processing to ensure if the taxpayer has filed within the last 90 days the return will have been processed. If not current, search the existing batch work within the unit. If more research is warranted complete it before transferring the case.
+If transfer to SBSE International Exam in Ogden is required, prepare a Form 3210, Document Transmittal and address it to:
+Internal Revenue Service
+Attn: Classification M/S 4160
+1973 Rulon White Boulevard
+Ogden, UT 84404.
+All completed cases must show a status of R, N, or T.
+21.8.5.4.11 (10-01-2026)
+Request for an Early FIRPTA Refund
+The transferor (a foreign person or entity seller) may request an early refund of the FIRPTA tax paid on Form 8288 prior to the date on which the transferor's tax return is due (without extensions) if they received an approved withholding certificate reducing or eliminating the FIRPTA tax withholding that was paid.
+The transferor's (seller's) request for an early refund must be made in the form of a letter or a Form 843, Claim For Refund and Request for Abatement, and must:
+Be signed by the transferor (seller)
+Contain the transferor's (seller's Social Security Number (SSN), Individual Tax Identification Number (ITIN), or Employer Identification Number (EIN)
+Have a copy of the withholding certificate attached (secure one from database if not attached)
+Have a stamped copy of Form 8288-A, Copy B attached.
+Note:
+At times, a request for an early refund is attached to the Form 8288-B application. If a reduced or zero withholding certificate is approved, process the request for an early refund.
+An Early FIRPTA refund is issued within the same year of withholding. Therefore, no interest is paid on the refund.
+Note:
+If a telephone inquiry is received about an early FIRPTA refund that has been delayed, assistors will research IDRS to determine if the refund has posted. If the refund has not yet posted the assistor will explain the 90-day processing time frame to the caller. See IRM 21.8.5.4.2, Initial Review Form 8288-B or Formal Letter Application, for information about the 90- day time frame for processing the Form 8288-B.
+Use IDRS Letter 12C, Individual Return Incomplete for Processing: Forms 1040, 1040A or 1040EZ, Letter 3104C, FIRPTA and Foreign Partnership Withholding Tax Return Processing, Withholding Certificate Checklist Letter 3319, or the telephone to request from the transferor (seller) a signature, Form 8288-A Copy B, or a Taxpayer Identification Number. Suspend case for 30 days (45 days if foreign address) before disallowing the claim.
+Note:
+Do not request a copy of the Form 8288-A Copy B if the information to process the early refund is verified using the INTLWebApps database.
+Upon receipt of all the required information, the FIRPTA early refund claim is complete.
+Note:
+The Ogden FIRPTA team at OSPC, MS 6731 processes FIRPTA Early Refunds.
+Prior to processing the early refund request, research the foreign person's TIN to look and see if the transferor (seller) has an existing balance due on Master File or Non-Master File, or a "V-" or "-V" freeze code.
+If a "V-" freeze is located, then a balance due account is present. If no balance is due and no -V freeze is present or the rapid refund requested exceeds the balance due.
+NMF Form 8288: Transfer the funds via Form 2424, Account Adjustment Voucher (use the Claim Received Date as the credit date on Form 2424, and the date of payment as the debit date on Form 2424) to the Balance Due account. The remainder of the money (if any) is refunded to the foreign person.
+BMF Form 8288: Transfer the funds via IDRS Command Code ADD24 to the balance due account. The remainder of the money (if any) is refunded to the foreign person.
+If a "-V" freeze is located, review IRM 21.5.6.4.44 , -V Freeze, to determine if the -V freeze was caused by the filing of a bankruptcy. Contact insolvency only if the -V freeze is caused by a bankruptcy closing code, otherwise process the refund following established procedures.
+21.8.5.4.11.1 (10-01-2026)
+Processing a BMF Early FIRPTA Refund
+Complete Request (BMF): If the request for an early refund is complete and the Form 8288-A, credit is verified via the database, take the following action to issue the early refund:
+Verify the TIN used by the claimant is valid. For example, if an ITIN is used verify the ITIN is not deactivated.
+Access the Form 8288 account on Command Code TXMOD (if the TIN is an SSN or ITIN, use a definer "V" at the end of the TIN) with MFT 17.
+Enter IDRS Command Code "REQ54."
+Input a tax decrease using Transaction Code (TC) 291 (the decrease amount is the difference between the TC 150 tax amount and the amount shown as due on the withholding certificate).
+Use FLC 60.
+Use Blocking Series 15.
+Use Hold Code 4.
+Enter the W/H Cert File Number in the "Remarks."
+Prepare IDRS Manual Refund, Form 5792, and use the correct Line Code 11 through 15. For line code information refer to IRM 2.4.20-12, Description of line item numbers.
+Note:
+No credit interest is paid on Early FIRPTA Refunds.
+Enter a TC 971 with Action Code 037, and the SSN of the person receiving the refund.
+Once the IDRS Manual Refund is prepared, use IDRS Command Code RFUNDR to enter the refund online.
+Access the transferor's (foreign person/entity selling the property) IDRS account, Form 1040-NR, U.S. Nonresident Alien Income Tax Return, (Form 1120-F, U.S. Income Tax Return of a Foreign Corporation or Form 8804, Annual Return for Partnership Withholding Tax (Section 1446)) and input a REQ77 action. At the FRM77 screen, input TC 971 with Action Code 650 and the amount of the refund in the existing money field.
+Note:
+When the transferor's (seller's) income tax return is filed the following tax year, and the FIRPTA credit is being claimed, a TC 570 .00 generates. This causes an accounts maintenance "Prior Early Refund" transcript to generate to the FIRPTA unit. This transcript generates to prevent the IRS from issuing an erroneous refund to the transferor (seller) on the same FIRPTA credit, previously refunded to the transferor (seller) from the Form 8288, MFT 17 account.
+Monitor the manual refund until it posts to the module. See IRM 21.4.4.6.1, Monitoring Manual Refunds.
+21.8.5.4.11.2 (10-01-2026)
+Working the "Prior Early Refund" Transcripts
+Review the transcript to see if the taxpayer is claiming the same FIRPTA withholding credit on the income tax return.
+If claimed, then reverse the duplicate FIRPTA credit in the account with a TC 290 .00, and a credit reference number 332 (with a minus), which will post as a TC 767. Send the taxpayer IDRS Letter 3104C and explain the FIRPTA credit was previously refunded.
+If the same FIRPTA credit is not being claimed, then input a TC 571 .00 to release the freeze and refund.
+If the FIRPTA credit on the tax return is greater than the TC 971 Action Code 650 amount refunded to the transferor (seller) from the Form 8288 account, review the return for the Form 8288-A, or to see if the credit is claimed again or in addition to another amount. If the FIRPTA credit is being claimed again, reduce the FIRPTA credit by the TC 971 AC 650 amount, via a REQ54 adjustment and make sure the other Form 8288-A credit is verified on Form 13698.
+Note:
+Send the taxpayer IDRS Letter 3104C and explain the reduction in refund was caused by the FIRPTA credit being previously refunded.
+21.8.5.5 (10-01-2021)
+IRC 897(i) Elections
+Under IRC 897(i), a foreign corporation may make an 897(i) election if it meets ALL four of the following conditions. The foreign corporation MUST:
+Hold a U.S. Real Property Interest (USRPI) at the time of the election
+Be entitled to nondiscriminatory treatment with respect to its USRPI under any treaty to which the U.S. is a party
+Make an 897(i) election by filing a document described in Treasury Regulations 1.897-3 and Treasury Decision 9082 and pay tax on prior dispositions
+Be a U.S. real property holding corporation (Treasury Regulation 1.897-8T(b)).
+Note:
+The revised regulations listed in Treasury Decision (TD) 9082 require the applicant provide the IRS with their EIN on the election request. This mandatory requirement is effective November 4, 2003. If the 897(i) Election request does not have an EIN, deny the application.
+The foreign corporation must supply a general statement indicating an election under section 897(i) is being made. This statement must be signed by a responsible corporate officer (or duly authorized person) under penalty of perjury. No particular format is required for this statement.
+A foreign corporation that makes an election under section 897(i) of the IRC is not treated as a domestic corporation for purposes of ANY OTHER provision of the Code or treasury regulations except that it is treated as a domestic corporation for purposes of IRC 1445.
+An election, once made, may be revoked only with the consent of the Secretary of the Treasury.
+21.8.5.5.1 (10-01-2013)
+FIRPTA Coordinator Responsibilities
+The Foreign Investment in Real Property Tax Act (FIRPTA) Coordinator is the Examination Revenue Agent (RA) located at Ogden Service Center (OSC). The RA serves as a resource for the FIRPTA tax examiner processing the election under IRC 897(i) and for handling Withholding Certificates under Category 4, 5 and 6.
+The FIRPTA Coordinator assists the Ogden Technical Team by providing technical expertise about an 897(i) election.
+21.8.5.5.2 (10-01-2009)
+897(i) Election with No Payment
+Applications are made in the form of a letter or document under Treasury Regulation 1.897-3(c)(1). The letter or document must:
+State "An election under section 897(i) is being made"
+Contain the signature of a responsible corporate officer, verified under penalty of perjury that the statement and all other documents submitted are true to his/her knowledge and belief (1.897-3(c)(1))
+Demonstrate the applicant is a USRPHC (Treasury Regulation 1.897-–8(b))
+Contain general information with regard to the foreign corporation (1.897-3(c)(1)(i)): Name, Address, Identifying number, and Place and Date of Incorporation
+Identify the Tax Treaty and Article under which the foreign corporation is seeking nondiscriminatory treatment (1.897-3(c)(1)(ii))
+Describe the USRPI (1.897-3(c)(1)(iii)), dates acquired, adjusted basis, fair market value on date of election, or book value if not a U.S. real property holding corporation under 1.897-2(b)(2).
+In addition, the following statements must be attached to the election request:
+Waiver of Treaty Benefits (1.897-3(c)(2)): A statement that the electing foreign corporation is waiving treaty benefits with respect to any gain or loss from the disposition of a USRPI during the period in which the election is in effect.
+Consent to Taxation (1.897-3(c)(3)): A binding agreement to treat as though it was a domestic corporation, any gain or loss recognized upon the disposition of any USRPI during the period in which the election is in effect AND the disposition of any property acquired in exchange for a USRPI in a nonrecognition transaction.
+Interest-holders' consent to election (1.897-3(c)(4)): From each person holding an interest in the corporation, a signed consent to the making of the election and a waiver of U.S. treaty benefits (1.897-3(c)(4)(i)), and a list that describes and identifies each interest holder's interest. State type, amount and fair market value as of election date.
+Corporation's retention of interest-holders' consent (1.897-3(c)(4)(i)) : A corporation need not comply with 1.897(c)(4)(i) if it complies with the following requirements: 1. The corporation must place a legend on each outstanding certificate for shares of its stock that reads substantially as follows: "[Name of corporation} has made an election under section 897(i) of the United States Internal Revenue Code to be treated as a U.S. corporation for certain tax purposes, and any purchaser of this interest may therefore be required to withhold tax at the time of purchase." The corporation must certify the foregoing requirement is met. 2. The corporation must include with its election a statement the corporation has received both a signed consent to the making of the election and a waiver of U.S. treaty benefits with respect to gain or loss from the disposition of an interest in the corporation from each person who holds an interest in the corporation on the date the election is made. 3. The corporation must include with its election a list describing the interest in the corporation held by each interest-holder. The list need not identify the interest-holders by name, but must set forth the type, amount, and fair market value of the interests held by each. 4. The corporation must include with its election an agreement that the corporation will keep all signed consents and waivers for a period of three years from the date of the election and supply the documents within 30 days of a request.
+Statement regarding prior dispositions (1.897-3(c)(5)) stating: No interest in the corporation was disposed of during the shortest of; the period from 6/19/1980 through the election date; or, the period from the date on which the corporation first holds a USRPI through the election date OR the five-year period ending on the date of election.
+Exception:
+If a corporation is unable to state that no such dispositions are made, it may make the 897(i) election ONLY if it says it has complied with the requirements of 1.897-(d)(2) (Election after disposition of stock).
+21.8.5.5.3 (10-01-2009)
+897(i) Election with Payment
+An Election after Disposition of Stock IRC 1.897-3(d)(2) may be made after a disposition, if the requirements of either IRC 1.897-3(d)(2)(i) or IRC 1.897-3(d)(2)(ii) are met.
+IRC 1.897-3(d)(2)(i) - Payment of any tax which would have been imposed upon all persons who had disposed of interests. Such payment must be made by the later of the date the election is made, or the date on which payment of such taxes is otherwise due. The taxpayer must also include any interest that would have accrued, had tax actually been due with respect to the disposition. When a payment is made by a present holder of an interest, the basis of the person's interest shall be increased to the extent of the amount paid.
+IRC 1.897-3(d)(2)(ii) - Each person acquired an interest in the electing corporation took a basis in the interest equal to the basis of the interest in the hands from which the interest was acquired, increased by the sum of any gain recognized by the transferor (seller) of the interest and any tax paid under chapter 1 by the person that acquired the interest, if such interest was acquired after 6/18/80.
+Adequate proof of basis: The corporation must establish the basis and amount gain realized by all persons.
+Anti-Abuse rule IRC 1.897-3(e) - A corporation otherwise eligible for an IRC 897(i) election, may do so only by complying with the requirements of Treasury Regulation 1.897-3(e)(2) during the period described in Treasury Regulation 1.897-5(c)(5):
+Prior to receipt of USRPI by electing corporation, the stock in such corporation (or in any corporation controlled by such corporation) was acquired in a transaction in which the transferee (buyer) of such stock, obtained an increase in basis in the stock over the adjusted basis of the stock of the transferor (seller); AND
+The full amount of gain realized by the transferor (seller) was not subject to U.S. tax; AND
+The electing corporation received the USRPI in a transaction to which IRC 897(d)(1)(B) or IRC 897(e)(1) applies providing for nonrecognition of gain.
+Recognition of gain. A corporation which is otherwise eligible to make an election under Section 897(i), may do so only by complying with the requirements set out in the Reg. 1.897-3(e)(1) (Anti-Abuse Rule). Such amount must be paid only if the stock of the electing corporation would have constituted a USRPI had it made the election before the acquisition. Such amount must be paid by the later of the date of the election OR the date on which such tax would otherwise be due. Also, must include any interest that would have accrued had tax actually been due with respect to the disposition.
+Definition of control. For purposes of the Anti-Abuse rule, a corporation controls a second corporation if it holds 80 percent or more of the total combined voting power of all classes of stock entitled to vote; AND holds 80 percent or more of the total number of shares of all other classes of stock of the second corporation.
+If the election was signed by someone other than a correct corporate officer, a valid Power of Attorney (POA) must be attached.
+Note:
+Forward Form 2848, Power of Attorney and Declaration of Representative to the Centralized Authorization File (CAF) Unit for input to IDRS and/or assignment of a CAF number.
+The approved taxes and interests paid are NON-REFUNDABLE.
+21.8.5.5.4 (12-13-2011)
+Direct Receipt Instructions
+An application for an IRC 897(i) election is mailed to:
+Ogden IRS Campus
+Accounts Management
+PO Box 409101
+Ogden, UT 84409
+These applications get hand carried to the FIRPTA Processing Unit within the Campus.
+The case is assigned to a tax examiner who performs the duties of perfecting the application.
+The tax examiner determines whether to request more information using the Checklist Letter 3495 , issue acceptance acknowledgment Letter 3496 , or reject the application using IDRS Letter 3064C, to the foreign corporation.
+21.8.5.5.5 (12-13-2011)
+Reviewing for Completeness
+The IRS "must" either issue the acceptance acknowledgement Letter 3496 within 60 days of receipt of the IRC 897(i) Election application, correspond for more information using Checklist Letter 3495, or issue a rejection of the election using IDRS Letter 3064C.
+Note:
+When more information is required to process the election request, the IRS must immediately contact the applicant, or duly authorized agent, in order to meet the 60- day response time frame.
+Completely review the application for all required information. If information is missing, correspond with the applicant, or duly authorized agent, by using checklist Letter 3495.
+The checklist is also provided to help you in reviewing the election application for completeness under IRC 897(i).
+After receiving the requested information, incorporate it with the original application.
+After final determination is made, issue acceptance acknowledgement Letter 3496 to inform the applicant, or their duly authorized agent of the approval.
+Reminder:
+Due to the nature of the application, an Acceptance or Rejection letter must be issued within"60 days" from the initial receipt date. A copy of the letter is printed for the applicant and a copy retained with the IRS file.
+Retain all IRC 897(i) Elections in record storage with a destruction date of 10 years from the date of record storage.
+21.8.5.5.6 (12-13-2011)
+The 897(i) Elections Package
+Assemble the election application package to include the following in the order referenced:
+FIRPTA Input Document
+Information Checklist
+Application
+Any other documents enclosed, such as the Power of Attorney (POA), etc.
+Note:
+Forward Form 2848, Power of Attorney and Declaration of Representative to the Centralized Authorization File (CAF) Unit, for input to IDRS and/or assignment of a CAF number.
+21.8.5.6 (10-01-2026)
+Notices Transferor (Seller) is Not Subject to FIRPTA Withholding
+IRC 897 and IRC 1445 generally require the transferee (buyer) of a U.S. real property interest withhold the required percent of the amount realized by a foreign person. In some cases, withholding equal to 37 percent of the gain realized by the transferor (seller) is required. A U.S. real property interest is any interest in either:
+Real property located in the U.S. or the U.S. Virgin Islands
+A domestic corporation, unless it is shown the corporation was not a U.S. real property holding corporation (USRPHC) during the previous 5 years (or during the period in which the transferor (seller) held the interest, if shorter)
+Certain personal property associated with the use of real property.
+21.8.5.6.1 (05-20-2008)
+Exceptions to FIRPTA Withholding
+Withholding is not required if a U.S. real property interest is disposed of in a nonrecognition transaction. A nonrecognition transaction generally includes any transaction afforded nonrecognition treatment by the operation of a nonrecognition provision of the IRC, or if under the provisions of a tax treaty, the transferor (seller) is not required to recognize a gain.
+Withholding is also not required if a foreign person disposes of an interest in a domestic corporation and that corporation establishes it is not a USRPHC under Treasury Regulation 1.897-2.
+Withholding is not required if the property is not a U.S. real property interest. To determine whether an interest in real property or a domestic corporation constitutes a U.S. real property interest, see Treasury Regulation 1.897-1 and 1.897-2.
+Withholding is not required if one or more individual transferees (buyers) acquire the U.S. real property interest for use as a residence and the amount realized on the transfer is $300,000 or less. See Treasury Regulation 1.1445-2(d)(1).
+A transferee is not required to withhold if, prior to or at the time of the transfer, the transferor provides a written notice to the transferee that:
+States the transferor is not a foreign person;
+Sets forth the transferor’s name, identifying number, and home address; and
+Contains a signature under penalties of perjury. See Treasury Regulation 1.1445-2(b).
+21.8.5.6.1.1 (10-01-2016)
+Required Transferor (Seller) Actions
+The transferor (seller) must provide a notice to the transferee (buyer) that the transferor (seller) is not required to recognize a gain or loss with respect to nonrecognition transactions under IRC 1445(a). The transferee (buyer) must provide a copy of this notice to the IRS within 20 days of the transfer.
+The entity required to withhold must provide notice to the IRS within 20 days of the transfer with respect to nonrecognition transfers under IRC 1445(e).
+The transferor (seller) must obtain a statement from the domestic corporation that it is not a USRPHC no later than the date, including extensions, on which the tax return for reporting the disposition is due with respect to transfers under IRC 1445(a) of interests in domestic corporations are not USRPHCs. The domestic corporation must mail a statement to the IRS within 30 days after it provides the statement to the foreign transferor (seller).
+The transferor (seller), or its fiduciary, must obtain a statement from the domestic corporation it is not a USRPHC. The domestic corporation must mail a notice of the statement to the IRS within 30 days after it provides the statement to the foreign transferor (seller) with respect to transfers under IRC 1445(e) of interests in domestic corporations not considered USRPHCs.
+Exception:
+The PATH Act provides IRC 897 does not apply to USRPIs held directly (or indirectly through one or more partnerships) by a Qualified Foreign Pension Fund (QFPF). This also would apply to USRPIs held by any entity when a QPFP holds all of the interests. The exemption also applies to any distributions from a REIT received by a QFPF or its wholly owned entity. The PATH Act also excludes QFPF and entities wholly owned by a QFPF exempted by this new rule from the definition of a foreign person. Therefore, FIRPTA withholding would not apply to such QFPF and entities.
+21.8.5.7 (02-25-2010)
+Requests for Relief from Late Filing Late Notices of Nonrecognition
+Rev. Proc. 2008-27 provides a simplified method to request relief if there was reasonable cause for the failure to timely file the statements and notices under the Required Transferor (Seller) Actions. See IRM 21.8.5.6.1 , Exceptions to FIRPTA Withholding.
+21.8.5.7.1 (10-01-2014)
+Form of Request
+The request for relief is a completed statement or notice containing a detailed explanation why the failure to timely file was due to reasonable cause. The documents will state Filed Pursuant to Rev. Proc. 2008-27. The documents are filed with the IRS at
+Ogden Service Center
+P.O. Box 409101
+Ogden, UT 84409
+Required elements:
+A notice or statement required under sections 1.897-2(g)(1)(ii)(A), 1.897-2(h), 1.1445-2(c)(3)(i), 1.1445-5(d)(2), 1.1445-5(b)(2), or 1.1445-5(b)(4) was not filed with the relevant person or the IRS.
+With respect to a completed statement or notice required to be filed with the IRS under sections 1.897-2(h), 1.1445-2(d)(2), or 1.1445-5(b)(2) as applicable, the taxpayer must attach an explanation describing why the taxpayer's failure to timely file the statement or notice was due to reasonable cause. Additionally, within the explanation, the taxpayer must provide they obtained from an appropriate person the statements or notices required under sections 1.897-2(g)(1)(ii)(A), 1.1445-2(c)(3)(i), 1.1445-2(d)(2)(i)(A), or 1.1445-5(b)(4)(iii)(A), as applicable.
+21.8.5.7.1.1 (02-25-2010)
+Processing Request for Relief
+Acknowledge receipt of the request for relief using Letter 96C, Acknowledgement for General Use/Inquiry. The reply date is 120 days from the date Letter 96C is input. If we do not notify the taxpayer again within 120 days, we deem the taxpayer established reasonable cause. If 120 days passes, follow the procedures for Reasonable Cause Established. See IRM 21.8.5.7.1.2, Reasonable Cause Established
+Review the request using reasonable cause criteria discussed in IRM 20.1.1.3.2, Reasonable Cause. Situations that may constitute reasonable cause include:
+Miscommunication between the taxpayer's tax advisors
+Circumstances beyond the taxpayer's control
+Reasonable reliance on a paid professional who gave erroneous advice on the filing requirement, and
+Unavoidable delay in obtaining a necessary signature.
+Inform the taxpayer of our determination on the request for relief using Letter 3064C, IDRS Special Letter.
+21.8.5.7.1.2 (05-20-2008)
+Reasonable Cause Established
+If the taxpayer established reasonable cause, use an open paragraph stating, "We reviewed your request for relief as described in Revenue Procedure 2008-27. We accepted your request for relief and determined there was reasonable cause for the delay in filing the notice with the IRS under either section 1.897-2(g)(1)(ii)(A), 1.897-2(h), 1.1445-2(c)(3)(i), 1.1445-2(d)(2), 1.1445-5(b)(2), or 1.1445-5(b)(4)."
+21.8.5.7.1.3 (05-20-2008)
+Reasonable Cause Not Established
+If the taxpayer did not establish reasonable cause, use an open paragraph stating,
+"We reviewed your request for relief as described in Revenue Procedure 2008-27. You did not establish reasonable cause for failing to timely file the required notice or notices under either section 1.897-2(g)(1)(ii)A, 1.897-2(h), 1.14452(c)(3)(i), 1.1445-2(d)(2), 1.1445-5(b)(2), or 1.1445-5(b)(4). "
+"If you have more information, please resubmit your request with the new material and a copy of this letter to the address above. If you disagree with this determination, you can request relief by following the letter ruling procedures described under sections 301.9100-1 through 301.9100-3."
+Exhibit 21.8.5-1
+8288-B Withholding Certificate / Letter Menu
+Transferor/Seller | Transferee/Buyer
+3307 (Zero/Exempt - TIN for Refund)
+3308 (Reduced MTAXL - TIN for Refund)
+3309 (Zero/Exempt - Generic)
+3310 (Reduced MTAXL - Generic)
+3311 (Reduced NOL)
+3312 (Reduced Installments)
+3313 (Rejected - RFMI not Recd)
+3314 (Rejected - MTAXL >15 percent)
+3315 (Filed 8288-B Late)
+3319 (RFMI)
+3320 (Interim Letter)
+3793 (No TIN 8288-B) | 3309 (Zero/Exempt - Generic)
+3310 (Reduced MTAXL - Generic)
+3312 (Reduced Installments)
+3313 (Rejected - RFMI not Recd)
+3314 (Rejected - MTAXL >10 percent)
+3316 (Rejected - Generic)
+3318 (Filed 8288-B Late)
+3319 (RFMI)
+3320 (Interim Letter)
+3497 (Reduced - Generic)
+3793 (No TIN 8288-B)
+Exhibit 21.8.5-2
+Glossary
+Glossary
+AUSPC | Austin Submission Processing Campus
+DOT | Date of Transfer
+EMTAX | Estimated Maximum Tax Liability
+FMV | Fair Market Value
+FIRPTA | Foreign Investment in Real Property Tax Act of 1980
+IDRS | Integrated Data Retrieval System
+INTLWebApps | International Web Applications
+ITIN | Individual Taxpayer Identification Number
+JGTRRA | Jobs and Growth Tax Relief Reconciliation Act of 2003
+MTAX | Maximum Tax Liability
+NOL | Net Operating Loss
+OAMC | Ogden Accounts Management Campus
+RFMI | Request for More Information
+TAS | Taxpayer Advocate Service
+TIN | Taxpayer Identification Number
+TP | Taxpayer
+Transferor | Seller
+Transferee | Buyer
+USRPHC | U.S. Real Property Holding Corporation
+USRPI | U.S. Real Property Interest
+More Internal Revenue Manual

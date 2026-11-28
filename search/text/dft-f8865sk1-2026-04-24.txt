@@ -1,0 +1,70 @@
+Note: The draft you are looking for begins on the next page.
+Caution: DRAFT—NOT FOR FILING
+This is an early release draft of an IRS tax form, instructions, or publication, which the IRS is providing for your information. Do not file draft forms. We incorporate all significant changes to forms posted with this coversheet. However, unexpected issues occasionally arise, or legislation is passed—in this case, we will post a new draft of the form to alert users that changes were made to the previously posted draft. Thus, there are never any changes to the last posted draft of a form and the final revision of the form. Forms and instructions are subject to OMB approval before they can be officially released, so we post drafts of them until they are approved. Drafts of instructions and pubs usually have some additional changes before their final release. Early release drafts are at IRS.gov/DraftForms and remain there after the final release is posted at IRS.gov/LatestForms. Also see IRS.gov/Forms.
+Most forms and publications have a page on IRS.gov: IRS.gov/Form1040 for Form 1040; IRS.gov/Pub501 for Pub. 501; IRS.gov/W4 for Form W-4; and IRS.gov/ScheduleA for Schedule A (Form 1040), for example, and similarly for other forms, pubs, and schedules for Form 1040. When typing in a link, type it into the address bar of your browser, not a Search box on IRS.gov. If you wish, you can submit comments to the IRS about draft or final forms, instructions, or pubs at IRS.gov/FormsComments. Include “NTF” followed by the form or pub number (for example, “NTF1040”, “NTFW4”, “NTF501” , etc.) in the body of the message to route your message properly. We cannot respond to all comments due to the high volume we receive and may not be able to consider many suggestions until the subsequent revision of the product, but we will review each “NTF” message. If you have comments on reducing paperwork and respondent (filer) burden, with respect to draft or final forms, please respond to the relevant information collection through the Federal Register process; for more info, click here.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+DRAFT — DO NOT FILE
+DRAFT — DO NOT FILE
+Schedule K-1
+(Form 8865) 2026
+Partner’s Share of Income, Deductions, Credits, etc. Department of the Treasury
+Internal Revenue Service
+OMB No. 1545-0123
+For calendar year 2026, or tax
+year beginning , 2026
+ending , 20
+Final K-1 Amended K-1
+Information About the Partnership
+Part I
+A1 Partnership’s employer identification number A2 Reference ID number (see instructions) B
+Information About the Partner
+Part II
+C Partner’s SSN or TIN (Do not use TIN of a disregarded entity. See instructions.) D1 Name, address, city, state, and ZIP code for partner entered in C. See instructions. D2 If partnership interest is owned through a disregarded entity (DE), enter DE’s:
+TIN Name
+E Partner’s share of profit, loss, capital, and deductions (see Partner’s Instr. (Form 1065)):
+Beginning Ending
+Profit % %
+Loss % %
+Capital % %
+Deductions % %
+Check if decrease is due to sale, or
+F Partner’s Capital Account Analysis
+Beginning capital account . . . . $
+Capital contributed during the year . . $ Current year net income (loss) . . . . $ Other increase (decrease) (attach explanation) $ Withdrawals & distributions . . . . $ ( ) Ending capital account . . . . . $
+G Partner’s Share of Net Unrecognized Section 704(c) Gain or (Loss) Beginning . . . . . . . . . $
+Ending . . . . . . . . . . $
+For IRS Use Only
+exchange of partnership
+interest. See instructions.
+Partnership’s name, address, city, state, and ZIP code Partner’s Share of Current Year Income, Deductions, Credits, and Other Items
+Part III
+1 Ordinary business income (loss)
+2 Net rental real estate income (loss)
+3 Other net rental income (loss)
+4a Guaranteed payments for services
+4b Guaranteed payments for capital
+4c Total guaranteed payments
+5 Interest income
+6a Ordinary dividends
+6b Qualified dividends
+6c Dividend equivalents
+7 Royalties
+8 Net short-term capital gain (loss)
+9a Net long-term capital gain (loss)
+9b Collectibles (28%) gain (loss)
+9c Unrecaptured section 1250 gain
+10 Net section 1231 gain (loss)
+11 Other income (loss)
+12 Section 179 deduction
+13 Other deductions
+14 Self-employment earnings (loss)
+15 Credits
+16 Schedule K-3 is attached if
+checked . . . . .
+17 Alternative minimum tax
+(AMT) items
+18 Tax-exempt income and nondeductible expenses
+19 Distributions
+20 Other information
+21 Foreign taxes paid or accrued
+For Paperwork Reduction Act Notice, see Instructions for Form 8865. www.irs.gov/Form8865 Cat. No. 28396B Schedule K-1 (Form 8865) 2026 Created 4/1/26

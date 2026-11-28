@@ -1,0 +1,132 @@
+LB&I Concept Unit
+Unit Name FTC General Principles
+Primary UIL Code 9432.01 Creditability of Foreign Tax Credit Claimed Library Level Title
+Knowledge Base International
+Shelf Individual Outbound
+Book Foreign Tax Credits Individual
+Chapter Creditability of Foreign Tax Credit Claimed Document Control Number (DCN) INT-C-061 (formerly FTC/C/10_01-05) Date of Last Update Revised: 2/12/25
+Note: This document is not an official pronouncement of law, and cannot be used, cited or relied upon as such. Further, this document may not contain a comprehensive discussion of all pertinent issues or law or the IRS's interpretation of current law. Table of Contents
+(View this PowerPoint in “Presentation View” to click on the links below) General Overview
+Detailed Explanation of the Concept
+Index of Referenced Resources
+Training and Additional Resources
+Glossary of Terms and Acronyms
+Index of Related Practice Units
+General Overview
+Note: This Practice Unit updates the 01/27/2017 Practice Unit with the same title. The update provides some clarifying nar ratives as well as removing items of reference which are deemed ob solete.
+This Practice Unit discusses the following Individual foreign tax credit (FTC) general principles:  Basic concept of FTC
+− Worldwide taxation
+− Double taxation
+− Foreign tax credit limitation
+ Identify taxpayers eligible to claim FTC
+− U.S. citizens defined
+− U.S. residents defined
+ What foreign taxes qualify for the FTC?
+ Foreign tax credit vs. foreign tax deduction
+− Annual election to claim credit made on Form 1116 − Itemized deduction
+− De Minimis exception to filing Form 1116
+ Carryback and carryover of unused credit
+Detailed Explanation of the Concept
+Analysis Resources
+The credit for foreign income taxes paid was first introduced into tax law by the Revenue Act of 1918. The existence of the credit is a testament to the recognition that some mechanism to prevent multiple instances of taxation on the same income is necessary to avoid double taxation that results when income earned in a foreign country is taxed by both the United States and the foreign country. Since the United States taxes its citizens, residents, and domestic corporations on their worldwide income, double taxation typically occurs whenever a U.S. person is taxed by a foreign country. Consider the following example:
+A U.S. individual taxpayer goes to Italy for a one-year assignment. This U.S. individual has to pay income taxes to Italy since he is working there, but also as a U.S. individual, he has to pay taxes on his worldwide income to the U.S., including income earned in Italy. The taxpayer does not claim the foreign earned income exclusion. As such, the Italian income is taxed both by the U.S. and Italy. This is double taxation. In order to alleviate the effects of double taxation, subject to certain limitations, the U.S. provides an FTC to the U.S. taxpayer above. The FTC reduces a U.S. taxpayer’s U.S. tax liability by all or part of the foreign taxes paid or accrued during the year. The FTC is generally limited to the lesser of the foreign tax paid or the U.S. tax on the foreign income. If in the above example the U.S. taxpayer paid $15,000 of income tax to Italy, but the U.S. tax on the same income earned in Italy is $14,500, then the FTC is limited to $14,500.
+Detailed Explanation of the Concept (cont’d)
+Analysis Resources
+As discussed earlier, the FTC is designed to alleviate double taxation when the foreign source income is taxed by both the United States and a foreign country. It is not generally the purpose of the FTC, however, to reduce U.S. income tax on other income that is unrelated to the foreign taxes paid. Consider the following example:
+ IRC 904(a)
+ IRC 904(c)
+Assume country Y’s tax rate is 46% and the U.S. tax rate is 35%. Taxpayer B pays $46 of foreign tax on $100 of income earned in country Y. Taxpayer B earned no other foreign source income but earns $50 of U.S. source income. If the foreign tax were fully creditable, the after-credit U.S. tax on the $100 country Y income would be a negative $11 ($35 of pre-credit U.S. tax less $46 of credit). The credit would not only reduce U.S. tax on the country Y income, but also reduce U.S. tax on U.S. source income by $11. The latter effect is not necessary to alleviate double taxation.
+Under IRC 904(a), the credit for foreign income taxes is limited to an amount equal to the pre-credit U.S. tax on the taxpayer’s foreign source income. In the above example, IRC 904(a) will limit the FTC to $35, the lesser of the foreign tax paid or the U.S. tax on the foreign source income. The taxpayer is allowed to carry back the excess foreign taxes of $11 to the preceding tax year and any unused portion forward 10 tax years, as explained later.
+Analysis Resources
+For individuals, there are seven separate categories of income for which a separate FTC limitation must be calculated: Section 951A category income, foreign branch category, passive, general, IRC 901(j) income, certain income re-sourced by treaty and lump-sum distributions.
+It is not the purpose of this Practice Unit to discuss in depth the complex limitation rules under IRC 904.
+Analysis Resources
+IRC 901(b) allows the following categories of taxpayers to claim the FTC:
+I. U.S. citizens.
+II. U.S. residents (green card holders or those who meet the substantial presence test). III. Bona fide residents of Puerto Rico.
+IV. Domestic corporations.
+V. Any person described in I through IV who is a member of a partnership or a beneficiary of an estate or trust may claim as a credit a proportionate share of the qualifying foreign taxes paid or accrued by the entity.
+Nonresident aliens (NRAs) and foreign corporations generally cannot claim the FTC because they are not taxed by the U.S. on their foreign source income. However, when an NRA or a foreign corporation is engaged in a trade or business in the U.S., they are taxed on their effectively connected income (ECI) and may claim an FTC for foreign income taxes paid with respect to the ECI, provided the tax is not imposed solely because of residency or citizenship, or with respect to a foreign corporation’s place of incorporation or domicile. Note: ECI is an inbound topic. If you encounter this issue with an NRA or a foreign corporation, consider consulting with the U.S. Business Activities Practice Network.
+ IRC 901(b)
+ Treas. Reg. 1.901-1(a)
+ Pub. 519, U.S. Tax Guide for Aliens
+ IRC 901(b)(4)
+ IRC 906
+What Foreign Taxes Qualify for the FTC?
+Analysis Resources
+While it is not the purpose of this Practice Unit to discuss in detail what foreign taxes qualify for the FTC (creditability), in order for a foreign tax to qualify for the FTC, the following four tests must be met:
+I. The tax must be the legal and actual foreign tax liability.
+II. The tax must be an income tax (or a tax in lieu of an income tax).
+III. The tax must be imposed on the taxpayer.
+IV. The taxpayer must have paid or accrued the tax.
+ Treas. Reg. 1.901-2
+ Pub. 514, Foreign Tax Credit for Individuals
+Foreign Tax Credit vs. Foreign Tax Deduction
+Analysis Resources
+Taxpayers can make an annual election to claim the FTC or choose to deduct the foreign  Treas. Reg. 1.901-1(c) taxes. Taxpayers may claim a credit in one year and a deduction in the following year, or vice versa. If a taxpayer chooses to claim a deduction, the taxpayer must file Schedule A and  IRC 164(a)(1) itemize deductions. Generally, a taxpayer must complete a Form 1116 to claim the credit.  Form 1116
+There is an exception to filing Form 1116, which will be discuss on the next slide. Once an election is made to either claim a credit or a deduction, all foreign taxes must be  IRC 275(a)(4) treated the same way for that particular year. In other words, if the taxpayer chooses to take a credit for qualified foreign taxes, the taxpayer must take the credit for all of the foreign taxes  Treas. Reg. 1.904-2(d) paid or accrued; the taxpayer cannot take a credit for some foreign taxes and a deduction for  IRC 901(j)(3)
+others. Exceptions to this rule provide that deductions can be claimed for certain taxes even  IRC 901(k)(7)
+though a credit is claimed for all other foreign taxes. Conversely, if the taxpayer chooses to deduct the foreign taxes, all of the foreign taxes must be deducted. If a deduction is taken in  IRC 901(l)(4) lieu of the credit in a particular tax year, the taxpayer loses the opportunity to use any FTC  IRC 901(m)(6) carryback or carryover to that year. In this case, the taxpayer nonetheless must treat any FTC  IRC 908(b) carryback or carryover as if it was used in that year.
+ Treas. Reg. 1.901-1(d)
+The taxpayer can make or change the choice to claim a credit or deduction at any time during the period within 10 years from the due date for filing the return (without regard for any extensions) for the tax year for which the tax is paid or accrued. The taxpayer makes or  IRC 6511(d)(3)(A) changes their choice on the original tax return, or on an amended return, for the year the choice is made effective.
+Foreign Tax Credit vs. Foreign Tax Deduction
+Analysis Resources
+The elimination of double taxation does not always require a taxpayer to file Form 1116. Taxpayers may elect to claim the credit directly on Form 1040 Schedule 3 Line 1(TY 2023) if all of the following conditions are met:
+I. All foreign source income is passive.
+II. The foreign tax is withheld at the source.
+III. All foreign passive income was reported on qualified payee statements.
+IV. The foreign tax withheld is not more than $600 for married filing jointly or $300 for all other filing statuses.
+Example: Taxpayer A, a single filer, received a dividend from a country X corporation and $280 foreign income tax was withheld from the dividend. Taxpayer A received a statement from the taxing authority in country X reporting the passive income and showing how much tax was withheld in country X currency and U.S. dollars. Because the foreign tax withheld is not more than $300, taxpayer A can elect to claim the credit directly on Form 1040 without having to file a Form 1116.
+ IRC 904(j)
+ Form 1040
+Carryback and Carryover of Unused Credit
+Analysis Resources
+If, because of the limit on the credit, a taxpayer cannot use the full amount of qualified foreign  IRC 904(c) taxes paid or accrued in the tax year, the taxpayer is allowed a 1-year carryback and then a 10-year carryover of the unused foreign taxes. Caution: The carryback/carryover rule does not apply to Section 951A category income.
+The unused foreign tax in each separate category of foreign source income is the amount by which the qualified taxes paid or accrued are more than the limit for that category. On the other hand, the excess limit in each separate category is the amount by which the limit is more than the qualified taxes paid or accrued for that category. Taxpayers should figure their carrybacks or carryovers separately for each separate category of income.
+Example: Assume all foreign income is general category income for 2022 and 2023. The limit on the credit and the qualified foreign taxes paid on the income are as follows:
+Unused Foreign Tax
+Tax Year Limit on FTC Tax Paid (+) or Excess Limit (-) 2022 $200 $100 ($100.00)
+$500 $200.00
+$300
+In 2023, the taxpayer has unused foreign tax of $200 to carry to other years. The taxpayer is considered to have paid this unused foreign tax first in 2022 (the first preceding tax year) up to the excess limit in that year of $100. The taxpayer can then carryover the remaining $100 of unused tax.
+Index of Referenced Resources
+Form 1040
+Form 1116
+IRC 164(a)(1)
+IRC 275(a)(4)
+IRC 901(b)
+IRC 901(b)(4)
+IRC 901(j)(3)
+IRC 901(k)(7)
+IRC 901(l)(4)
+IRC 901(m)(6)
+IRC 904(a)
+IRC 904(c)
+IRC 904(j)
+IRC 904(j)(3)
+IRC 906
+IRC 908(b)
+IRC 6511(d)(3)(A)
+Index of Referenced Resources (cont’d)
+Treas. Reg. 1.901-1(a)
+Treas. Reg. 1.901-2
+Treas. Reg. 1.901-1(c)
+Treas. Reg. 1.901-1(d)
+Treas. Reg. 1.904-2(d)
+Pub. 514, Foreign Tax Credit for Individuals
+Pub. 519, U. S. Tax Guide for Aliens
+Training and Additional Resources
+Type of Resource Description
+Issue Toolkits  FTC Workbook
+− Used to assist agents in computing FTC limitation for Form 1116. The FTC Workbook is available under Foreign Tax Credit Resources in the Foreign Tax Credits Individual book in the International Knowledge Base of the IRS Virtual Library.
+Databases / Research Tools  BNA U.S. International Portfolios − Provisions Applicable to U.S. and Foreign Persons, Portfolio 6000-1st: Foundations of U.S. International Taxation, Detailed Analysis, Outbound U.S. Taxation, the Foreign Tax Credit in Overview.
+Glossary of Terms and Acronyms
+Term/Acronym Definition
+ECI Effectively Connected Income
+FTC Foreign Tax Credit
+IRC Internal Revenue Code
+NRA Nonresident Alien
+Index of Related Practice Units
+Associated UILs Related Practice Unit
+9431 Substantial Presence Test
+9431 Determining Tax Residency Status of Lawful Permanent Residents 9432 Sourcing of Salary and Compensation

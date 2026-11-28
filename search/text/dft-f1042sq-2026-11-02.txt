@@ -1,0 +1,59 @@
+Note: The draft you are looking for begins on the next page.
+Caution: DRAFT—NOT FOR FILING
+This is an early release draft of an IRS tax form, instructions, or publication, which the IRS is providing for your information. Do not file draft forms. We incorporate all significant changes to forms posted with this coversheet.
+However, unexpected issues occasionally arise, or legislation is passed—in this case, we will post a new draft of the form to alert users that changes were made to the previously posted draft. Thus, there are never any changes to the last posted draft of the form and the final revision of the form. Forms and instructions are subject to OMB approval before they can be officially released, so we post drafts of them until they are approved. Drafts of instructions and publications usually have some additional changes before their final release. Early release drafts are posted at IRS.gov/DraftForms and remain there after the final release is posted at IRS.gov/LatestForms. Also see IRS.gov/Forms. Most forms and publications have a page on IRS.gov: IRS.gov/Form1040 for Form 1040; IRS.gov/Pub501 for Pub. 501; IRS.gov/W4 for Form W-4; and IRS.gov/ScheduleA for Schedule A (Form 1040), for example, and similarly for other forms, publications, and schedules for Form 1040. When typing in a link, type it into the address bar of your browser, not a Search box on IRS.gov. If you wish, you can submit comments to the IRS about draft or final forms, instructions, or publications at IRS.gov/FormsComments. Include "NTF" followed by the form or publication number (for example, "NTF1040", "NTFW4", "NTF501", etc.) in the body of the message to route your message properly. We cannot respond to all comments due to the high volume we receive and may not be able to consider many suggestions until the subsequent revision of the product, but we will review each "NTF" message.
+If you have comments on reducing paperwork and respondent (filer) burden, with respect to draft or final forms, please respond to the relevant information collection through the Federal Register process; for more information, click here.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+DRAFT — DO NOT FILE
+DRAFT — DO NOT FILE
+SCHEDULE Q
+(Form 1042)
+Department of the Treasury
+Internal Revenue Service
+Tax Liability of Qualified Derivatives Dealer (QDD) Attach to Form 1042.
+Go to www.irs.gov/Form1042 for the latest information.
+OMB No. 1545-0096
+Name of taxpayer Employer identification number (EIN) Name of QDD QI-EIN
+QDD tax year (enter month, day, and year for beginning and ending dates) Beginning , 20 , and ending , 20 .
+Indicate the year or portion of the year to which the schedule relates (enter month, day, and year beginning and ending dates)
+Beginning , 20 , and ending , 20 .
+Schedule of
+Summary of QDD tax liability (a)
+Gross amount
+(b)
+Withholding
+tax rate
+(c)
+Amount of tax liability (column
+(a) x column (b))
+1 Total section 871(m) amount . . . . . . . . . . . . 1 a Income type 5a
+2 Total dividends received in equity derivatives dealer capacity . . 2
+3 Total QDD tax liability pursuant to section 3.09(A) of the qualified intermediary agreement . . . . . . . . . . . . . . 3
+4 Total QDD tax liability pursuant to section 3.09(B) of the qualified intermediary agreement . . . . . . . . . . . . . . 4
+5 Total QDD tax liability pursuant to section 3.09(C) of the qualified intermediary agreement:
+b Income type 5b
+c Income type 5c
+d Income type 5d
+6 Total of line 5 amounts . . . . . . . . . . . . . . 6 What’s New
+Schedule Q (Form 1042) has been amended to reflect Notice 2026-61, 2026-43 I.R.B. 518, which further delays the effective/applicability date of certain rules in the section 871(m) regulations and extends the phase-in period provided in Notice 2024-44, 2024-25 I.R.B. 1737, for certain provisions of the section 871(m) regulations.
+Who Must File
+If the taxpayer or any branch of the taxpayer was a qualified derivatives dealer (QDD) (defined below) during the tax year, Schedule Q must be completed and filed for each of those QDDs. The taxpayer must file Schedule Q as an attachment to Form 1042 even if the QDD has zero tax liability.
+Qualified derivatives dealer (QDD). A QDD is a home office or branch that, in accordance with the qualified intermediary agreement (QIA) (defined below), qualifies and has been approved for QDD status and satisfies the requirements of the QIA. See the QIA for additional information.
+Qualified intermediary agreement (QIA). The QIA is section 6 of Rev. Proc. 2022-43, 2022-52 I.R.B. 570.
+QDD partnerships. If a partnership is, or has a branch that is, a QDD (a “QDD partnership”), then it must complete Schedule(s) Q.
+General Instructions
+A separate Schedule Q is required for each QDD. In addition, if a taxpayer has a fiscal year rather than a calendar year, the taxpayer must provide a separate Schedule Q for each QDD for each portion of the fiscal year that falls within the calendar year.
+Example. A QDD with a fiscal year beginning September 1 and ending August 31 would complete two schedules (one for the period of September 1, 2026, through December 31, 2026, and one for the period of January 1, 2027, through August 31, 2027).
+Specific Instructions
+Name of QDD. The name of the QDD should follow the naming protocol used for applying to be a QDD.
+Number of schedules filed. A QDD may be required to file multiple Schedules Q, for example, if it has multiple branches that are QDDs or if it is a fiscal-year taxpayer (as explained in General Instructions, earlier). Indicate the number of each Schedule Q filed, as well as the total number of Schedules Q being filed by the taxpayer in the entry spaces provided.
+Partnerships. A QDD partnership must complete Schedule(s) Q taking into account the partnership-specific adjustments specified in section 3.09 of the QIA. Column (b), Withholding tax rate. In the case of a QDD partnership, this column should be completed reflecting the weighted average applicable withholding tax rate of the partners. The weighted average applicable withholding tax rate of the partners is determined by adding the product of each partner’s percentage of the allocations of the applicable item by that partner’s applicable withholding tax rate. The withholding tax rate of a U.S. partner is zero, unless it is a partnership with direct or indirect foreign partners.
+Column (c), Amount of tax liability. Except as provided in the Note immediately below, the amount in column (c) is determined by multiplying column (a) by column (b). This column is not reduced by any withholding that has occurred. In the case of a QDD partnership, this column should reflect the total tax liability of the partners.
+Note: For calendar years 2018 through 2028, certain information is not required, as indicated in the line instructions below. However, if the taxpayer has a fiscal year rather than a calendar year that begins in 2028 and ends in 2029, information is required for any amounts paid or accrued on or after January 1, 2029.
+Line 1. The gross amount to be entered in column (a) is the sum of each section 871(m) amount for the QDD for the relevant period. See section 2.73 of the QIA for the definition of section 871(m) amount.
+Note: For calendar years 2019 through 2028, this information is not required. Line 2. For calendar years 2019 through 2028, only the gross amount (column (a)) and tax rate (column (b)) are required.
+Line 3. Column (c) is the sum of each section 3.09(A) amount for the QDD for the relevant period.
+Note: For calendar years 2019 through 2028, this information is not required. Line 4. Enter the information requested in columns (a), (b), and (c).
+Line 5. In addition to specifying the type of income (for example, dividends or interest), enter the information requested in columns (a), (b), and (c) separately for each income type. For dividends, include all dividends, including dividends separately stated on line 2.
+Note: For calendar years 2019 through 2028, do not include dividends included on line 2.
+For Paperwork Reduction Act Notice, see the Instructions for Form 1042. Cat. No. 71805T Schedule Q (Form 1042) 2026 Created 10/21/26

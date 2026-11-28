@@ -1,0 +1,135 @@
+LB&I Process Unit
+Unit Name Foreign Currency Translation
+Primary UIL Code 9432.02-06 Foreign Currency Translation Library Level Title
+Knowledge Base International
+Shelf Individual Outbound
+Book Foreign Tax Credit
+Chapter Calculation of Amount of Allowable FTC Document Control Number (DCN) INT-P-223
+Date of Last Update Revised: 2/28/25
+Note: This document is not an official pronouncement of law, and cannot be used, cited or relied upon as such. Further, this document may not contain a comprehensive discussion of all pertinent issues or law or the IRS's interpretation of current law. Table of Contents
+(View this PowerPoint in “Presentation View” to click on the links below) Process Overview
+ Step 1 – Tax Year(s) Under Examination
+ Step 2 – Paid or Accrued Method
+ Step 3 – Conversion Rates
+Definitions
+Other Considerations / Impact to Audit
+Index of Referenced Resources
+Training and Additional Resources
+Glossary of Terms and Acronyms
+Index of Related Practice Units
+Process Overview
+Note: This Practice Unit updates the 4/16/20 Practice Unit with the same title. The update provides some clarifying narrative as well as removal of various reference items deemed obsolete.
+Foreign taxes generally are denominated in the currency of the foreign country. All U.S. federal income tax determinations, including foreign tax credit (FTC), must be made in U.S. dollars. Therefore, foreign income taxes that are eligible for the FTC must be translated into U.S. dollars. The rules for foreign currency translation in the context of the FTC are primarily governed by IRC 986 and related treasury regulations.
+A taxpayer can claim FTC for a qualified foreign tax either in the tax year the tax is paid or when it is accrued, depending on the election the taxpayer makes on Form 1116 (Part II) in the first year FTC is claimed. IRC 905(a). The rules of “how” and “when” a taxpayer translates foreign taxes into dollars depends on whether the taxpayer elects the “paid” or “accrued” method. Below is a summary of the general rules.
+Paid Method Accrued Method
+Foreign Currency should be translated into
+dollars using the exchange rate as of the date of payment. This applies to taxes withheld as well as estimated tax paid.
+Foreign currency is translated into U.S. dollars based on the average exchange rate for the tax year to which the taxes relate. However, if any of the exceptions listed below exists, the taxpayer must use the exchange rate as of the date of payment of the foreign taxes.
+Exceptions:
+1. The foreign taxes are paid more than 24 months after the close of the tax year to which they relate.
+2. The foreign taxes are paid before the taxable year begins.
+3. The foreign taxes are denominated in an inflationary currency.
+Process Overview (cont’d)
+Even if a taxpayer takes foreign taxes into account based on the accrued method, the taxpayer can elect to translate foreign taxes into U.S. dollars by using the exchange rate on the date of payment. Treas. Reg. 1.986(a)-1(a)(2)(iv). However, this election can only be made if the liability for such foreign taxes is denominated in a nonfunctional currency. A nonfunctional currency is a currency other than that which is defined as a functional currency under IRC 985(b).
+Depending on the tax year in question, the following statutory provisions apply:  For taxable years beginning on or after November 7, 2007, and ending before December 16, 2019, Treas. Reg. 1.905-3T(b) applies. Although this temporary regulation expired under its own terms on November 5, 2010, the rules remained outstanding in proposed form (Treas. Reg. 1.905-3T(f)), and taxpayers may rely on those proposed regulations as the position of the Service. For taxable years ending on or after December 16, 2019, Treas. Reg. 1.986(a)-1(a) applies.
+Step 1: Tax Year(s) Under Examination
+Step 1
+Identify the tax year(s) under examination in order to apply the relevant law.
+Considerations Resources
+ For taxable years beginning on or after November 7, 2007, and ending before December 16, 2019, Treas. Reg. 1.905-3T(b) applies. Although the 2007 temporary regulations expired on November 5, 2010, the rules remained outstanding in proposed form, and taxpayers may rely on those proposed regulations as the position of the Service.
+ For taxable years ending on or after December 16, 2019, Treas. Reg. 1.986(a)-1(a) applies.  Treas. Reg. 1.905-3T(b)
+ Treas. Reg. 1.905-3T(f)
+ Prop. Treas. Reg. 1.905-3
+ CCA 201145015
+ Treas. Reg. 1.986(a)-1(a)
+ Treas. Reg. 1.905-3
+Step 2: Paid or Accrued Method
+Step 2
+Verify whether the taxpayer elected the paid or accrued method.
+Considerations Resources
+ Rules of currency translation differ depending on the method the taxpayer elected on Form 1116, Part II.
+ Taxpayers that take foreign income taxes into account when paid should generally use the rate of exchange in effect on the date they paid the foreign tax. This applies to both income taxes withheld and any estimated tax paid in foreign currency.
+ If a taxpayer takes foreign income taxes into account when accrued, the amount of any foreign income taxes must generally be translated into the U.S. dollar by using the average exchange rate for the taxable year to which such taxes relate. The following are the exceptions to this rule:
+− Foreign income taxes paid more than 24 months after the close of the taxable year to which they relate.
+− Foreign income taxes paid before the beginning of the taxable year to which they relate. − Foreign income taxes the liability for which is denominated in any inflationary currency. If any of the above exceptions exists, the taxpayer must use the exchange rate as of the date the foreign taxes were paid.
+ Form 1116, Foreign Tax Credit
+(Individual, Estate, or Trust)
+ IRC 986(a)(2)
+ Treas. Reg. 1.986(a)-1(b)
+ Pub. 514, Foreign Tax Credit for Individuals
+ IRC 986(a)(1)(A) – (B)
+ Treas. Reg. 1.986(a)-1(a)
+ IRC 986(a)(1)(C)
+ Treas. Reg. 1.986(a)-1(a)(2)
+Step 2: Paid or Accrued Method (cont’d-1)
+Step 2
+Considerations Resources
+Example 1: Taxpayer A uses the accrued method to account for foreign taxes. In tax year 20X6, Taxpayer A accrued 500 units of foreign currency Y on Form 1116. The average exchange rate for tax year 20X6 is 1 unit of foreign currency Y to 2 U.S. dollars. For FTC purposes total foreign taxes accrued is translated into 1,000 U.S. dollars. Assume Taxpayer A does not pay the accrued taxes within 24 months after the close of tax year 20X6, but pays the tax on February 2, 20X9, which is more than 24 months after 12/31/20X6. If on February 2, 20X9, the exchange rate is 1 unit of foreign currency Y to 1.5 U.S. dollars, Taxpayer A must amend the 20X6 tax return to correct the accrued foreign taxes to 750 U.S. dollars. Example 2: Taxpayer B is on the accrued method to account for foreign taxes and lives and works in foreign country X. Country X has a fiscal tax year that ends on April 30. Taxpayer B claims FTC on Form 1040 for calendar year 20X6 for 200 units of tax paid to foreign country X that accrued on April 30, 20X6. Because Taxpayer B uses the accrued method, foreign currency X should be translated to the U.S. dollar by using the average exchange rate for calendar year 20X6, the U.S. taxable year. If the average exchange rate for 20X6 is 1 unit of foreign currency X to 3 U.S. dollars, taxpayer B will accrue 600 U.S. dollars of creditable tax on Form 1116.
+Step 2: Paid or Accrued Method (cont’d-2)
+Step 2
+Considerations Resources
+ If the taxpayer is otherwise required to translate foreign currency using the average exchange rate (accrued method), an election can be made to use the exchange rate in effect on the date the foreign income taxes are paid, provided the liability for such taxes is denominated in nonfunctional currency. Other considerations related to this election are: − A taxpayer may make the election for all nonfunctional currency foreign income taxes or only those nonfunctional foreign income taxes that are attributable to qualified business units (QBUs) with U.S. dollar functional currency.
+− If any of the accrued taxes are unpaid as of the close of the taxable year when the taxes accrue, the taxpayer must translate them into U.S. dollars using the exchange rate on the last day of the U.S. tax year to which those taxes relate. When the taxes are subsequently paid, the taxpayer’s FTC and U.S. tax in the year the taxes accrued, and any subsequent affected year must generally be adjusted to translate the foreign tax using the rate on the date the taxes are paid.
+− The election is available for tax years beginning after 2004. It is made by attaching a statement to the taxpayer’s timely filed return (including extensions) for the first taxable year to which the election applies. The statement must identify whether the election is made for all foreign income taxes or only for those taxes attributable to QBUs with U.S. dollar functional currencies. Once made, the election shall apply for the taxable year for which made and all subsequent tax years unless revoked with the consent of the IRS.  IRC 986(a)(1)(D)
+ Treas. Reg. 1.905-3
+ Treas. Reg. 1.986(a)-1(a)(2)(iv)
+ Treas. Reg. 1.988-1(c)
+ Treas. Reg. 1.985-1(b)
+ Pub. 514, Foreign Tax Credit for Individuals
+Step 3: Conversion Rates
+Step 3
+Verify the taxpayer is using the correct foreign currency exchange rate and the rate is applied consistently. Considerations Resources
+ Treasury Regulations contain only general guidance on qualified sources of exchange rates that must be used for FTC computation purposes. However, this does not mean the IRS will not challenge the method or rate used by the taxpayer. Taxpayers should use a currency conversion rate that they could reasonably obtain if they were to actually exchange a foreign currency to U.S. dollars at the time foreign taxes were paid or accrued.  Typically, the interbank plus or minus 4 (+/- 4) is a median rate a taxpayer would likely receive if he or she went into a foreign institution and converted foreign currency into U.S. dollars. However, depending on how the taxpayer paid his or her foreign income taxes (for example by credit card), another rate may be acceptable.
+ The taxpayer should be consistent in using the same conversion rate of exchange or convention for the year under examination. If the taxpayer uses the interbank rate of plus or minus 4 to convert foreign source income and plus or minus 0 interbank rate for foreign expenses and foreign income taxes, that would be inconsistent.
+ Treas. Reg. 1.986(a)-1(a)(1)
+ Treas. Reg. 1.988-1(d)(1)
+ Treas. Reg. 1.989(b)-1
+ oanda.com
+Step 3: Conversion Rates (cont’d)
+Step 3
+Considerations Resources
+ If there are questions regarding the rate the taxpayer used, ask the taxpayer to provide substantiation to support how the rate is chosen. Verify that the same rate has been applied consistently to income, expenses and foreign income taxes paid or accrued.
+ There are many good foreign exchange websites, including the following:
+- oanda.com
+- xe.com
+- irs.gov/individuals/international-taxpayers/yearly-average-currency-exchange-rates The examiner can use these sites or others to verify the rates used by the taxpayer.  IRC 905(b)
+Definitions
+Description
+ Functional Currency – Generally means the U.S. dollar. But in the case of a QBU, it is the currency of the economic environment in which a significant part of such unit’s activities are conducted, and which is used by such unit in keeping its books and records. IRC 985(b).
+ Nonfunctional Currency – With respect to a taxpayer or a QBU, a currency (including the European Currency Unit) other than the taxpayer's or the QBU’s functional currency as defined in IRC 985 and the regulations thereunder. Treas. Reg. 1.988-1(c).  Qualified Business Unit – Any separate and clearly identified unit of a trade or business of a taxpayer which maintains separate books and records. IRC 989(a).
+ Inflationary Currency – The currency of a country in which there is cumulative inflation during the base period of at least 30 percent, as determined by reference to the consumer price index of the country listed in the monthly issues of International Financial Statistics, or a successor publication, of the International Monetary Fund. Base period means, with respect to any taxable year, the thirty-six calendar months ending on the last day of such taxable year. Treas. Reg. 1.986(a)-1(a)(2)(iii) and Treas. Reg. 1.985-1(b)(2)(ii)(D).
+Other Considerations / Impact to Audit
+Considerations Resources
+ When a taxpayer using the accrued method receives a foreign tax refund, or otherwise had to reduce a previously accrued foreign income tax due to either 1) a credit, 2) a correction of an over accrual, or 3) an adjustment attributable to not having paid the accrued foreign taxes within 24 months after the close of the taxable year to which such taxes relate, the required adjustment to foreign taxes must be translated using the same exchange rate that was originally used when taxes were claimed as an FTC or added to Previously Taxed Earnings and Profits (PTEP) group taxes under Section 960.
+ Treas. Reg. 1.986(a)-1(c)
+Index of Referenced Resources
+IRC 905
+IRC 985(b)
+IRC 986
+IRC 989(a)
+Prop. Treas. Reg. 1.905-3
+Treas. Reg. 1.905-3T
+Treas. Reg. 1.985-1(b)
+Treas. Reg. 1.986(a)-1
+Treas. Reg. 1.988-1
+Treas. Reg. 1.989(b)-1
+CCA 201145015
+Form 1116, Foreign Tax Credit (Individual, Estate, or Trust) Pub. 514, Foreign Tax Credit for Individuals
+oanda.com
+xe.com
+IRS.gov, Yearly Average Currency Exchange Rates Training and Additional Resources
+Type of Resource Description(s)
+Databases / Research Tools BNA Tax Management Portfolio, Foreign Income Series; 6020-2nd Sec. V  Kuntz & Peroni, U.S. Int’l Tax Para B4.08[6], Foreign Currency Translation  Mertens law of Fed. Income Tax's Para 45D:27, Conversion of Foreign Taxes into United States Dollars
+ Foreign Currency Translation Websites:
+- oanda.com
+- xe.com
+- IRS.gov, Yearly Average Currency Exchange Rates (https://www.irs.gov/individuals/international-taxpayers/yearly-average-currency-exchange-rates)
+Glossary of Terms and Acronyms
+Term/Acronym Definition
+FTC Foreign Tax Credit
+IRC Internal Revenue Code
+PTEP Previously Taxed Earnings and Profits
+QBU(s) Qualified Business Unit or Qualified Business Units Index of Related Practice Units
+Associated UIL(s) Related Practice Unit
+9432 FTC General Principles
+9470 Definition of Appropriate Exchange Rate

@@ -1,0 +1,90 @@
+LB&I Process Unit
+Unit Name Foreign Earned Income Exclusion Adjustment Primary UIL Code 9432.02-04 Foreign Earned Income Exclusion Adjustment Library Level Title
+Knowledge Base International
+Shelf Individual Outbound
+Book Foreign Tax Credits Individual
+Chapter Calculation of Amount of Allowable FTC Document Control Number (DCN) INT-P-059
+Date of Last Update Revised: 2/11/25
+Note: This document is not an official pronouncement of law, and cannot be used, cited or relied upon as such. Further, this document may not contain a comprehensive discussion of all pertinent issues or law or the IRS's interpretation of current law. Table of Contents
+(View this PowerPoint in “Presentation View” to click on the links below) Process Overview
+Summary of Process Steps
+ Step 1 – Determine the Amount of Foreign Income Excluded  Step 2 – Determine the Amount of Foreign Taxes Allocable to Excluded Foreign Income  Step 3 – Compute the Foreign Earned Income Exclusion Adjustment Other Considerations / Impact to Audit
+Index of Referenced Resources
+Training and Additional Resources
+Glossary of Terms and Acronyms
+Index of Related Practice Units
+Process Overview
+Note: This Practice Unit updates the 04/20/20 Practice Unit with the same title. The update provides some clarifying narrative as well as removing items of reference which are obsolete and removed.
+The purpose of the foreign tax credit (FTC) is to relieve taxpayers of a double tax burden when their foreign source income is taxed by both the foreign country and by the United States (U.S.). Taxpayers with foreign source earned income may be able to claim the foreign earned income exclusion (FEIE) on a portion of their foreign earnings. However, taxpayers are not allowed to claim a credit for taxes paid on earned income that is excluded under the FEIE. See IRC 911(d)(6). Taxpayers that exclude all their foreign earned income cannot take a credit for any taxes paid or accrued on that income. However, taxpayers that only exclude a portion of their foreign earned income, cannot take a credit for any part of the foreign taxes allocable to the excluded amount.
+The focus of this unit is to determine the amount of foreign taxes allocable to excluded income, which will reduce the foreign taxes eligible for the FTC.
+This process unit will apply when:
+1. Taxpayers report foreign earned income, either wages or salaries on Form 1040 or Form 1040-SR, or as independent contractors on Schedule C or Schedule C-EZ, and 2. Taxpayers exclude a portion of their foreign earned income on Form 2555, and 3. Taxpayers claim a foreign tax credit on Form 1116 if the general category income box is checked.
+Summary of Process Steps
+Process Steps
+An adjustment to foreign taxes paid on foreign earned income is required on Form 1116 when taxpayers exclude a portion of their earned income under the FEIE. If taxpayers exclude all their income under the FEIE, then none of the foreign taxes paid on their foreign earned income can be included in determining the foreign tax credit. See IRC 911(d)(6). Step 1 Determine the amount of foreign earned income excluded and verify that the excluded amount is not included on Form 1116, line 1a as foreign gross income.
+Step 2 Compute the fraction needed to determine the amount of foreign taxes allocable to excluded income. Step 3 Apply the fraction from Step 2 to compute the reduction in foreign taxes allocable to excluded foreign income. Step 1: Determine the Amount of Foreign Income Excluded Step 1
+Determine the amount of foreign earned income excluded and verify the excluded amount is not included on Form 1116, line 1a as foreign gross income.
+Considerations Resources
+Review Form 2555 or Form 2555-EZ to determine the amount of foreign earned income excluded. This amount should correspond to the amount of the exclusion on Schedule 1 (Form 1040), Additional Income and Adjustments to Income, beginning in tax year 2018. Review Form 1116 for general category income to determine the amount of foreign earned income received (or accrued) and the amount of foreign taxes paid (or accrued). Verify that the excluded foreign income is not included on line 1a of Form 1116.
+ Form 2555, Foreign Earned Income
+ Form 2555-EZ, Foreign Earned
+Income Exclusion
+ Form 1040, U.S. Individual Income
+Tax Return
+ Form 1116, Foreign Tax Credit
+Excluded Foreign Income
+Step 2
+Compute the fraction needed to determine the amount of foreign taxes allocable to excluded income.
+Considerations Resources
+To determine the foreign taxes allocable to the excluded foreign income, first compute the numerator and then the denominator of the allocation fraction.
+Numerator: Foreign earned income and housing amounts excluded for the tax year minus otherwise deductible expenses allocable to that income, not including the foreign housing deduction.
+Denominator: Total foreign earned income received or accrued for the tax year minus deductible expenses allocable to that income, plus the foreign housing deduction. CAUTION: If the foreign jurisdiction taxes foreign earned income and some other income (i.e., earned income from U.S. sources or a type of income not subject to U.S. tax) and the taxes on the other income cannot be segregated, the denominator is the total amount of income subject to foreign tax minus deductible expenses allocable to that income.
+ Pub. 5142, Foreign Tax Credit for Excluded Foreign Income (cont’d)
+Step 2
+Considerations Resources
+Example
+A taxpayer who is a U.S. citizen works for Company B and lives in foreign country Z has records that show the following:
+ Foreign earned income received: $175,000
+ Unreimbursed business expenses: $25,000
+ Income tax paid to country Z: $45,000
+ Exclusion of foreign earned income and housing deduction: $102,100 Determine the amount of business expenses, allocable to excluded wages, that are not deductible. Multiply the otherwise deductible expenses by a fraction. That fraction is the excluded wages over foreign earned income. For this example, the computation is as follows:  Pub. 514, Foreign Tax Credit for Excluded Foreign Income (cont’d) 2
+Step 2
+Considerations Resources
+Example (cont’d)
+Next, find the numerator of the fraction by subtracting business expenses allocable to excluded wages and therefore not deductible.
+Then, find the denominator of the fraction by subtracting all deductible expenses from all foreign earned income.
+ Pub. 514, Foreign Tax Credit for Step 3: Compute the Foreign Earned Income Exclusion Adjustment
+Step 3
+Apply the fraction from Step 2 to compute the reduction in foreign taxes allocable to excluded foreign income.
+Considerations Resources
+Example (cont’d)
+Now that we have determined the numerator and denominator, we continue with our example from Step 2.
+The amount of tax paid or accrued to foreign country Z that cannot be credited is $26,254. This is the amount that should be reported on line 12, Reduction in Foreign Taxes, of Form 1116.
+ Pub. 514, Foreign Tax Credit for Other Considerations / Impact to Audit
+Considerations Resources
+The computation of the FEIE adjustment is not included in the body of Form 1116, but rather as a side calculation. Request details of the computation from the taxpayer.
+ Form 1116 Instructions
+ Pub. 514, Foreign Tax Credit for Individuals
+Additional examples with different fact patterns are available. See the examples in the regulation.
+ Treas. Reg. 1.911-6(d)
+Index of Referenced Resources
+Form 1040, U.S. Individual Income Tax Return
+Form 1116, Foreign Tax Credit
+Form 2555, Foreign Earned Income
+Form 2555-EZ, Foreign Earned Income Exclusion
+Form 1116 Instructions
+Pub. 514, Foreign Tax Credit for Individuals
+IRC 911
+Treas. Reg. 1.911-6
+Training and Additional Resources
+Type of Resource Description(s)
+Job Aid  FTC Workbook used to assist agents in computing FTC limitation for Form 1116. The FTC Workbook is available under Foreign Tax Credit Resources in the Foreign Tax Credits Individual book in the International Knowledge Base of the IRS Virtual Library. Databases / Research Tools  BNA Tax Management U.S. International Portfolio 6080-1st Sec. I & III  Kuntz & Peroni - U.S Int’l Tax WGL Para B4.06 Glossary of Terms and Acronyms
+Term/Acronym Definition
+FEIE Foreign Earned Income Exclusion
+FTC Foreign Tax Credit
+IRC Internal Revenue Code
+Index of Related Practice Units
+Associated UIL Related Practice Unit
+9432.01 FTC General Principles
+9432.01 Creditable Foreign Taxes
+9432.02 Sourcing of Salary and Compensation
