@@ -256,7 +256,7 @@
     }
     var bits = [hits.length + (hits.length === 1 ? " item" : " items")];
     if (r.browse) bits.push("match the filters");
-    else bits.push("contain " + r.terms.map(function (t) { return "“" + t + "”"; }).join(" and ")
+    else bits.push((hits.length === 1 ? "contains " : "contain ") + r.terms.map(function (t) { return "“" + t + "”"; }).join(" and ")
       + (r.phrases.length ? ", with the phrase" + (r.phrases.length > 1 ? "s " : " ") + r.phrases.map(function (p) { return "“" + p + "”"; }).join(" and ") : ""));
     if (r.missing && r.missing.length) bits.push("(no item has " + r.missing.map(function (t) { return "“" + t + "”"; }).join(", ") + ")");
     if (!r.browse && (f.source || f.tag || f.from || f.to)) bits.push("with the filters");
