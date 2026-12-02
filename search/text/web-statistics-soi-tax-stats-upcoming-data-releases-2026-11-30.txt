@@ -1,0 +1,115 @@
+In accordance with OMB Statistical Policy Directive 4, "Release and Dissemination of Statistical Products Produced by Federal Statistical Agencies," adopted on April 7, 2008, IRS' Statistics of Income Division provides information about the release dates of its statistical data products by providing: a quarterly schedule of Upcoming Data Releases; an annual Full Calendar Year Public Release Schedule; and an annual list of Program Details about all SOI programs. It is important to note that release dates on these schedules are tentative; some release dates may change during the year; and new entries may be added or others replaced as necessary. The list will be updated as new information becomes available. Customers can also be notified through our Tax Stats listserv and What's New webpages. For more details about specific release dates or questions about SOI data, contact our Statistical Information Services staff . Statistics of Income Releases — Oct. 1 – Dec. 31, 2026
+Release date
+Program name
+Program description
+Program year
+10/28/2026
+Corporations, International Boycott Report
+This study provides data on International Boycott Reports, which are required of U.S. taxpayers to report business operations in, with, or related to countries participating in boycotts not sanctioned by the U.S. Government. Per IRC section 999(a), taxpayers are to report these operations annually with their Federal income tax returns. SOI collects these data from International Boycott Report (Form 5713) as part of its study on International Business Tax Statistics, International Boycotts. 10/28/2026
+Corporations, Base Erosion and Anti-Abuse Tax
+This study provides data from Form 8991 on base erosion payments of taxpayers with substantial gross receipts reported on corporation foreign income tax returns.
+10/28/2026
+Tax-Exempt Organizations, Excise Taxes
+This annual study provides processing year data on taxes on prohibited activities reported by private foundations, charities, and split-interest trusts. Error-corrected data, derived from the Business Returns Transaction file, are extracted for the entire calendar year, regardless of the tax year represented. These data are collected from Return of Certain Excise Taxes Under Chapters 41 and 42 of the Internal Revenue Code (Form 4720). SOI examines these data as part of its studies on Charitable and Exempt Organizations. 10/28/2026
+Tax-Exempt Organizations, Annual Financial Extracts
+This annual study provides microdata extract files containing selected financial data collected annually for program administrative purposes from the population of three IRS information returns, Return of Organization Exempt from Income Tax (Forms 990 and 990-EZ) and Return of Private Foundation (Form 990-PF), filed by active organizations in a given calendar year. SOI produces these extracts as part of its studies of Tax-Exempt Organization Population Data. 10/28/2026
+Corporations, Foreign Controlled Domestic
+This annual study covers domestic corporations with 50-percent or more stock ownership by a single foreign “person.” It provides balance sheet, income statement, and tax-related data, which are classified by industry group, country of the owner, and age of the corporation. SOI collects these data from U.S. Corporation Income Tax Returns (Forms 1120 series) as part of its Corporate Tax Statistics program, Foreign-Controlled Domestic Corporations study. 10/28/2026
+Corporations, Corporate Foreign Tax Credit
+This annual study provides data on foreign income and taxes reported by U.S. corporations claiming foreign tax credits. These credits reduce or eliminate the double taxation of income earned overseas. SOI collects these data from Foreign Tax Credit—Corporations (Forms 1118) as part of its annual study on International Business Tax Statistics, Corporate Foreign Tax Credits.
+10/28/2026
+Individuals, W-2 Tabulations
+This annual study produces statistical tables providing detailed information about individual wages, tax withholding, elective deferral contributions, and retirement plan participation.
+10/28/2026
+Individuals, W-2 Tabulations
+This annual study produces statistical tables providing detailed information about individual wages, tax withholding, elective deferral contributions, and retirement plan participation.
+10/28/2026
+Excise Taxes
+This table, updated annually on a fiscal year basis, presents excise tax data from the (1) IRS Chief Financial Officer (CFO), (2) IRS Statistics of Income Division (SOI), (3) Alcohol and Tobacco Tax and Trade Bureau (TTB), (4) the U.S. Customs Service, and (5) the Treasury Department. The data include the excise taxes levied on the manufacture, sale, or consumption of commodities as well as certain activities. The Internal Revenue Service provides data on excise tax revenue for categories such as: Retail, Manufacturers, Facilities and Services, Policies Issued by Foreign Insurers, Environmental, Affordable Care Act (ACA) and certain other Excise taxes. Affordable Care Act (ACA) taxes and fees are included beginning with Fiscal Year 2010, depending upon the provision. The Alcohol and Tobacco Tax and Trade Bureau data include excise taxes from alcohol and tobacco. The source of excise taxes from Imports comes from U.S. Customs and Border Protection Agency reports, while those on private foundations come from SOI. 10/28/2026
+Corporations, Corporation Income Tax Returns Tables and Complete Report (Publication 16)
+These annual tables provide detailed statistics based on Forms 1120, U.S. Corporation Income Tax Returns, and Forms 1120-S, U.S. Income Tax Return for an S Corporation selected before audit. Tables provide data on assets, liabilities, receipts, deductions, net income, income subject to tax, tax, and credits. Classifications are by industry, form type, size of total assets, size of business receipts, and other selected classifiers. A Corporation Income Tax Returns Complete Report (Publication 16) accompanies these tables and includes an introduction, changes in law and regulations, a description of the sample and limitations of the data, and an explanation of terms. Section 4 provides a list of and links to the Excel tables on corporations and separately for S corporations, which are described above. SOI publishes these data as part of its study on Corporation Tax Statistics. 10/28/2026
+Individuals, Congressional District Data
+This study provides information on income, deductions, taxes, and credits reported on individual income tax returns at the congressional district and State level.
+10/28/2026
+Individuals, ZIP Code Data
+This annual study provides selected income and tax items classified by State, ZIP Code, and the size of adjusted gross income. These data include the number of returns, which approximates the number of households; the number of personal exemptions, which approximates the population; adjusted gross income; wages and salaries; dividends before exclusion; and interest received. Data are based who reported on U.S. Individual Income Tax Returns (Forms 1040) filed with the IRS. SOI collects these data as part of its Individual Income Tax Return (Form 1040) Statistics program, Data by Geographic Areas, ZIP Code Data. 10/28/2026
+Individuals, Amended Returns
+This study seeks to measure the impact that amended returns has on SOI tax return statistics and quantifies the utilization of amending returns
+10/28/2026
+Projections, Publication 6292, Spring issue
+This semi-annual publication contains multi-year projections of the number of tax returns to be filed with the IRS by fiscal year of filing, major return categories, and business operating divisions (for selected categories). This publication is updated spring and fall and includes detailed projections by approximately 50 different individual, business and tax-exempt return types, such as Form 1040, Form 1120, Form 941 and Form 990. Publication 6292 is one of five publications developed by SOI to provide statistical Projections of Federal Tax Return Filings. 10/28/2026
+Projections, Publication 6961
+This annual publication contains calendar year projections of information and withholding documents.
+10/28/2026
+Heavy Highway Vehicle Use Tax Return, Calendar Years 2014-2026 (Q2 Release)
+Data presented include the number of electronically filed heavy highway vehicles use tax returns (Form 2290) by month at the National level.
+10/28/2026
+Individuals, W-2 Tabulations
+This annual study produces statistical tables providing detailed information about individual wages, tax withholding, elective deferral contributions, and retirement plan participation.
+11/13/2026
+Individuals, Late-May Filing Season Statistics
+This study presents statistics from the population of all U.S. Individual Income Tax Returns (Forms 1040) processed by the IRS at three critical points during a given calendar year: late-May, mid-July, and mid-November. The tax year (program year) data are for selected sources of income, deductions, credits, and individual income taxes from returns filed in the following calendar year (filing year). The tables are classified by size of adjusted gross income. 11/13/2026
+Individuals, Mid-July Filing Season Statistics
+This study presents statistics from the population of all U.S. Individual Income Tax Returns (Forms 1040) processed by the IRS at three critical points during a given calendar year: late-May, mid-July, and mid-November. The tax year (program year) data are for selected sources of income, deductions, credits, and individual income taxes from returns filed in the following calendar year (filing year). The tables are classified by size of adjusted gross income. 11/17/2026
+Program Documentation: Data Items by Forms and Schedules (Publication 5384)
+This annual publication contains federal tax forms, schedules, and information documents that the Statistics of Income (SOI) subject-matter branches have selected for their tax year programs. The specific data items captured for each study are indicated on facsimiles of the forms and schedules. Data from certain forms and schedules are collected periodically, rather than annually. For this reason, the contents of this document will vary somewhat from year to year. SOI collects these data to support IRS and SOI Operations. 11/17/2026
+Corporations, Global Intangible Low-Taxed Income (GILTI)
+This biennial study provides data from Form 8992 on U.S. shareholders of controlled foreign corporations’ global intangible low-taxed income inclusions under section 951A and its related regulations.
+11/17/2026
+Section 250 Deduction for Foreign-Derived Intangible Income (FDII) and Global Intangible Low-Taxed Income (GILTI)
+This biennial study provides data from Form 8993 on U.S. corporations’ foreign-derived intangible income (FDII) deductions and global intangible low-taxed income (GILTI) deductions under section 250 and its related regulations.
+11/17/2026
+Tax-Exempt Organizations (Except Private Foundations)
+This annual study provides balance sheet and income statement data for nonprofit charitable organizations classified as tax exempt under subsections 501(c)(3) through 501(c)(9) of the Internal Revenue Code. SOI collects these data from Returns of Organizations Exempt from Income Tax (Form 990 series) as part of its annual study on Charitable and Exempt Organization Statistics, Tax-Exempt Organizations Program. 11/17/2026
+Corporations, Transactions of Foreign-Owned Domestic Corporations
+This biennial study provides data for foreign-owned domestic corporations with total receipts of $500 million or more and with forms 5472 attached to a Form 1120.
+11/17/2026
+Corporations, Controlled Foreign Corporations
+This bi-annual study provides information on assets, receipts, earnings, taxes, distributions, subpart F income, and related party transactions for U.S. corporations and their controlled foreign corporations. Data are collected from Forms 5471.
+11/19/2026
+Individuals, Estate Tax Year of Death
+This triennial study provides data on gross estates and its composition, deductions, tax, and information on the age, sex, and marital status of decedents, and whose at death gross assets, the "gross estate" exceed the filing threshold. Basic estate tax return data, for a specific tax year. SOI collects these data from United States Estate (and Generation Skipping Transfer) Tax Returns (Forms 706) as part of its Individual Income Tax Statistics program, and the are used to produce SOI's Personal Wealth Statistics study. 11/20/2026
+Individuals, State and County Migration data
+This annual study provides migration pattern data for the United States by State or by county and are available for inflows (the number of new residents who moved to a State or county and where they migrated from) and outflows (the number of residents who left a State or county and where they moved to). The data include the number of returns filed, number of personal exemptions claimed, total adjusted gross income, and aggregate migration flows at the State level, by the size of adjusted gross income (AGI) and by age of the primary taxpayer. Data are collected and based on year-to-year address changes reported on U.S. Individual Income Tax Returns (Form 1040) filed with the IRS. SOI collects these data as part of its Individual Income Tax Return (Form 1040) Statistics program, Data by Geographic Areas, U.S. Population Migration Data. 2023-2024
+11/25/2026
+Corporations, Income Tax Returns Line Item Estimates (Publication 5108)
+This annual publication contains estimates of frequencies of taxpayer entries and estimates of monetary amounts recorded on the applicable lines of the forms and schedules filed on returns selected for the Corporation Program.
+11/25/2026
+SOI Bulletin, Fall Issue (Publication 1136)
+The quarterly Statistics of Income (SOI) Bulletin provides data available from various tax and information returns filed by U.S. taxpayers. Data are analyzed from various types of tax and information returns, as well as information from periodic or special analytical studies of particular interest to the public, researchers, tax policymakers, and tax administrators. SOI publishes the Statistics of Income Bulletin quarterly: Winter, Spring, Summer, and Fall. 11/25/2026
+Partnerships, Withholding on Foreign Recipients of U.S. Income
+This annual study provides data on U.S. partnership payments to foreign partners and are classified by country and recipient type. These data from U.S. partnerships show the amount of effectively connected taxable income and the total tax credit allocable to the foreign partner for the partnership’s tax year. Data is collected from those who file Foreign Partner’s Information Statements of Section 1446 Withholding Tax (Forms 8805). SOI collects these data as part of its International Tax Statistics program, Foreign Recipients of U.S. Partnership Income Statistics. 11/25/2026
+Individuals, Withholding on Foreign Recipients of U.S. Income
+This annual study provides data by selected countries on income paid to nonresident aliens and the amount of tax withheld for the U.S. Government. Data are collected from Foreign Person's U.S. Source Income Subject to Withholding (Form 1042-S) and include the number of returns filed, total income claimed, the amount of tax withheld, income subject to withholding, income exempt from withholding, and income by category. The data also include statistics on returns reporting payments and amounts withheld pursuant to Chapter 4 of the Internal Revenue Code and statistics on the number of returns, total income, tax withheld, income subject to withholding, and income exempt from withholding. 11/25/2026
+Individuals, Foreign Person’s Real Property Tax
+This annual study provides data on distributions of U.S. real property interests by foreign persons ( (F8288-A)
+12/3/2026
+Bonds, Tax-Exempt and Government and Private Activity
+This annual study provides information on governmental and private activity bonds by items such as size of face amount, State, and type of property financed. SOI collects these data from Information Returns for Tax-Exempt Private Activity Bond Issues (Forms 8038) and Information Returns for Tax-Exempt Governmental Bonds (Forms 8038-G) as part of its Tax-Exempt Bond Statistics studies.
+12/7/2026
+Unincorporated Business State and County Data
+This annual study provides selected, unedited state and county financial data based on information individual owners of unincorporated businesses report on the Form 1040, Schedule C, Profit or Loss From Business, and the Form 1065, U.S. Return of Partnership Income as part of the Business Tax Statistics program, Integrated Business Data.
+12/10/2026
+Partnership Returns Line Item Estimates (Publication 5035)
+This annual publication is based on the SOI sample taken from partnership returns filed with the IRS. It presents population estimates of the frequencies of entries and of the dollar amounts that taxpayers record on the lines of U.S. Return of Partnership Income (Form 1065), as well as selected forms and schedules filed with partnership returns. SOI publishes these data annually as part of its study of Business Tax Statistics, Partnerships. 12/17/2026
+Heavy Highway Vehicle Use Tax Return, Calendar Years 2014-2026 (Q3 Release)
+This study provides the number of electronically filed Heavy Highway Vehicle Use Tax Returns (Forms 2290) by month at the National level. SOI updates these data two times per calendar year. This study is included in a series of statistical Projections of Federal Tax Return Filings, Supplemental Tables.
+12/17/2026
+Partnerships, Final Tables
+This annual study provides data on partnerships based on industrial classification, size of assets, size of partnership, size of income, and other selected items. SOI collects these data from U.S. Return of Partnership Income (Form 1065) and selected related attachments. Based on the record information it collected, perfected, and analyzed from the sample of partnership returns, SOI produces text, figures, tables, and statistics for publication in the SOI Bulletin and on SOI’s Tax Stats Web page. SOI collects these data as part of its annual study of Business Tax Statistics, Partnerships. 12/17/2026
+Projections, Publication 6149
+This annual publication contains multi-year projections by State of the number of tax returns to be filed with the IRS as determined by the addresses on the tax returns. It includes detailed projections for approximately 50 different individual, business, and tax-exempt return types (such as Forms 1040, 1120, 941, and 990) by filing medium (paper versus electronic). Publication 6149 is one of five publications developed by the SOI Division, providing Projections of Federal Tax Return Filings. 12/17/2026
+Projections, Publication 6292, Fall Issue
+This semi-annual publication contains fiscal year return projections for the United States by major return categories and by business operating divisions (for selected categories).
+12/17/2026
+Projections, Publication 6187
+This annual publication contains calendar year projections of individual returns by major processing categories important to IRS planning operations, by selected years and areas.
+12/17/2026
+Projections, Publication 6186
+This annual publication contains calendar year return projections for approximately 50 different types of individual, business, and tax-exempt return types for the U.S. and IRS Campuses.
+Date under review
+Tax Gap Estimates and Projections
+The Internal Revenue Service periodically estimates the tax gap and annually updates the projections of the tax tap to gauge and forecast the overall extent and nature of noncompliance and provides updated projections. The estimates and projections account for federal taxes due as well as refundable and non-refundable tax credits. The gross tax gap comprises three components: nonfiling (tax not paid on time by those who do not file required returns on time), underreporting (tax understated on timely filed returns), and underpayment (tax that was reported on time, but not paid on time). The net tax gap is the gross tax gap less tax that subsequently will be paid, either voluntarily but late or collected through IRS administrative and enforcement activities. 2026 full calendar year public release schedule XLSX
+The full year calendar will be reviewed and republished following the restoration of appropriations and the resumption of normal government operations.
+Release and dissemination of SOI's statistical products
+Want to know when and how we release data to the public? Look here for information about releases of both advance and final versions of statistical products, and corrections to statistical products.
