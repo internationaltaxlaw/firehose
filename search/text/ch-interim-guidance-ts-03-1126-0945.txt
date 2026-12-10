@@ -1,0 +1,25 @@
+IRM PROCEDURAL UPDATE
+DATE: 11/19/2026
+NUMBER: ts-03-1126-0945
+SUBJECT: H.R. 998, Math and Taxpayer Help Act Updates AFFECTED IRM(s)/SUBSECTION(s): 3.21.261
+CHANGE(S):
+IRM 3.21.261.9(4) - Corrected reference to IRM 3.21.261.16(5).
+Delinquent Return RDD Return Due Date IDRS Letter 1382C Computer Condition Code R7 (1) A return is normally delinquent if it is not received on or before the Return Due Date (RDD).
+However, accept the return as timely filed
+See IRM 3.10.72, Receiving, Extracting and Sorting, IRM 3.10.73, Batching and Numbering, and IRM 3.21.261.16łł
+(2) Accept a return as timely if:
+a. The return was mailed in time to reach the Service through normal handling within the legal period but, b. Through no fault of the taxpayer, it was not delivered.
+(3) Consider a return timely if it appears the Post Office might have sent it to another government agency in error, or if the original envelope bears a timely postmark or a timely date stamp by that agency. However, if the return was erroneously addressed to another agency, it will be date stamped with the current date when the IRS received it.
+Note: Beginning after February 19, 2016, taxpayers must use the revised mailing address provided in the updated regulations. However, the IRS will not assert penalties against taxpayers that use the old mailing address previously specified in the regulations, which is an obsolete mailing address at the Philadelphia Service Center, on or before June 20, 2016. Consider a return timely if it appears the return was previously mailed to the old Philadelphia Service Center address on or before June 20, 2016.
+(4) The Return Due Date (RDD) for Form 8288, U.S. Withholding Tax Return for Certain Dispositions by Foreign Persons, is the 20th day after the Date of Transfer (DOT), the 20th day from the date on the withholding certificate, whether it is approved or denied, or the 20th day from the date of the distribution to the transferee partner in the case of an IRC 1446(f)(4) return.
+Note: Beginning January 1, 2018, if any forms were required to be filed, or amounts due, under IRC 1446(f) on or before May 31, 2018, no penalties or interest will be asserted if these forms were filed with, and such amounts were paid over to the IRS on or before May 31, 2018. Accept as timely filed if Form 8288 was received more than 20 days after the DOT and was received on or before May 31, 2018. See IRM 3.21.261.16(5) for more information on accepting these returns as timely filed.
+(5) If a return is delivered to the IRS after the date prescribed for filing, consider the following:
+• The postmark date stamped on the envelope as the date of delivery.
+Note: If the postmark date falls on or before the prescribed date for filing the return, then consider the return timely and edit the timely postmark date in MMDDYY format.
+(6) If the return is truly delinquent, check the return for attachments for an explanation of late filing. If the taxpayer attaches correspondence with a reasonable cause explanation for failure to file, then take the following steps:
+a. Detach the reasonable cause explanation correspondence from the return.
+b. Complete Form 3499, Informational Transmittal, and forward to Philadelphia Accounts Management Campus (PAMC), BMF International unit, Building Locator Number (BLN) 3-L08.154. In the remarks area write Process attached Reasonable Cause Correspondence.
+c. Prepare correspondence action sheet for IDRS Letter 1382C (Penalty Removal Request Incomplete) (use paragraphs S and 9) and assign it to a clerk for input to IDRS or follow local procedures. It may or may not include the Rejects function.
+Note: Do not edit Computer Condition Code (CCC) 7, U or R on the return. PAMC will address the taxpayers reasonable cause letter.
+d. Continue processing Form 8288. Do not attach the correspondence action sheet 1382C to the return.
+e. Edit Action Trail: 1382C sent.
