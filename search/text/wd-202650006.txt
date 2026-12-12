@@ -1,0 +1,33 @@
+Internal Revenue Service Department of the Treasury Washington, DC 20224
+Number: 202650006
+Release Date: 12/11/2026
+Index Number: 911.11-03
+--------------------------- ----------------------------------- --------------------------------------------- ------------------- TY: ------- [Third Party Communication:
+Date of Communication: Month DD, YYYY]
+Person To Contact:
+-----------------, ID No. ------------------ Telephone Number:
+--------------------- Refer Reply To:
+CC:INTL:B02
+PLR-105154-26
+Date:
+September 11, 2026
+Legend
+Taxpayers = ---------------------- SSN: ----------------- = ----------------------------- SSN: ------------------ Country X = --------------------- Country Y = ----------------------------- Z = --- Year 1 = ------- Year 2 = ------- Year 3 = ------- Year 4 = ------- Year 5 = ------- Dear ----------------------------------------:
+This is in response to a letter received by our office on June 18, 2026, submitted on Taxpayers’ behalf by an authorized representative, requesting permission to reelect the foreign earned income exclusion under section 911(a)(1) of the Internal Revenue Code (the Code) for Year 5.
+The ruling contained in this letter is based upon information and representations submitted by the taxpayer and accompanied by a penalty of perjury statement executed by an appropriate party. While this office has not verified any of the material submitted in support of the request for the ruling, it is subject to verification on examination.
+FACTS
+Taxpayers, husband and wife, are both U.S. citizens who lived and worked in Country X from Year 1 to Year 4. Taxpayers first elected to exclude from gross income their foreign earned income under section 911(a)(1) of the Code (the “foreign earned income exclusion”) in Year 2. In Year 3, Taxpayers claimed the foreign tax credit under section 901 of the Code and thus revoked their foreign earned income exclusion. In late Year 4, Taxpayers relocated from Country X to Country Y. Country Y does not impose a personal income tax on salaries, wages, or individual earnings whereas Country X imposes a personal income tax on salaries up to Z percent. Taxpayers represent that their income tax rate is lower in Country Y than Country X.
+Taxpayers request permission to reelect the foreign earned income exclusion for Year 5 and subsequent taxable years.
+LAW AND ANALYSIS
+Section 911(a)(1) permits certain taxpayers to elect to exclude from gross income their foreign earned income. Section 911(e)(1) and Treas. Reg. § 1.911-7(a)(1) provide that this election applies to the taxable year for which it is made and for all subsequent taxable years, unless revoked by the taxpayer. Section 911(e)(2) and Treas. Reg. § 1.911-7(b)(1) provide that once the election is revoked, it generally may not be made again by the taxpayer until the sixth taxable year after the year for which the revocation was made.
+Treas. Reg. § 1.911-7(b)(2) provides that if an individual revokes the election to exclude foreign earned income under Treas. Reg. § 1.911-7(b)(1), and desires to reelect that same exclusion within five taxable years, the individual must obtain permission by requesting a ruling. The Internal Revenue Service may permit the individual to reelect the foreign earned income exclusion before the sixth taxable year after considering all of the facts and circumstances that may be relevant to the determination. Treas. Reg. § 1.911-7(b)(2) provides that relevant facts and circumstances may include a period of United States residence, a move from one foreign country to another foreign country with differing tax rates, a substantial change in the tax laws of the foreign country of residence or physical presence, and a change of employer.
+Taxpayers revoked the foreign earned income exclusion for Year 3. Taxpayers desire to reelect the foreign earned income exclusion for Year 5, which is within five years of Year 3. Therefore, Taxpayers must request permission to reelect the foreign earned income exclusion. Taxpayers represent that they moved from one foreign country to another foreign country with a different tax rate.
+CONCLUSION
+Accordingly, based solely on the information submitted and representations made, Taxpayers may reelect the foreign earned income exclusion for Year 5. Except as otherwise expressly provided herein, no opinion is expressed as to whether Taxpayers otherwise satisfy the requirements of section 911 for excluding foreign earned income from gross income. In addition, no opinion is expressed or implied concerning the tax consequences of any aspect of any transaction or item discussed or referenced in this letter.
+This ruling is directed only to the taxpayer requesting it. Section 6110(k)(3) of the Code provides that it may not be used or cited as precedent.
+A copy of this letter must be attached to any income tax return to which it is relevant. Alternatively, a taxpayer filing its return electronically may satisfy this requirement by attaching to the return a statement that provides the date and control number of the letter ruling.
+Sincerely, /s/ Melinda E. Harvey
+Melinda E. Harvey
+Branch Chief, Branch 2
+Associate Chief Counsel (International)
+cc: --------------------- --------------------------------------- ------------------ ------------------------------------ ---------------------------- ---------------------- -------------------------------------------------- ---------------------------- ----------------------- -------------------------------------------------- ----------------------------
