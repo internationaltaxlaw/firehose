@@ -6,7 +6,7 @@
     <atom:link href="https://internationaltax.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official U.S. international tax guidance, rulings, regulations, draft forms, and court opinions, gathered daily and tagged by Internal Revenue Code section.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:57:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:41:08 +0000</lastBuildDate>
     <item>
       <title>Announcement 2026-20: Transition period and electronic signatures for Forms W-9</title>
       <link>https://internationaltax.io/items/irb-2026-52-ANN-2026-20/</link>
@@ -86,6 +86,22 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>New IRS Web Page</category><category>§ 904</category>
       <description>Instructions for Form 4970 - Introductory Material Future Developments Instructions for Form 4970 - Notices Paperwork Reduction Act Notice. Section references are to the Internal Revenue Code unless otherwise noted. For the latest information…</description>
+    </item>
+    <item>
+      <title>Siemens USA Holdings (Docket 3898-24): Petitioner&#x27;s Opening Brief — § 245A ($3.54B DRD, Reg. 1.245A-5T validity)</title>
+      <link>https://internationaltax.io/items/tc-3898-24-doc-444/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/tc-3898-24-doc-444/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Tax Court Brief</category><category>§ 245A</category><category>§ 7701</category><category>§ 965</category><category>§ 1248</category><category>§ 958</category>
+      <description>Siemens USA Holdings&#x27; 261-page post-trial opening brief in Docket No. 3898-24, defending its $3.54 billion section 245A dividends-received deduction, challenging the validity of Temp. Reg. § 1.245A-5T, and opposing $332.6 million in section 6662 penalties.</description>
+    </item>
+    <item>
+      <title>Siemens USA Holdings (Docket 3898-24): IRS Opening Brief — § 245A ($3.54B DRD, economic substance, penalties)</title>
+      <link>https://internationaltax.io/items/tc-3898-24-doc-443/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/tc-3898-24-doc-443/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Tax Court Brief</category><category>§ 245A</category><category>§ 7701</category><category>§ 965</category><category>§ 1248</category><category>§ 958</category>
+      <description>The IRS&#x27;s 262-page post-trial opening brief in Siemens USA Holdings, Inc. v. Commissioner (Docket No. 3898-24), arguing to disallow a $3.54 billion section 245A dividends-received deduction and sustain $834.2 million in deficiencies plus a $332.6 million…</description>
     </item>
     <item>
       <title>Draft Publication 515 (2027): Withholding of Tax on Nonresident Aliens and Foreign Entities</title>
@@ -390,22 +406,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>IRS Web Page Updated</category><category>§ 6038D</category>
       <description>Revenue Procedure 2017-16 PDF Updated FFI agreement (supersedes Revenue Procedure 2014-38)</description>
-    </item>
-    <item>
-      <title>6th Cir. No. 25-5694: § 960 (Treas. Reg. § 1.965-5(c)(1)(ii) set aside; foreign tax credits allowed on § 965(b) offset earnings)</title>
-      <link>https://internationaltax.io/items/ca-ca6-25-5694-cl/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/ca-ca6-25-5694-cl/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>6th Cir. opinion</category><category>§ 901</category><category>§ 904</category><category>§ 951</category><category>§ 959</category><category>§ 960</category><category>§ 965</category>
-      <description>A published Sixth Circuit opinion in a refund suit, with a dissent. The question is whether Treasury&#x27;s &quot;Disallowance Rule&quot;, which bars foreign tax credits for foreign taxes paid on section 965(b) offset earnings, is lawful.</description>
-    </item>
-    <item>
-      <title>Mandatory arbitration by treaty partner: page edited</title>
-      <link>https://internationaltax.io/items/web-businesses-international-businesses-mandatory-arbitration-by-treaty-partner-2026-12-04/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-businesses-international-businesses-mandatory-arbitration-by-treaty-partner-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category>
-      <description>A Protocol modifying certain provisions of the income tax treaty between the United States of America (U.S.) and the Federal Republic of Germany (Germany) came into force on December 28, 2007. Among other things…</description>
     </item>
   </channel>
 </rss>
