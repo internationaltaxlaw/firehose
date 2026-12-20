@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Subscribe · International Tax Firehose</title>
+  <link rel="alternate" type="application/rss+xml" title="International Tax Firehose RSS" href="/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="brand" href="/">
+    <span class="brand-mark" aria-hidden="true">&sect;</span>
+    <span class="brand-text"><span class="name">International Tax <b>Firehose</b></span><span class="brand-tag">U.S. international tax developments from official sources, updated daily</span></span>
+  </a>
+  <nav class="mast-nav" aria-label="Primary">
+    <a class="active" href="/subscribe/">Subscribe</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a class="nav-join" href="https://internationaltaxlaw.com" target="_blank" rel="noopener">Join the Community →</a>
+  </nav>
+  <details class="mast-menu">
+    <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+    <div class="mast-menu-panel">
+      <a class="active" href="/subscribe/">Subscribe</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="menu-join" href="https://internationaltaxlaw.com" target="_blank" rel="noopener">Join the Community</a>
+    </div>
+  </details>
+</div></header>
+<main class="wrap page-main">
+  <h1>Subscribe</h1>
+  <p class="lead">Get every new U.S. international tax development by email, once a week.</p>
+
+  <div class="digest digest-page">
+  <h3 class="digest-title">Weekly Email Digest</h3>
+  <p class="digest-copy">Every new U.S. international tax development, once a week.</p>
+  <form class="digest-form" method="post" data-kit-pending="1">
+    <label class="sr-only" for="digest-email-page">Email address</label>
+    <input id="digest-email-page" type="email" name="email_address" placeholder="you@firm.com" autocomplete="email" required>
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="digest-note">Email signup opens soon.</p>
+  <p class="digest-msg" role="status" hidden></p>
+</div>
+
+  <section class="sec prefer-rss">
+    <h2>Prefer RSS?</h2>
+    <p>Copy the feed address below into any RSS reader to receive the 50 most recent developments automatically:</p>
+    <div class="copy-box">
+      <code id="rss-url">https://internationaltax.io/feed.xml</code>
+      <button type="button" class="btn-outline" id="copy-rss">Copy URL</button>
+    </div>
+    <p><a href="/feed.xml">Open the RSS feed (/feed.xml) →</a></p>
+  </section>
+
+  <section class="sec">
+    <h2>How to subscribe to RSS in Microsoft Outlook</h2>
+    <p><b>Classic Outlook for Windows:</b></p>
+    <ol>
+      <li>In the left folder pane, scroll down and right-click <b>RSS Feeds</b> (or <b>RSS Subscriptions</b>), then choose <b>Add a New RSS Feed…</b></li>
+      <li>Paste <code>https://internationaltax.io/feed.xml</code> and click <b>Add</b>, then <b>Yes</b>.</li>
+      <li>New Firehose items will appear automatically in your RSS Feeds folder just like email messages.</li>
+    </ol>
+    <p><b>Alternative via Account Settings (Classic Outlook):</b> Go to <b>File → Account Settings → Account Settings…</b>, open the <b>RSS Feeds</b> tab, click <b>New…</b>, paste <code>https://internationaltax.io/feed.xml</code>, and click <b>Add</b>.</p>
+    <p><b>New Outlook for Windows &amp; Outlook on the web:</b> Microsoft removed built-in RSS folders from the New Outlook experience. If you use New Outlook or Outlook for Mac, you can follow the feed in a free RSS reader such as <a href="https://feedly.com" target="_blank" rel="noopener">Feedly</a>, <a href="https://www.inoreader.com" target="_blank" rel="noopener">Inoreader</a>, or <a href="https://netnewswire.com" target="_blank" rel="noopener">NetNewsWire</a> (Mac/iPhone), or use an RSS-to-email service to deliver new entries straight to your Outlook inbox.</p>
+  </section>
+
+</main>
+<footer class="foot"><div class="wrap foot-inner">
+  <span>International Tax Firehose · <a href="/">internationaltax.io</a></span>
+  <span class="foot-links"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/subscribe/">Subscribe</a><a href="/feed.xml">RSS</a><a href="https://internationaltaxlaw.com" target="_blank" rel="noopener">International Tax Pros ↗</a></span>
+  <span class="foot-note">For informational purposes only; not legal or tax advice.</span>
+</div></footer>
+<script>
+(function(){
+  var btn = document.getElementById("copy-rss");
+  var code = document.getElementById("rss-url");
+  if (!btn || !code) return;
+  btn.addEventListener("click", function(){
+    var txt = code.textContent.trim();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function(){
+        btn.textContent = "Copied";
+        setTimeout(function(){ btn.textContent = "Copy URL"; }, 1800);
+      });
+    }
+  });
+})();
+</script>
+<script src="/assets/digest.js" defer></script>
+</body>
+</html>
