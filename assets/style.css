@@ -43,6 +43,7 @@ header.mast{background:var(--field-bg);border-bottom:2px solid var(--accent)}
 .brand-text{display:flex;flex-direction:column;gap:2px;min-width:0}
 .brand .name{font-size:38px;line-height:44px;font-weight:800;color:var(--black);letter-spacing:-0.025em;white-space:nowrap}
 .brand .name b{color:#e58d15;font-weight:800}
+.brand-url{font-size:15px;line-height:20px;font-weight:700;color:var(--blue);letter-spacing:0.01em}
 .brand-tag{font-size:15px;line-height:21px;font-weight:500;color:var(--muted)}
 nav.mast-nav{display:flex;align-items:center;gap:36px;flex:none}
 nav.mast-nav a{font-size:16px;line-height:24px;font-weight:500;color:var(--muted);padding:4px 0;border-bottom:2px solid transparent}
@@ -402,4 +403,82 @@ ul.brook-curated .cd{grid-column:1 / -1;font-size:14.5px;line-height:22px;color:
   table.brook th:first-child,table.brook td:first-child{width:38%}
   table.brook th,table.brook td{padding:9px 6px}
   table.brook .src small{font-size:12.5px}
+}
+
+/* Visible official docket URL on item headers */
+.item-official-url{margin:12px 0 0;font-size:14.5px;line-height:22px;color:var(--ink);word-break:break-all}
+.item-official-url strong{color:var(--black);font-weight:600}
+.item-official-url a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.item-official-url a:hover{color:var(--blue-dk)}
+
+/* Brief reading pages (single-column + top TOC) */
+.brief-main{max-width:780px;padding-top:28px;padding-bottom:64px;overflow-wrap:anywhere;word-break:break-word}
+.brief-head{padding:0 0 24px;border-bottom:1px solid var(--field-border);margin-bottom:28px}
+.brief-head h1{margin:10px 0 8px;font-size:32px;line-height:39px;font-weight:800;color:var(--black);letter-spacing:-0.02em}
+.brief-case{margin:0 0 6px;font-size:18px;line-height:26px;color:var(--ink)}
+.brief-meta{margin:0 0 10px;font-size:14.5px;line-height:22px;color:var(--muted)}
+.brief-url{margin:0 0 16px;padding:10px 14px;background:var(--field-bg);border:1px solid var(--field-border);border-left:3px solid var(--accent);border-radius:4px;font-size:14.5px;line-height:22px;color:var(--ink);word-break:break-all}
+.brief-url strong{color:var(--black);font-weight:600}
+.brief-url a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-weight:500}
+.brief-url a:hover{color:var(--blue-dk)}
+.brief-head .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
+.brief-related{margin-top:16px;padding-top:14px;border-top:1px solid var(--field-border);font-size:14px;line-height:22px;color:var(--muted)}
+.brief-related-lbl{font-weight:600;color:var(--black);margin-right:6px}
+.brief-related a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.brief-related a:hover{color:var(--blue-dk)}
+.brief-related .sep{padding:0 6px}
+
+.brief-toc{background:var(--field-bg);border:1px solid var(--field-border);border-top:3px solid var(--accent);border-radius:6px;padding:20px 24px;margin:0 0 22px}
+.brief-toc h2{margin:0 0 12px;font-size:17px;line-height:24px;font-weight:700;color:var(--black);text-transform:uppercase;letter-spacing:0.04em}
+.brief-toc ol{list-style:none;margin:0;padding:0}
+.brief-toc li{margin:0 0 5px;font-size:14.5px;line-height:21px}
+.brief-toc li.toc-l2{margin-top:10px;font-weight:700;color:var(--black)}
+.brief-toc li.toc-l2:first-child{margin-top:0}
+.brief-toc li.toc-l3{padding-left:16px;font-weight:600;color:var(--ink)}
+.brief-toc li.toc-l4{padding-left:32px;font-weight:400;color:var(--muted);font-size:13.5px;line-height:19px}
+.brief-toc a{color:inherit;text-decoration:none}
+.brief-toc a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+
+.brief-toa{border:1px solid var(--field-border);border-radius:6px;padding:12px 18px;margin:0 0 30px;background:#ffffff}
+.brief-toa summary{cursor:pointer;font-size:14.5px;font-weight:600;color:var(--blue);list-style:none}
+.brief-toa summary::-webkit-details-marker{display:none}
+.brief-toa summary::before{content:"▸ ";display:inline-block;margin-right:4px}
+.brief-toa[open] summary::before{content:"▾ "}
+.brief-toa-body{margin-top:12px;padding-top:12px;border-top:1px solid var(--field-border);font-size:13.5px;line-height:20px;color:var(--muted);max-height:460px;overflow-y:auto}
+.brief-toa-body .toa-head{font-weight:700;color:var(--black);margin:10px 0 4px}
+.brief-toa-body .toa-row{margin:0 0 3px}
+
+.brief-body{font-size:17px;line-height:1.72;color:var(--ink)}
+.brief-body p{margin:0 0 16px}
+.brief-body p.brief-item{padding-left:18px;text-indent:-18px}
+.brief-body p.brief-quote{margin:16px 0 18px 24px;padding:10px 16px;border-left:3px solid var(--field-border);background:#fcfaf6;font-size:15.5px;line-height:1.65;color:var(--ink)}
+.brief-body p.brief-sublabel{margin:20px 0 10px;color:var(--black)}
+.brief-body .brief-h2{margin:40px 0 14px;padding-top:18px;border-top:1px solid var(--field-border);font-size:22px;line-height:30px;font-weight:800;color:var(--black);scroll-margin-top:20px}
+.brief-body .brief-h3{margin:28px 0 10px;font-size:18.5px;line-height:26px;font-weight:700;color:var(--black);scroll-margin-top:20px}
+.brief-body .brief-h4{margin:22px 0 8px;font-size:16.5px;line-height:24px;font-weight:700;color:var(--ink);scroll-margin-top:20px}
+.brief-body .to-top{float:right;font-size:13px;font-weight:500;color:var(--muted);text-decoration:none;margin-top:4px}
+.brief-body .to-top:hover{color:var(--blue);text-decoration:underline}
+.page-marker{font-size:12px;line-height:1;font-weight:500;color:#9a9284;margin:0 4px;font-variant-numeric:tabular-nums;user-select:none}
+.page-break-marker{margin:14px 0 6px;text-align:right}
+.brief-fn{margin:14px 0 22px;padding:10px 14px;background:var(--field-bg);border-left:2px solid var(--field-border);border-radius:3px;font-size:14px;line-height:1.58;color:var(--muted)}
+.brief-fn p{margin:0 0 6px}
+.brief-fn p:last-child{margin-bottom:0}
+.brief-table-wrap{margin:16px 0 20px;max-width:100%;overflow-x:auto;border:1px solid var(--field-border);border-radius:6px}
+table.brief-table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:19px}
+table.brief-table th,table.brief-table td{padding:7px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--field-border)}
+table.brief-table th{background:var(--field-bg);font-weight:700;color:var(--black)}
+table.brief-table tr:last-child td{border-bottom:0}
+.brief-table-title{font-weight:700;color:var(--black);margin:18px 0 6px;font-size:15px}
+.brief-table-note{font-size:13.5px;line-height:1.55;color:var(--muted);margin:6px 0 12px}
+.brief-sig{margin:24px 0 28px;padding:16px 20px;background:var(--field-bg);border-radius:6px;font-size:15px;line-height:1.6;overflow-wrap:anywhere;word-break:break-word}
+.brief-sig .sig-rule{border-bottom:1px solid var(--muted);width:240px;margin:18px 0 6px}
+@media (max-width:700px){
+  .brief-head h1{font-size:25px;line-height:31px}
+  .brief-toc{padding:16px}
+  .brief-body{font-size:16px}
+}
+@media print{
+  header.mast,footer.foot,.back,.brief-head .actions,.brief-related,.brief-toa,.to-top{display:none!important}
+  .brief-main{max-width:none;padding:0}
+  .brief-body{font-size:11pt;line-height:1.45}
 }
