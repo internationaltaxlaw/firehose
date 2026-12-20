@@ -105,9 +105,9 @@
 
   function renderItem(it) {
     const shown = it.tags.slice(0, 5);
-    const rest = it.tags.length - shown.length;
+    const rest = (typeof it.more === "number") ? it.more : (it.tags.length - shown.length);
     let tagsHtml = shown.map(t => '<a class="tag" href="/?section=' + encodeURIComponent(t[1]) + '" data-sec="' + esc(t[1]) + '">' + esc(t[0]) + '</a>').join("");
-    if (rest > 0) tagsHtml += '<span class="tag more">+' + rest + ' more</span>';
+    if (rest > 0) tagsHtml += '<a class="tag more" href="/items/' + encodeURIComponent(it.id) + '/">+' + rest + ' more</a>';
     return '<article class="item">' +
       '<div class="meta"><time datetime="' + esc(it.date) + '">' + esc(it.date) + '</time><span class="sep">|</span><span class="kind">' + esc(it.kind) + '</span></div>' +
       '<h2 class="headline"><a href="/items/' + encodeURIComponent(it.id) + '/">' + esc(it.title) + '</a></h2>' +
