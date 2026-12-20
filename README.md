@@ -1,5 +1,3 @@
-# International Tax Firehose (preview)
-
-Generated daily from official U.S. federal sources. Every item links to its official original.
-
-Live preview: https://internationaltaxlaw.github.io/firehose/
+# International Tax Firehose
+This repository hosts the public static site for https://internationaltax.io.
+GitHub Pages publishes the files in this repository root.
