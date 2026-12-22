@@ -6,7 +6,15 @@
     <atom:link href="https://internationaltax.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official U.S. international tax guidance, rulings, regulations, draft forms, and court opinions, gathered daily and tagged by Internal Revenue Code section.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:41:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>FIRPTA withholding: page changed</title>
+      <link>https://internationaltax.io/items/ch-faq-firpta-withholding-2026-12-22/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/ch-faq-firpta-withholding-2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Change to a watched IRS FAQ page</category><category>§ 1445</category>
+      <description>45 lines added, 19 lines removed.</description>
+    </item>
     <item>
       <title>Announcement 2026-20: Transition period and electronic signatures for Forms W-9</title>
       <link>https://internationaltax.io/items/irb-2026-52-ANN-2026-20/</link>
@@ -14,6 +22,14 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>Announcement</category><category>§ 1441</category>
       <description>The IRS will let requesters keep accepting the prior version of Form W-9 for a transition period after an updated form is issued, and will allow Forms W-9 signed electronically.</description>
+    </item>
+    <item>
+      <title>Instruction 8621: Draft Instructions for Form 8621, Information Return by a Shareholder of a Passive Foreign Investment Company or Qualified Electing Fund (Rev. December 2026)</title>
+      <link>https://internationaltax.io/items/dft-i8621-2026-12-21/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/dft-i8621-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>IRS Draft Instructions</category><category>§ 951</category><category>§ 1291</category><category>§ 1293</category><category>§ 1294</category><category>§ 1295</category><category>§ 1296</category><category>§ 1297</category><category>§ 1298</category>
+      <description>Draft posted 2026-12-21. Revision: Dec 2026.</description>
     </item>
     <item>
       <title>LB&amp;I not currently active campaigns: page removed</title>
@@ -54,6 +70,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>IRS Web Page Updated</category><category>§ 904</category>
       <description>Caution: Part I—Estate’s or Trust’s Share of Alternative Minimum Taxable Income</description>
+    </item>
+    <item>
+      <title>Federal income tax withholding and reporting on other kinds of U.S. source income paid to nonresident aliens: page edited</title>
+      <link>https://internationaltax.io/items/web-individuals-international-taxpayers-federal-income-tax-withholding-and-reporting-b171d9b5-2026-12-18/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/web-individuals-international-taxpayers-federal-income-tax-withholding-and-reporting-b171d9b5-2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>IRS Web Page Updated</category><category>§ 871</category><category>§ 881</category>
+      <description>If you pay United States (U.S.) source income to a nonresident alien (NRA), you may be required to withhold federal income tax and report the payment to the Internal Revenue Service (IRS). Generally, U.S.</description>
     </item>
     <item>
       <title>Discussion of Form 1042, Form 1042-S and Form 1042-T: page edited</title>
@@ -382,30 +406,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>IRS Web Page Updated</category><category>§ 861</category><category>§ 863</category><category>§ 882</category>
       <description>What’s New Continuous-use schedule and instructions.</description>
-    </item>
-    <item>
-      <title>Instructions for Schedule L (Form 1118) (12/2026): page edited</title>
-      <link>https://internationaltax.io/items/web-instructions-i1118sl-2026-12-07/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-instructions-i1118sl-2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 901</category><category>§ 903</category><category>§ 904</category><category>§ 905</category><category>§ 951</category><category>§ 951A</category><category>§ 960</category>
-      <description>Instructions for Schedule L (Form 1118) (12/2026)</description>
-    </item>
-    <item>
-      <title>Instructions for Form 1118 (12/2026): page edited</title>
-      <link>https://internationaltax.io/items/web-instructions-i1118-2026-12-07/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-instructions-i1118-2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 78</category><category>§ 245A</category><category>§ 250</category><category>§ 861</category><category>§ 863</category><category>§ 864</category><category>§ 901</category><category>§ 903</category>
-      <description>Explanation of updates.</description>
-    </item>
-    <item>
-      <title>FATCA – Regulations and other guidance: page edited</title>
-      <link>https://internationaltax.io/items/web-businesses-corporations-fatca-regulations-and-other-guidance-2026-12-07/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-businesses-corporations-fatca-regulations-and-other-guidance-2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 6038D</category>
-      <description>Revenue Procedure 2017-16 PDF Updated FFI agreement (supersedes Revenue Procedure 2014-38)</description>
     </item>
   </channel>
 </rss>
