@@ -6,7 +6,39 @@
     <atom:link href="https://internationaltax.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official U.S. international tax guidance, rulings, regulations, draft forms, and court opinions, gathered daily and tagged by Internal Revenue Code section.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>PLR 202652008: § 7701</title>
+      <link>https://internationaltax.io/items/wd-202652008/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/wd-202652008/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>PLR</category><category>§ 965</category>
+      <description>UIL: 9100.00-00, 9100.31-00, 7701.00-00 (§ 7701). Issued 2026-09-21; released 2026-12-24.</description>
+    </item>
+    <item>
+      <title>PLR 202652003: § 1295</title>
+      <link>https://internationaltax.io/items/wd-202652003/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/wd-202652003/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>PLR</category><category>§ 1295</category>
+      <description>UIL: 1295.00-00, 1295.02-02 (§ 1295). Issued 2026-09-16; released 2026-12-24.</description>
+    </item>
+    <item>
+      <title>PLR 202652002: § 1295</title>
+      <link>https://internationaltax.io/items/wd-202652002/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/wd-202652002/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>PLR</category><category>§ 1295</category>
+      <description>UIL: 1295.00-00, 1295.02-02 (§ 1295). Issued 2026-09-16; released 2026-12-24.</description>
+    </item>
+    <item>
+      <title>Understanding your CP56 notice: page edited</title>
+      <link>https://internationaltax.io/items/web-individuals-understanding-your-cp56-notice-2026-12-22/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/web-individuals-understanding-your-cp56-notice-2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>IRS Web Page Updated</category><category>§ 965</category>
+      <description>Deleted text: How to calculate section 965 amounts and elections available to taxpayers PDF</description>
+    </item>
     <item>
       <title>FIRPTA withholding: page changed</title>
       <link>https://internationaltax.io/items/ch-faq-firpta-withholding-2026-12-22/</link>
@@ -374,38 +406,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>IRS Web Page Updated</category><category>§ 1446</category>
       <description>Form W-3 Transmittal of Wage and Tax Statements (Info Copy Only) 2027 Dec-02-2026 Form Form 945 Annual Return of Withheld Federal Income Tax 2026 Dec-02-2026 Form Form 990 (Schedule J) Compensation Information Dec 2026…</description>
-    </item>
-    <item>
-      <title>Qualified intermediary general FAQs: page edited</title>
-      <link>https://internationaltax.io/items/web-businesses-corporations-qualified-intermediary-general-faqs-2026-12-08/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-businesses-corporations-qualified-intermediary-general-faqs-2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 871</category><category>§ 1441</category><category>§ 1446</category>
-      <description>Part I and Part II: All QIs must complete Part I and Part II of Appendix I, covering all three years of the certification period.</description>
-    </item>
-    <item>
-      <title>SOI Tax Stats - Business tax statistics: page edited</title>
-      <link>https://internationaltax.io/items/web-statistics-soi-tax-stats-business-tax-statistics-2026-12-07/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-statistics-soi-tax-stats-business-tax-statistics-2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 965</category>
-      <description>Each year SOI produces studies that provide statistics on income, deductions, taxes, credits, and more reported by businesses. Select the subject areas below that interest you. This section contains statistical tables and articles on…</description>
-    </item>
-    <item>
-      <title>Instructions for Schedules K-2 and K-3 (Form 8865) (2026): page edited</title>
-      <link>https://internationaltax.io/items/web-instructions-i8865k23-2026-12-07/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-instructions-i8865k23-2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 59A</category><category>§ 245A</category><category>§ 250</category><category>§ 267A</category><category>§ 367</category><category>§ 861</category><category>§ 901</category><category>§ 904</category>
-      <description>Schedules K-2 and K-3, Part II, Section 1. Schedules K-2 and K-3, Part III, Section 4. Schedules K-2 and K-3, Part IV. Schedules K-2 and K-3, Part VI. Schedules K-2 and K-3, Part VII…</description>
-    </item>
-    <item>
-      <title>Instructions for Schedule H (Form 1120-F) (12/2026): page edited</title>
-      <link>https://internationaltax.io/items/web-instructions-i1120fh-2026-12-07/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-instructions-i1120fh-2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 861</category><category>§ 863</category><category>§ 882</category>
-      <description>What’s New Continuous-use schedule and instructions.</description>
     </item>
   </channel>
 </rss>
