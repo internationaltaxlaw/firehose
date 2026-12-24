@@ -106,7 +106,9 @@
   function renderItem(it) {
     const shown = it.tags.slice(0, 5);
     const rest = (typeof it.more === "number") ? it.more : (it.tags.length - shown.length);
-    let tagsHtml = shown.map(t => '<a class="tag" href="/?section=' + encodeURIComponent(t[1]) + '" data-sec="' + esc(t[1]) + '">' + esc(t[0]) + '</a>').join("");
+    const tagCls = it.po ? "tag passing" : "tag";
+    const tagTitle = it.po ? ' title="Mentioned in passing"' : '';
+    let tagsHtml = shown.map(t => '<a class="' + tagCls + '" href="/?section=' + encodeURIComponent(t[1]) + '" data-sec="' + esc(t[1]) + '"' + tagTitle + '>' + esc(t[0]) + '</a>').join("");
     if (rest > 0) tagsHtml += '<a class="tag more" href="/items/' + encodeURIComponent(it.id) + '/">+' + rest + ' more</a>';
     return '<article class="item">' +
       '<div class="meta"><time datetime="' + esc(it.date) + '">' + esc(it.date) + '</time><span class="sep">|</span><span class="kind">' + esc(it.kind) + '</span></div>' +
