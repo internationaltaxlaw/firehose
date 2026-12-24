@@ -76,14 +76,19 @@ nav.mast-nav a.active{color:var(--blue);font-weight:600;border-bottom-color:var(
 .meta{font-size:14px;line-height:21px;font-weight:500;color:var(--blue);font-variant-numeric:tabular-nums}
 .meta .sep{padding:0 6px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
+/* Option C (Phil, Dec 24, 2026): main sections = solid amber-brown pills with white text */
 .tag{
-  display:inline-block;font-size:13px;line-height:20px;font-weight:500;color:var(--ink);
-  background:#FDF0DC;border:1px solid #F1D6AC;border-radius:3px;
+  display:inline-block;font-size:13px;line-height:20px;font-weight:600;color:#ffffff;
+  background:#a35f06;border:1px solid #a35f06;border-radius:3px;
   padding:0 8px;white-space:nowrap;transition:border-color .12s ease,color .12s ease,background-color .12s ease;
 }
-a.tag:hover{background:#FAE5C4;border-color:var(--blue);color:var(--blue)}
-.tag.more{color:var(--muted);background:#F7F3EB;border-color:#DDDDDD}
-.tag.passing{color:var(--muted);background:#F7F3EB;border-color:#DDDDDD;border-style:dashed}
+a.tag:hover{background:#8a5005;border-color:#8a5005;color:#ffffff}
+a.tag:focus-visible{outline:2px solid #333333;outline-offset:2px}
+.tag.more{color:var(--muted);background:#F7F3EB;border-color:#DDDDDD;font-weight:500}
+a.tag.more:hover{background:#EFEAE1;border-color:#bdbdbd;color:var(--ink)}
+/* "Also mentioned" sections = white pills with a thin light-gray outline and lighter text */
+.tag.passing{color:#666666;background:#ffffff;border:1px solid #d6d1c8;border-style:solid;font-weight:400;font-size:12.5px}
+a.tag.passing:hover{background:#F7F3EB;border-color:#b3aca1;color:#333333}
 .tags-passing{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
 .tags-label{font-size:12.5px;line-height:20px;color:var(--muted);margin-right:2px}
 
