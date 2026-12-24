@@ -155,14 +155,16 @@ aside.side{font-size:15px;position:sticky;top:24px}
 .digest-copy{margin:0 0 12px;font-size:14px;line-height:21px;color:var(--muted)}
 .digest-form{display:flex;gap:8px}
 .digest-form input{
-  flex:1;min-width:0;height:40px;font:inherit;font-size:14.5px;color:var(--ink);
+  flex:1 1 auto;min-width:0;height:40px;font:inherit;font-size:14.5px;line-height:1.3;color:var(--ink);
   background:#ffffff;border:1px solid var(--field-border);border-radius:4px;padding:0 12px;outline:none;
+  -webkit-appearance:none;appearance:none;box-sizing:border-box;
 }
 .digest-form input:focus{border-color:var(--blue)}
 .digest-form input::placeholder{color:var(--muted)}
 .digest-form button{
   flex:none;height:40px;padding:0 16px;border:0;border-radius:4px;background:var(--blue);color:#ffffff;
-  font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;
+  font:inherit;font-size:14.5px;line-height:1.3;font-weight:600;cursor:pointer;
+  -webkit-appearance:none;appearance:none;box-sizing:border-box;
 }
 .digest-form button:hover{background:var(--blue-dk)}
 .digest-note{margin:8px 0 0;font-size:13px;line-height:19px;color:var(--muted)}
@@ -174,7 +176,7 @@ aside.side{font-size:15px;position:sticky;top:24px}
 }
 .digest-page .digest-title{font-size:22px;line-height:30px}
 .digest-page .digest-copy{font-size:16px;line-height:24px;margin-bottom:16px}
-.digest-page .digest-form input,.digest-page .digest-form button{height:46px;font-size:16px}
+.digest-page .digest-form input,.digest-page .digest-form button{height:48px;min-height:48px;font-size:16px;line-height:1.3}
 .digest-page .digest-form button{padding:0 22px}
 .prefer-rss h2{font-size:18px;color:var(--ink)}
 .prefer-rss{margin-top:40px}
@@ -318,7 +320,12 @@ footer.foot a:hover{color:var(--blue)}
 .foot-note{flex-basis:100%;font-size:13px;line-height:19px;color:var(--muted);opacity:.85;margin-top:-4px}
 
 @media (max-width:420px){
-  .digest-page .digest-form{flex-direction:column}
+  .digest-page .digest-form{flex-direction:column;gap:10px}
+  /* Stacked layout: keep each control at its full height (flex-basis auto, no shrink). */
+  .digest-page .digest-form input,.digest-page .digest-form button{
+    flex:0 0 auto;width:100%;height:48px;min-height:48px;font-size:16px;line-height:1.3;
+  }
+  .digest-page .digest-form input{padding:0 14px}
   .digest-page{padding:20px}
   .brand .name{font-size:20px;line-height:24px}
   .brand-tag{display:none}
