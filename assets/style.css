@@ -606,3 +606,6 @@ pre.doc-pre{margin:0;padding:12px 14px;font-family:ui-monospace,SFMono-Regular,M
   .brief-main{max-width:none;padding:0}
   .brief-body{font-size:11pt;line-height:1.45}
 }
+
+/* Mobile: let long inline URLs wrap instead of widening the page */
+:not(pre)>code{overflow-wrap:anywhere}
