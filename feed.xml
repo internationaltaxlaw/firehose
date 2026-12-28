@@ -6,7 +6,31 @@
     <atom:link href="https://internationaltax.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official U.S. international tax guidance, rulings, regulations, draft forms, and court opinions, gathered daily and tagged by Internal Revenue Code section.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>T.D. 10066: Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance</title>
+      <link>https://internationaltax.io/items/fr-2026-26495/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26495/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Regulation</category><category>§ 898</category><category>§ 960</category><category>§ 951A</category><category>§ 901</category><category>§ 959</category><category>§ 964</category><category>§ 861</category><category>§ 986</category>
+      <description>Final regulations under sections 898(c) and 960(d)(4) allocating foreign income taxes of CFCs affected by repealing the one-month deferral election and disallowing foreign tax credits on certain previously taxed E&amp;P distributions.</description>
+    </item>
+    <item>
+      <title>T.D. 10063: Transition Rule for Applying Section 951(a)(2)(B)</title>
+      <link>https://internationaltax.io/items/fr-2026-26494/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26494/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Regulation</category><category>§ 951</category><category>§ 245A</category><category>§ 951A</category>
+      <description>Final regulations under section 951 adopting the OBBBA transition rule without substantive change: certain CFC dividends that do not increase a U.S. person&#x27;s taxable income are disregarded under former section 951(a)(2)(B).</description>
+    </item>
+    <item>
+      <title>T.D. 10065: Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property</title>
+      <link>https://internationaltax.io/items/fr-2026-26389/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26389/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Regulation</category><category>§ 250</category><category>§ 367</category><category>§ 861</category>
+      <description>Final regulations under section 250 excluding from domestic corporations&#x27; deduction eligible income any income or gain from selling or disposing of intangible property or depreciable, amortizable, or depletable property.</description>
+    </item>
     <item>
       <title>PLR 202652008: Late CTB Election</title>
       <link>https://internationaltax.io/items/wd-202652008/</link>
@@ -382,30 +406,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>IRS Web Page Updated</category><category>§ 2801</category>
       <description>The estate and gift tax What&#x27;s New page previously listed the 2026 basic exclusion of $15,000,000. The IRS added 2027 entries: a $15,480,000 basic exclusion and a $20,000 annual exclusion.</description>
-    </item>
-    <item>
-      <title>Russia - Tax treaty documents: page edited</title>
-      <link>https://internationaltax.io/items/web-businesses-international-businesses-russia-tax-treaty-documents-2026-12-09/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-businesses-international-businesses-russia-tax-treaty-documents-2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category>
-      <description>The IRS updated its Russia tax treaty documents page, barring Russia treaty claims for payments from August 16, 2024. The prior text wasn&#x27;t captured, so the exact edit isn&#x27;t shown.</description>
-    </item>
-    <item>
-      <title>SOI tax stats: What&#x27;s new: page edited</title>
-      <link>https://internationaltax.io/items/web-statistics-soi-tax-stats-whats-new-2026-12-08/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-statistics-soi-tax-stats-whats-new-2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 250</category>
-      <description>The SOI What&#x27;s New page gained new announcements. It now lists tax year 2023 tables for controlled foreign corporations, foreign-owned domestic corporations, and tax-exempt organizations.</description>
-    </item>
-    <item>
-      <title>IRS tax instructions in large print: page edited</title>
-      <link>https://internationaltax.io/items/web-forms-pubs-irs-tax-instructions-in-large-print-2026-12-08/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-forms-pubs-irs-tax-instructions-in-large-print-2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 1446</category>
-      <description>The large-print list previously showed 2025 versions of Form 945 and Schedule SE, and 2026 Form W-3. It now lists 2026 versions of those forms and 2027 Form W-3.</description>
     </item>
   </channel>
 </rss>
