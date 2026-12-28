@@ -25,6 +25,9 @@ How to cite: cite the item page URL on internationaltax.io together with the off
 
 ## All items (newest first)
 
+- [T.D. 10066: Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance](https://internationaltax.io/items/fr-2026-26495/) (2026-12-28): Final regulations under sections 898(c) and 960(d)(4) allocating foreign income taxes of CFCs affected by repealing the one-month deferral election and…
+- [T.D. 10063: Transition Rule for Applying Section 951(a)(2)(B)](https://internationaltax.io/items/fr-2026-26494/) (2026-12-28): Final regulations under section 951 adopting the OBBBA transition rule without substantive change: certain CFC dividends that do not increase a U.S. person's…
+- [T.D. 10065: Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property](https://internationaltax.io/items/fr-2026-26389/) (2026-12-28): Final regulations under section 250 excluding from domestic corporations' deduction eligible income any income or gain from selling or disposing of intangible…
 - [PLR 202652008: Late CTB Election](https://internationaltax.io/items/wd-202652008/) (2026-12-24): A foreign entity meant to be disregarded for U.S. tax missed filing Form 8832.
 - [PLR 202652003: Late QEF Election](https://internationaltax.io/items/wd-202652003/) (2026-12-24): The IRS consented to retroactive QEF elections for a U.S. person's three foreign companies.
 - [PLR 202652002: Late QEF Election](https://internationaltax.io/items/wd-202652002/) (2026-12-24): The IRS consented to retroactive QEF elections for a U.S. person's three foreign companies.
