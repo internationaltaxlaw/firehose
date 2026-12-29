@@ -6,7 +6,15 @@
     <atom:link href="https://internationaltax.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official U.S. international tax guidance, rulings, regulations, draft forms, and court opinions, gathered daily and tagged by Internal Revenue Code section.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>REG-117156-25: Source of Gross Income from Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation</title>
+      <link>https://internationaltax.io/items/fr-2026-26556/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26556/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Proposed Regulation</category><category>§ 250</category><category>§ 482</category><category>§ 861</category><category>§ 863</category><category>§ 864</category><category>§ 865</category><category>§ 904</category><category>§ 954</category>
+      <description>Proposed regulations under section 904(b)(6) would source as foreign, for the foreign tax credit limitation, up to half the income from certain U.S.-produced inventory sold abroad through a foreign office.</description>
+    </item>
     <item>
       <title>T.D. 10066: Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance</title>
       <link>https://internationaltax.io/items/fr-2026-26495/</link>
@@ -398,14 +406,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Opinion</category><category>§ 911</category>
       <description>The Court of Federal Claims held that section 7508A(d) suspended interest on Western Digital&#x27;s 2008 deficiency for the whole COVID-19 disaster period, granting a refund of interest paid. Not an international tax case.</description>
-    </item>
-    <item>
-      <title>SEE sample test questions part 1: page edited</title>
-      <link>https://internationaltax.io/items/web-tax-professionals-enrolled-agents-see-sample-test-questions-part-1-2026-12-10/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-tax-professionals-enrolled-agents-see-sample-test-questions-part-1-2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>31 CFR 1010.350</category>
-      <description>The IRS updated the enrolled agent exam sample questions for Part 1, individuals. The prior text wasn&#x27;t captured, so the exact edit isn&#x27;t shown.</description>
     </item>
   </channel>
 </rss>
