@@ -72,6 +72,14 @@
       <description>A foreign entity meant to be disregarded for U.S. tax missed filing Form 8832. The IRS gave it 120 days to elect disregarded status if its owner files required returns.</description>
     </item>
     <item>
+      <title>PLR 202652007: Late Section 338(g) Election</title>
+      <link>https://internationaltax.io/items/wd-202652007/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/wd-202652007/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>PLR</category><category>§ 338</category>
+      <description>The IRS granted a 60-day extension to file a late section 338(g) election for two foreign targets acquired by a controlled foreign corporation.</description>
+    </item>
+    <item>
       <title>PLR 202652003: Late QEF Election</title>
       <link>https://internationaltax.io/items/wd-202652003/</link>
       <guid isPermaLink="true">https://internationaltax.io/items/wd-202652003/</guid>
@@ -398,14 +406,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>IRS Web Page Updated</category><category>§ 951A</category><category>§ 965</category>
       <description>The page previously showed the 2025 beneficiary instructions for Schedule K-1 (Form 1041). It now shows the 2026 instructions, adding a What&#x27;s New item on section 1062 qualified farmland gain.</description>
-    </item>
-    <item>
-      <title>PLR 202650006: § 911 (Permission to reelect the foreign earned income exclusion after moving to a no-tax country)</title>
-      <link>https://internationaltax.io/items/wd-202650006/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/wd-202650006/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>PLR</category><category>§ 911</category>
-      <description>The IRS granted permission to reelect the foreign earned income exclusion after the taxpayers moved from a country that taxed salaries to one that does not.</description>
     </item>
   </channel>
 </rss>
