@@ -6,7 +6,15 @@
     <atom:link href="https://internationaltax.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official U.S. international tax guidance, rulings, regulations, draft forms, and court opinions, gathered daily and tagged by Internal Revenue Code section.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>REG-114598-25: Limitation on Deduction for Business Interest Expense</title>
+      <link>https://internationaltax.io/items/fr-2026-26614/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26614/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Proposed Regulation</category><category>§ 59A</category><category>§ 78</category><category>§ 245A</category><category>§ 250</category><category>§ 951</category><category>§ 951A</category><category>§ 958</category><category>§ 964</category>
+      <description>Proposed section 163(j) regulations would conform the business interest limitation to OBBBA, exclude specified CFC inclusions from adjusted taxable income, and withdraw 2020 proposed § 1.163(j)-7(j).</description>
+    </item>
     <item>
       <title>SOI tax stats: What&#x27;s new: page edited</title>
       <link>https://internationaltax.io/items/web-statistics-soi-tax-stats-whats-new-2026-12-29/</link>
@@ -398,14 +406,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>IRS Draft Instructions</category><category>§ 864</category><category>§ 871</category><category>§ 951</category><category>§ 951A</category><category>§ 962</category><category>§ 965</category><category>§ 1441</category>
       <description>Draft 2026 Form 1040-NR instructions add a new Other Information section for digital assets and immigration status, a charitable deduction for non-itemizers, and a 0.5% floor on itemized charitable deductions.</description>
-    </item>
-    <item>
-      <title>SBSE-04-1226-0066: IRM 4.26.17 Guidance on e-Trak FBAR use.</title>
-      <link>https://internationaltax.io/items/ch-interim-guidance-sbse-04-1226-0066/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/ch-interim-guidance-sbse-04-1226-0066/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRM interim guidance</category><category>31 USC 5321</category>
-      <description>An interim guidance memorandum, effective 12/11/2026, was issued to revise IRM 4.26.17 regarding guidance on e-Trak FBAR use.</description>
     </item>
   </channel>
 </rss>
