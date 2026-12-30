@@ -89,8 +89,8 @@
     if (state.section) {
       let lbl = "§ " + state.section;
       for (const it of allItems) {
-        const hit = (it.tags || []).find(t => t[0] === state.section);
-        if (hit) { lbl = hit[1]; break; }
+        const hit = (it.tags || []).find(t => t[1] === state.section);
+        if (hit) { lbl = hit[0]; break; }
       }
       pills.push('<span class="pill">Section: ' + esc(lbl) + ' <button type="button" data-rm="section" aria-label="Remove section">×</button></span>');
     }
