@@ -2,27 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://internationaltax.io/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/about/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/babbling-brook/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/briefs/siemens-3898-24-doc-443/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/briefs/siemens-3898-24-doc-444/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/contact/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/ca-ca10-23-01410-0/</loc>
@@ -711,6 +711,10 @@
   <url>
     <loc>https://internationaltax.io/items/fr-2026-26556/</loc>
     <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://internationaltax.io/items/fr-2026-26614/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/irb-2026-01-REV-PROC-2026-1/</loc>
@@ -2642,6 +2646,6 @@
   </url>
   <url>
     <loc>https://internationaltax.io/subscribe/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
