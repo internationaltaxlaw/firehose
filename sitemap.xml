@@ -2,27 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://internationaltax.io/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-04</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/about/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-04</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/babbling-brook/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-04</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/briefs/siemens-3898-24-doc-443/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-04</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/briefs/siemens-3898-24-doc-444/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-04</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/contact/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-04</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/ca-ca10-23-01410-0/</loc>
@@ -698,7 +698,7 @@
   </url>
   <url>
     <loc>https://internationaltax.io/items/fr-2026-26389/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/fr-2026-26494/</loc>
@@ -710,11 +710,11 @@
   </url>
   <url>
     <loc>https://internationaltax.io/items/fr-2026-26556/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/fr-2026-26614/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/irb-2026-01-REV-PROC-2026-1/</loc>
@@ -787,6 +787,14 @@
   <url>
     <loc>https://internationaltax.io/items/irb-2026-52-ANN-2026-20/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://internationaltax.io/items/irb-2027-01-REV-PROC-2027-1/</loc>
+    <lastmod>2027-01-04</lastmod>
+  </url>
+  <url>
+    <loc>https://internationaltax.io/items/irb-2027-01-REV-PROC-2027-7/</loc>
+    <lastmod>2027-01-04</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/law-hr-11373-119/</loc>
@@ -1741,8 +1749,16 @@
     <lastmod>2026-02-25</lastmod>
   </url>
   <url>
+    <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-nonresident-aliens-income-from-real-property-6ed7398c/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-nonresident-aliens-real-property-located-in-the-us/</loc>
     <lastmod>2026-07-23</lastmod>
+  </url>
+  <url>
+    <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-nonresident-spouse-2026-12-30/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-nra-withholding-2026-12-15/</loc>
@@ -1757,8 +1773,16 @@
     <lastmod>2026-07-21</lastmod>
   </url>
   <url>
+    <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-pensions-and-annuity-withholding-2026-12-30/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-persons-employed-by-a-foreign-employer-2026-12-15/</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-presumption-rules-2026-12-30/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-presumption-rules/</loc>
@@ -1815,6 +1839,10 @@
   <url>
     <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-us-citizens-and-residents-abroad-filing-requirements/</loc>
     <lastmod>2026-09-28</lastmod>
+  </url>
+  <url>
+    <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-us-citizens-and-residents-abroad-head-of-household-2026-12-30/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://internationaltax.io/items/web-individuals-international-taxpayers-us-citizens-and-residents-abroad-head-of-household/</loc>
@@ -2654,6 +2682,6 @@
   </url>
   <url>
     <loc>https://internationaltax.io/subscribe/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-04</lastmod>
   </url>
 </urlset>

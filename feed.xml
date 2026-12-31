@@ -6,14 +6,78 @@
     <atom:link href="https://internationaltax.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official U.S. international tax guidance, rulings, regulations, draft forms, and court opinions, gathered daily and tagged by Internal Revenue Code section.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 04 Jan 2027 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Rev. Proc. 2027-7: This revenue procedure updates Rev. Proc. 2026-7, 2026-2 I.R.B. 316, by providing a current list of those areas of the Internal Revenue Code under the...</title>
+      <link>https://internationaltax.io/items/irb-2027-01-REV-PROC-2027-7/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/irb-2027-01-REV-PROC-2027-7/</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 +0000</pubDate>
+      <category>Rev. Proc.</category><category>§ 367</category><category>§ 864</category><category>§ 871</category><category>§ 881</category><category>§ 892</category><category>§ 894</category><category>§ 901</category><category>§ 903</category>
+      <description>Rev. Proc. 2027-7 reissues the international no-rule list of issues on which the IRS will not, or ordinarily will not, rule; the list is unchanged from Rev. Proc. 2026-7.</description>
+    </item>
+    <item>
+      <title>Rev. Proc. 2027-1: This revenue procedure explains how the Service provides advice to taxpayers on issues under the jurisdiction of the Associate Chief Counsel offices</title>
+      <link>https://internationaltax.io/items/irb-2027-01-REV-PROC-2027-1/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/irb-2027-01-REV-PROC-2027-1/</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 +0000</pubDate>
+      <category>Rev. Proc.</category><category>§ 367</category><category>§ 482</category><category>§ 964</category><category>§ 999</category><category>§ 1295</category>
+      <description>Rev. Proc. 2027-1 replaces Rev. Proc. 2026-1 for letter ruling requests received from January 4, 2027; the Corporate office may now rule on part of an integrated transaction.</description>
+    </item>
     <item>
       <title>REG-114598-25: Limitation on Deduction for Business Interest Expense</title>
       <link>https://internationaltax.io/items/fr-2026-26614/</link>
       <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26614/</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <category>Proposed Regulation</category><category>§ 163(j)</category><category>§ 59A</category><category>§ 78</category><category>§ 245A</category><category>§ 250</category><category>§ 951</category><category>§ 951A</category><category>§ 958</category><category>§ 964</category>
       <description>Conforming section 163(j) to the 2025 tax law, Treasury proposes restoring depreciation add-backs, excluding CFC income, and coordinating capitalized interest with BEAT, while withdrawing a 2020 proposal.</description>
+    </item>
+    <item>
+      <title>U.S. citizens and residents abroad - head of household: page edited</title>
+      <link>https://internationaltax.io/items/web-individuals-international-taxpayers-us-citizens-and-residents-abroad-head-of-household-2026-12-30/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/web-individuals-international-taxpayers-us-citizens-and-residents-abroad-head-of-household-2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>IRS Web Page Updated</category><category>§ 7701</category>
+      <description>IRS corrected the nonresident definition cite on its head of household page for citizens with nonresident spouses, from IRC 7701(b)(4) to 7701(b)(1)(A), plus minor wording edits.</description>
+    </item>
+    <item>
+      <title>Presumption rules: page edited</title>
+      <link>https://internationaltax.io/items/web-individuals-international-taxpayers-presumption-rules-2026-12-30/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/web-individuals-international-taxpayers-presumption-rules-2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>IRS Web Page Updated</category><category>§ 1441</category>
+      <description>One-word IRS edit: payers presume an entity is a nonparticipating FFI when a payment can&#x27;t be tied to documentation permitted for chapter 4 purposes; the page now says “exemption” purposes.</description>
+    </item>
+    <item>
+      <title>Pensions and annuity withholding: page edited</title>
+      <link>https://internationaltax.io/items/web-individuals-international-taxpayers-pensions-and-annuity-withholding-2026-12-30/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/web-individuals-international-taxpayers-pensions-and-annuity-withholding-2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>IRS Web Page Updated</category><category>§ 1441</category>
+      <description>IRS edited its pension withholding page, which now explains 30% IRC 1441 withholding on nonresident aliens&#x27; U.S.-source pensions and treaty claims on Form W-8BEN. Earlier text wasn&#x27;t captured.</description>
+    </item>
+    <item>
+      <title>Nonresident spouse: page edited</title>
+      <link>https://internationaltax.io/items/web-individuals-international-taxpayers-nonresident-spouse-2026-12-30/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/web-individuals-international-taxpayers-nonresident-spouse-2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>IRS Web Page Updated</category><category>§ 7701</category>
+      <description>IRS edited its nonresident spouse page; the earlier text wasn&#x27;t captured, so the edit isn&#x27;t shown. The page covers electing to treat a nonresident spouse as a U.S. resident.</description>
+    </item>
+    <item>
+      <title>Nonresident aliens – Income from Real property located in the U.S.</title>
+      <link>https://internationaltax.io/items/web-individuals-international-taxpayers-nonresident-aliens-income-from-real-property-6ed7398c/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/web-individuals-international-taxpayers-nonresident-aliens-income-from-real-property-6ed7398c/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>New IRS Web Page</category><category>§ 871</category>
+      <description>New IRS page: nonresident aliens&#x27; U.S. rental income is taxed at 30% of gross unless an IRC 871(d) election treats it as effectively connected, allowing deductions and graduated rates.</description>
+    </item>
+    <item>
+      <title>REG-117156-25: Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation</title>
+      <link>https://internationaltax.io/items/fr-2026-26556/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26556/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Proposed Regulation</category><category>§ 250</category><category>§ 482</category><category>§ 861</category><category>§ 863</category><category>§ 864</category><category>§ 865</category><category>§ 904</category><category>§ 954</category>
+      <description>Proposed regulations under section 904(b)(6) would source as foreign, for the foreign tax credit limitation, up to half the income from certain U.S.-produced inventory sold abroad through a foreign office.</description>
     </item>
     <item>
       <title>SOI tax stats: What&#x27;s new: page edited</title>
@@ -24,20 +88,12 @@
       <description>The SOI What&#x27;s New page gained six releases without removing earlier content. It now also lists four projections of 2026–2033 tax filings, final 2024 partnership statistics, and highway vehicle tax statistics.</description>
     </item>
     <item>
-      <title>REG-117156-25: Source of Gross Income from Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation</title>
-      <link>https://internationaltax.io/items/fr-2026-26556/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26556/</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Proposed Regulation</category><category>§ 250</category><category>§ 482</category><category>§ 861</category><category>§ 863</category><category>§ 864</category><category>§ 865</category><category>§ 904</category><category>§ 954</category>
-      <description>Proposed regulations under section 904(b)(6) would source as foreign, for the foreign tax credit limitation, up to half the income from certain U.S.-produced inventory sold abroad through a foreign office.</description>
-    </item>
-    <item>
       <title>T.D. 10066: Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance</title>
       <link>https://internationaltax.io/items/fr-2026-26495/</link>
       <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26495/</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <category>Regulation</category><category>§ 861</category><category>§ 898</category><category>§ 901</category><category>§ 904</category><category>§ 905</category><category>§ 951A</category><category>§ 954</category><category>§ 958</category>
-      <description>Final regulations under sections 898(c) and 960(d)(4) allocating foreign income taxes of CFCs affected by repealing the one-month deferral election and disallowing foreign tax credits on certain previously taxed E&amp;P distributions.</description>
+      <description>Final regulations under sections 898(c) and 960(d)(4) allocate foreign income taxes of CFCs affected by repeal of the one-month deferral election and disallow credits on certain previously taxed E&amp;P distributions.</description>
     </item>
     <item>
       <title>T.D. 10063: Transition Rule for Applying Section 951(a)(2)(B)</title>
@@ -45,7 +101,15 @@
       <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26494/</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <category>Regulation</category><category>§ 245A</category><category>§ 951</category><category>§ 951A</category><category>§ 952</category><category>§ 958</category>
-      <description>Final regulations under section 951 adopting the OBBBA transition rule without substantive change: certain CFC dividends that do not increase a U.S. person&#x27;s taxable income are disregarded under former section 951(a)(2)(B).</description>
+      <description>Final regulations under section 951 adopt the OBBBA transition rule without substantive change: certain CFC dividends not increasing a U.S. person&#x27;s taxable income are disregarded under former section 951(a)(2)(B).</description>
+    </item>
+    <item>
+      <title>T.D. 10065: Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property</title>
+      <link>https://internationaltax.io/items/fr-2026-26389/</link>
+      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26389/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Regulation</category><category>§ 250</category><category>§ 367</category><category>§ 861</category><category>§ 954</category>
+      <description>Final regulations under section 250 excluding from domestic corporations&#x27; deduction eligible income any income or gain from selling or disposing of intangible property or depreciable, amortizable, or depletable property.</description>
     </item>
     <item>
       <title>H.R. 11373: SECURE 2.0 Technical Corrections Act of 2026 (signed Dec. 28, 2026)</title>
@@ -54,14 +118,6 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <category>Public Law</category><category>§ 6038</category><category>§ 6038A</category><category>§ 6038B</category><category>§ 6038C</category><category>§ 6038D</category><category>§ 6039F</category><category>§ 6677</category><category>31 USC 5314</category>
       <description>Requires IRS notice and Appeals review before assessing Form 5471, 5472, 8938, 3520, and related penalties, repeals statutory Form 3520/3520-A due dates, and extends deadlines for taxpayers abroad.</description>
-    </item>
-    <item>
-      <title>T.D. 10065: Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property</title>
-      <link>https://internationaltax.io/items/fr-2026-26389/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/fr-2026-26389/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Regulation</category><category>§ 250</category><category>§ 367</category><category>§ 861</category>
-      <description>Final regulations under section 250 excluding from domestic corporations&#x27; deduction eligible income any income or gain from selling or disposing of intangible property or depreciable, amortizable, or depletable property.</description>
     </item>
     <item>
       <title>PLR 202652008: Late CTB Election</title>
@@ -350,62 +406,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>IRS Web Page Updated</category><category>§ 871</category><category>§ 1441</category><category>§ 1446</category>
       <description>The QI FAQs previously said WP and WT agreements under Rev. Proc. 2017-21 remain in effect until Dec. 31, 2026. The updated answer now says Dec. 31, 2027.</description>
-    </item>
-    <item>
-      <title>LB&amp;I active campaigns: page removed</title>
-      <link>https://internationaltax.io/items/web-businesses-corporations-lbi-active-campaigns-removed-2026-12-15/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-businesses-corporations-lbi-active-campaigns-removed-2026-12-15/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Removed</category><category>§ 861</category><category>§ 882</category><category>§ 937</category><category>§ 965</category>
-      <description>The IRS removed its LB&amp;I active campaigns page, which listed the compliance campaigns the Large Business and International Division was currently running.</description>
-    </item>
-    <item>
-      <title>LBI-04-1226-0011: IRM 4.46.5 Temporary Interim Guidance for Examinations with IRC 965 Issues - Statute Considerations, Examination and Classification</title>
-      <link>https://internationaltax.io/items/ch-interim-guidance-lbi-04-1226-0011-public/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/ch-interim-guidance-lbi-04-1226-0011-public/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRM interim guidance</category><category>§ 965</category>
-      <description>Temporary Interim Guidance for Examinations with IRC 965 Issues - Statute considerations, Examination and Classification. The guidance is effective December 15, 2026 and expires December 15, 2027. The affected IRM is IRM 4.46.5.</description>
-    </item>
-    <item>
-      <title>AM 2026-002: § 482 (Acquisition price method: which carveouts from the target&#x27;s acquisition price are permitted)</title>
-      <link>https://internationaltax.io/items/ch-acc-advice-am-2026-002/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/ch-acc-advice-am-2026-002/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Chief Counsel Advice</category><category>§ 367</category><category>§ 482</category>
-      <description>Chief Counsel advice on the acquisition price method for platform contribution transactions: the acquisition price may be reduced only for tangible property and for resources, capabilities, and rights outside the transaction.</description>
-    </item>
-    <item>
-      <title>Instructions for Schedule A (Form 8804) (2026): page edited</title>
-      <link>https://internationaltax.io/items/web-instructions-i8804sa-2026-12-11/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-instructions-i8804sa-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 1445</category><category>§ 1446</category>
-      <description>The web page previously showed the 2025 instructions for Schedule A (Form 8804). It now shows the 2026 instructions, and the changes shown are formatting, such as added &quot;Note:&quot; labels.</description>
-    </item>
-    <item>
-      <title>Instructions for Form 5472 (12/2026): page edited</title>
-      <link>https://internationaltax.io/items/web-instructions-i5472-2026-12-11/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-instructions-i5472-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 59A</category><category>§ 250</category><category>§ 267A</category><category>§ 482</category><category>§ 883</category><category>§ 6038A</category>
-      <description>The page previously showed Form 5472 instructions whose What&#x27;s New covered the definition of foreign person. The December 2026 instructions now list new Part VII items and fuller line headings.</description>
-    </item>
-    <item>
-      <title>Instructions for Form 1042 (2026): page edited</title>
-      <link>https://internationaltax.io/items/web-instructions-i1042-2026-12-11/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-instructions-i1042-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 871</category><category>§ 877A</category><category>§ 1441</category><category>§ 1442</category><category>§ 1443</category><category>§ 1445</category><category>§ 1446</category><category>§ 1461</category>
-      <description>The page previously showed the 2025 Form 1042 instructions, including Notice 2025-63 borrow fee text. The 2026 instructions now reorder What&#x27;s New and drop the borrow fee text.</description>
-    </item>
-    <item>
-      <title>Instructions for Schedule K-1 (Form 1041) for a Beneficiary Filing Form 1040 or 1040-SR (2026): page edited</title>
-      <link>https://internationaltax.io/items/web-instructions-i1041sk1-2026-12-11/</link>
-      <guid isPermaLink="true">https://internationaltax.io/items/web-instructions-i1041sk1-2026-12-11/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>IRS Web Page Updated</category><category>§ 951A</category><category>§ 965</category>
-      <description>The page previously showed the 2025 beneficiary instructions for Schedule K-1 (Form 1041). It now shows the 2026 instructions, adding a What&#x27;s New item on section 1062 qualified farmland gain.</description>
     </item>
   </channel>
 </rss>
