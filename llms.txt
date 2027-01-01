@@ -13,7 +13,7 @@ How to cite: cite the item page URL on internationaltax.io together with the off
 - [Home: latest developments](https://internationaltax.io/): the daily feed, newest first
 - [About](https://internationaltax.io/about/): what the site does and the official sources it tracks
 - [Babbling Brook](https://internationaltax.io/babbling-brook/): how much each official source published in 2026 and how much of it involves international tax
-- [Subscribe](https://internationaltax.io/subscribe/): weekly email digest (Tuesdays, 6:00 AM Pacific) and RSS
+- [Subscribe](https://internationaltax.io/subscribe/): weekly email digest (Tuesdays, 6:30 AM Pacific) and RSS
 - [Contact](https://internationaltax.io/contact/)
 - [RSS feed](https://internationaltax.io/feed.xml): the 50 most recent developments
 - [Sitemap](https://internationaltax.io/sitemap.xml): every page on the site
