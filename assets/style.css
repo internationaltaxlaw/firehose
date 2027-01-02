@@ -657,5 +657,11 @@ span.tag{cursor:default}
   .crumbs{margin-top:20px}
 }
 
+/* SEO review Jan 1, 2027 (behind the seo_review_2027_01_01 feature flag) */
+.sec h3.headline{margin:0 0 6px;font-size:24px;line-height:32px;font-weight:700;color:var(--black);letter-spacing:-0.005em}
+.section-page .sec-list h2{display:flex;align-items:baseline;gap:10px}
+.ihead .meta a.kind-link{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.ihead .meta a.kind-link:hover{color:var(--blue)}
+
 /* Mobile: let long inline URLs wrap instead of widening the page */
 :not(pre)>code{overflow-wrap:anywhere}
