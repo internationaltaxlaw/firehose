@@ -11,6 +11,7 @@ How to cite: cite the item page URL on internationaltax.io together with the off
 ## Key pages
 
 - [Home: latest developments](https://internationaltax.io/): the daily feed, newest first
+- [Code sections](https://internationaltax.io/sections/): official documents grouped by the Internal Revenue Code section they cite
 - [About](https://internationaltax.io/about/): what the site does and the official sources it tracks
 - [Babbling Brook](https://internationaltax.io/babbling-brook/): how much each official source published in 2026 and how much of it involves international tax
 - [Subscribe](https://internationaltax.io/subscribe/): weekly email digest (Tuesdays, 6:30 AM Pacific) and RSS

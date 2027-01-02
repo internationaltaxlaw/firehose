@@ -1,4 +1,5 @@
 (function(){
+  const SECTION_PAGES = new Set(["1248", "1291", "1293", "1294", "1295", "1296", "1297", "1298", "1441", "1442", "1443", "1444", "1445", "1446", "1461", "1462", "1463", "1464", "1471", "1472", "1473", "1474", "2102", "2103", "2105", "2107", "245a", "250", "2501", "2511", "267a", "2801", "31-cfr-1010-306", "31-cfr-1010-350", "31-usc-5314", "31-usc-5321", "367", "482", "59a", "6038", "6038a", "6038b", "6038c", "6038d", "6039f", "6039g", "6046", "6046a", "6048", "6114", "643", "6501", "6677", "6679", "6689", "6712", "672", "679", "684", "7701", "78", "7874", "861", "862", "863", "864", "865", "871", "872", "873", "874", "875", "877", "877a", "879", "881", "882", "883", "884", "887", "892", "893", "894", "895", "897", "898", "901", "903", "904", "905", "906", "907", "908", "909", "911", "931", "932", "933", "934", "937", "951", "951a", "951b", "952", "953", "954", "956", "957", "958", "959", "960", "961", "962", "964", "965", "970", "971", "985", "986", "987", "988", "989", "992", "993", "994", "995", "996", "999"]);
   const PAGE_SIZE = 25;
   let allItems = [];
   let state = { q: "", section: "", types: new Set(), page: 1 };
@@ -108,7 +109,7 @@
     const rest = (typeof it.more === "number") ? it.more : (it.tags.length - shown.length);
     const tagCls = it.po ? "tag passing" : "tag";
     const tagTitle = it.po ? ' title="Mentioned in passing"' : '';
-    let tagsHtml = shown.map(t => '<a class="' + tagCls + '" href="/?section=' + encodeURIComponent(t[1]) + '" data-sec="' + esc(t[1]) + '"' + tagTitle + '>' + esc(t[0]) + '</a>').join("");
+    let tagsHtml = shown.map(t => SECTION_PAGES.has(t[1]) ? '<a class="' + tagCls + '" href="/sections/' + encodeURIComponent(t[1]) + '/" data-sec="' + esc(t[1]) + '"' + tagTitle + '>' + esc(t[0]) + '</a>' : '<span class="' + tagCls + '"' + tagTitle + '>' + esc(t[0]) + '</span>').join("");
     if (rest > 0) tagsHtml += '<a class="tag more" href="/items/' + encodeURIComponent(it.id) + '/">+' + rest + ' more</a>';
     return '<article class="item">' +
       '<div class="meta"><time datetime="' + esc(it.date) + '">' + esc(it.date) + '</time><span class="sep">|</span><span class="kind">' + esc(it.kind) + '</span></div>' +
